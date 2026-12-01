@@ -46,8 +46,7 @@ namespace Game.UI
             scaler.matchWidthOrHeight = 0.5f;
             gameObject.AddComponent<GraphicRaycaster>();
 
-            Transform panel = UIFactory.Panel("Panel", transform, Vector2.zero, new Vector2(1400f, 1000f),
-                                              new Color(0.07f, 0.06f, 0.12f, 0.97f)).transform;
+            Transform panel = UIFactory.Framed("Panel", transform, Vector2.zero, new Vector2(1400f, 1000f));
             Vector2 center = new Vector2(0.5f, 0.5f);
 
             UIFactory.Text("Title", panel, center, new Vector2(0f, 440f), new Vector2(1300f, 70f), 56f,
@@ -97,9 +96,12 @@ namespace Game.UI
             ElementData element = row.element;
             SpellProgress progress = GameState.GetSpell(element.elementType);
 
-            if (!progress.owned) GameState.TryBuySpell(element.elementType, element.goldCost);
+            bool done = false;
+            if (!progress.owned) done = GameState.TryBuySpell(element.elementType, element.goldCost);
             else if (progress.level < GameState.MaxSpellLevel)
-                GameState.TryUpgradeSpell(element.elementType, element.GetLevel(progress.level + 1).experienceCost);
+                done = GameState.TryUpgradeSpell(element.elementType, element.GetLevel(progress.level + 1).experienceCost);
+
+            if (done) GameAudio.Play("buy", 1f, 0f);
         }
 
         private void Refresh()

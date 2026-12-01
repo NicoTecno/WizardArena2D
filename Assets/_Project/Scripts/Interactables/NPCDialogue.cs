@@ -30,7 +30,8 @@ public class NPCDialogue : MonoBehaviour
         "Con Espacio, mientras te movés, hacés un dash. Durante el dash no recibís daño.",
         "Empezás con el Fuego. Los enemigos y los cofres sueltan oro y experiencia (EXP).",
         "En el Grimorio, a la izquierda del camino, comprás hechizos con oro y los activás o mejorás con EXP.",
-        "Cambiá de hechizo con 1 (Fuego), 2 (Hielo), 3 (Rayo) y 4 (Tierra).",
+        "Cambiá de hechizo con las teclas 1 a 4: Fuego, Hielo, Rayo y Tierra. Se dice que hay un quinto hechizo escondido en la Forja...",
+        "Con Esc abrís el menú de pausa.",
         "Cuando estés listo, andá hasta la cueva y apretá E para entrar."
     };
 
@@ -111,8 +112,20 @@ public class NPCDialogue : MonoBehaviour
             }
         }
 
+        // El cuadro va por encima de las barras del HUD (vida y hechizos), que ocupan el borde de abajo
+        if (panelRect != null)
+        {
+            panelRect.anchoredPosition = new Vector2(panelRect.anchoredPosition.x, Mathf.Max(panelRect.anchoredPosition.y, 150f));
+        }
+
         // Estilo visual del fondo oscuro elegante
         Image panelImage = dialoguePanel.GetComponent<Image>();
+        if (panelImage != null && panelImage.GetComponent<Outline>() == null)
+        {
+            Outline border = panelImage.gameObject.AddComponent<Outline>();
+            border.effectColor = new Color(0.62f, 0.4f, 0.16f, 1f);
+            border.effectDistance = new Vector2(3f, -3f);
+        }
         if (panelImage != null)
         {
             // Solo ajustamos el color si tiene el blanco translúcido por defecto de Unity
@@ -135,7 +148,7 @@ public class NPCDialogue : MonoBehaviour
                 textRect.sizeDelta = new Vector2(-60f, -40f); // Margen interno
             }
 
-            dialogueText.fontSize = 24f;
+            dialogueText.fontSize = 26f;
             dialogueText.textWrappingMode = TextWrappingModes.Normal;
             dialogueText.alignment = TextAlignmentOptions.Center;
         }
@@ -187,6 +200,13 @@ public class NPCDialogue : MonoBehaviour
         if (dialoguePanel != null)
             dialoguePanel.SetActive(true);
 
+        // El contorno se pone con el panel ya activo (con el panel apagado el texto todavía no tiene material)
+        if (dialogueText != null && dialogueText.outlineWidth < 0.1f)
+        {
+            dialogueText.outlineWidth = 0.15f;
+            dialogueText.outlineColor = new Color32(0, 0, 0, 255);
+        }
+
         ShowCurrentLine();
 
         // Ocultar la [E] flotante mientras se está dialogando
@@ -196,6 +216,7 @@ public class NPCDialogue : MonoBehaviour
 
     private void AdvanceDialogue()
     {
+        Game.Core.GameAudio.Play("ui_click", 0.7f, 0.03f);
         currentLine++;
         if (lines != null && currentLine < lines.Length)
         {

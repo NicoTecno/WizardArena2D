@@ -19,6 +19,10 @@
             public float chance = 100f;         // Probabilidad (%) de que este premio salga. 100 = siempre
         }
 
+        [Header("Aspecto")]
+        [Tooltip("Dibujo del cofre abierto. Si queda vacío, el cofre solo se oscurece")]
+        [SerializeField] private Sprite openedSprite;
+
         [Header("Configuración del Cofre")]
         [SerializeField] private GameObject interactionPrompt;
         [SerializeField] private Transform lootSpawnPoint;
@@ -105,11 +109,16 @@
 
             if (interactionPrompt != null) interactionPrompt.SetActive(false);
 
-            Debug.Log("¡Cofre Abierto!");
+            Game.Core.GameAudio.Play("chest_open");
+            Game.Core.Fx.Burst(transform.position, new Color(1f, 0.85f, 0.3f), 14, 4f, 0.16f, 0.5f);
 
             // Se oscurece para que se note que ya está abierto
             SpriteRenderer sprite = GetComponent<SpriteRenderer>();
-            if (sprite != null) sprite.color *= new Color(0.45f, 0.45f, 0.45f, 1f);
+            if (sprite != null)
+            {
+                if (openedSprite != null) sprite.sprite = openedSprite;
+                else sprite.color *= new Color(0.45f, 0.45f, 0.45f, 1f);
+            }
 
             SpawnLoot();
         }

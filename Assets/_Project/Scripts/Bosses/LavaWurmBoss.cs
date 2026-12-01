@@ -127,6 +127,7 @@ namespace Game.Bosses
             if (player != null) heading = Mathf.Atan2(player.position.y - headPosition.y, player.position.x - headPosition.x) * Mathf.Rad2Deg;
 
             head = CreatePart("Cabeza", WurmPartRole.Head, headSide[0], headRadius, Vector2.zero, headContactDamage, 6, enemyLayer);
+            health.SetFeedbackAnchor(head.transform); // chispas y números salen de la cabeza
             for (int i = 0; i < fullBodyLength; i++)
             {
                 body.Add(CreatePart("Cuerpo_" + i, WurmPartRole.Body, bodySprite, bodyRadius, Vector2.zero, bodyContactDamage, 5, enemyLayer));
@@ -224,6 +225,7 @@ namespace Game.Bosses
             if (projectilePrefab == null || player == null) return;
 
             float baseAngle = Mathf.Atan2(player.position.y - headPosition.y, player.position.x - headPosition.x) * Mathf.Rad2Deg;
+            GameAudio.Play("worm_spit");
             int count = Mathf.Max(1, projectilesPerVolley);
             for (int i = 0; i < count; i++)
             {
@@ -237,6 +239,7 @@ namespace Game.Bosses
             mode = Mode.Hold;
             mouth = 1;
 
+            GameAudio.Play("worm_charge");
             // Aviso: una franja roja hacia donde va a embestir. Sigue al jugador hasta el último momento
             Transform line = CreateLine();
             float lockTime = chargeTelegraph * 0.7f;
@@ -285,6 +288,7 @@ namespace Game.Bosses
             mouth = 2;
             boostUntil = 0f;
             PlayerHUD.Notify("¡Cabeza expuesta! ¡Atacala!");
+            GameAudio.Play("worm_exposed", 1f, 0f);
 
             for (float t = 0f; t < exposedDuration && mode == Mode.Exposed; t += Time.deltaTime) yield return null;
             if (mode == Mode.Dead) yield break;
@@ -349,6 +353,8 @@ namespace Game.Bosses
             }
 
             boostUntil = Time.time + 1.5f; // se enfurece un momento
+            GameAudio.Play("worm_shed");
+            CameraShake.Shake(0.2f, 0.25f);
         }
 
         private IEnumerator Burst(Sprite sprite, Vector2 position, Quaternion rotation, float grow)

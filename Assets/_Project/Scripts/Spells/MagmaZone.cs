@@ -25,7 +25,7 @@ public class MagmaZone : MonoBehaviour
     private ElementData data;
     private int level;
     private float radius;
-    private SpriteRenderer renderer;
+    private SpriteRenderer zoneRenderer;
 
     public static MagmaZone Spawn(ElementData data, int level, Vector2 position)
     {
@@ -35,7 +35,7 @@ public class MagmaZone : MonoBehaviour
         zone.data = data;
         zone.level = level;
         zone.radius = data.GetLevel(level).areaRadius;
-        zone.renderer = go.AddComponent<SpriteRenderer>();
+        zone.zoneRenderer = go.AddComponent<SpriteRenderer>();
         return zone;
     }
 
@@ -50,16 +50,17 @@ public class MagmaZone : MonoBehaviour
         SpellLevel stats = data.GetLevel(level);
 
         // 1) Aviso: el círculo marca exactamente el radio del daño
-        renderer.sortingOrder = 2;
+        Game.Core.GameAudio.Play("magma_warn", 0.6f);
+        zoneRenderer.sortingOrder = 2;
         SetSize(visuals.telegraph, TelegraphDiameter);
         for (float t = 0f; t < TelegraphTime; t += Time.deltaTime)
         {
-            renderer.sprite = Frame(visuals.telegraph, t, 12f, true);
+            zoneRenderer.sprite = Frame(visuals.telegraph, t, 12f, true);
             yield return null;
         }
 
         // 2) Erupción: el daño cae en uno de los primeros cuadros
-        renderer.sortingOrder = 6;
+        zoneRenderer.sortingOrder = 6;
         SetSize(visuals.eruption, EruptionDiameter);
         bool damaged = false;
         float eruptionTime = visuals.eruption.Length / EruptionFps;
@@ -68,14 +69,16 @@ public class MagmaZone : MonoBehaviour
             if (!damaged && t >= EruptionDamageFrame / EruptionFps)
             {
                 damaged = true;
+                Game.Core.GameAudio.Play("magma_erupt");
+                Game.Core.CameraShake.Shake(0.18f, 0.25f);
                 Burst(stats.damage);
             }
-            renderer.sprite = Frame(visuals.eruption, t, EruptionFps, false);
+            zoneRenderer.sprite = Frame(visuals.eruption, t, EruptionFps, false);
             yield return null;
         }
 
         // 3) Charco: aparece, quema mientras dura y se enfría
-        renderer.sortingOrder = 2;
+        zoneRenderer.sortingOrder = 2;
         SetSize(visuals.poolLoop, PoolDiameter);
         float nextTick = 0f;
         float start = Time.time;
@@ -84,14 +87,14 @@ public class MagmaZone : MonoBehaviour
 
         for (float t = 0f; t < poolStartTime; t += Time.deltaTime)
         {
-            renderer.sprite = Frame(visuals.poolStart, t, PoolFps, false);
+            zoneRenderer.sprite = Frame(visuals.poolStart, t, PoolFps, false);
             yield return null;
         }
 
         while (Time.time - start < stats.poolDuration)
         {
             float t = Time.time - start;
-            renderer.sprite = Frame(visuals.poolLoop, t, PoolFps, true);
+            zoneRenderer.sprite = Frame(visuals.poolLoop, t, PoolFps, true);
 
             if (Time.time >= nextTick)
             {
@@ -109,7 +112,7 @@ public class MagmaZone : MonoBehaviour
         float coolingTime = visuals.poolCooling.Length / PoolFps;
         for (float t = 0f; t < coolingTime; t += Time.deltaTime)
         {
-            renderer.sprite = Frame(visuals.poolCooling, t, PoolFps, false);
+            zoneRenderer.sprite = Frame(visuals.poolCooling, t, PoolFps, false);
             yield return null;
         }
 

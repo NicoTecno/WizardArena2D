@@ -142,6 +142,7 @@ public class SpellCaster : MonoBehaviour
     public void CastAt(Vector2 worldPoint)
     {
         if (currentElement == null || !currentElement.areaSpell || currentElement.areaVisuals == null) return;
+        GameAudio.Play("spell_magma", 0.8f);
         MagmaZone.Spawn(currentElement, CurrentLevel, AreaTarget(worldPoint));
     }
 
@@ -159,6 +160,8 @@ public class SpellCaster : MonoBehaviour
         Vector2 shootDirection = (mouseWorldPos - (Vector2)firePoint.position).normalized;
 
         GameObject projGO = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        // El Fuego trae su propio sonido; los demás hechizos usan el de su elemento
+        if (currentElement.spellSFX == null) GameAudio.Play("spell_" + currentElement.elementType.ToString().ToLower(), 0.7f);
 
         if (projGO.TryGetComponent(out SpellProjectile projectile))
         {

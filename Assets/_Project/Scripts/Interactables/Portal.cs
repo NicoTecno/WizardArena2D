@@ -45,6 +45,7 @@ public class Portal : MonoBehaviour
     private void OpenMenu(LevelData level)
     {
         ShowPrompt(false);
+        GameAudio.Play("ui_open");
 
         // Con la ventana abierta no se ataca ni se hace dash
         PlayerControlLock.Lock(this);
@@ -95,7 +96,7 @@ public class Portal : MonoBehaviour
         CloseMenu();
         ShowPrompt(false);
 
-        Debug.Log($"Viajando a la escena: {sceneName}");
+        GameAudio.Play("portal", 1f, 0f);
         SceneFlow.Load(sceneName);
     }
 }

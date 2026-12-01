@@ -124,6 +124,12 @@ namespace Game.Rooms
 
         private void SetDoorsState(bool locked)
         {
+            if (doorsToLock.Count > 0)
+            {
+                Game.Core.GameAudio.Play(locked ? "door_lock" : "door_unlock");
+                if (locked) Game.Core.CameraShake.Shake(0.1f, 0.2f);
+            }
+
             foreach (GameObject door in doorsToLock)
             {
                 if (door != null)

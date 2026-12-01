@@ -36,6 +36,7 @@ public class SpellShop : MonoBehaviour
 
         // Con la ventana abierta no se ataca ni se hace dash
         PlayerControlLock.Lock(this);
+        Game.Core.GameAudio.Play("ui_open");
         window = SpellShopUI.Create(caster.Elements, Close);
         ShowPrompt(false);
     }

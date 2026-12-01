@@ -49,6 +49,9 @@ namespace Game.Rooms
         private IEnumerator Open()
         {
             opened = true;
+            Game.Core.GameAudio.Play("secret_open");
+            Game.Core.CameraShake.Shake(0.2f, 0.4f);
+            Game.Core.Fx.Burst(transform.position, new Color(0.7f, 0.45f, 0.3f), 18, 3.5f, 0.2f, 0.7f);
             if (solid != null) solid.enabled = false;
             PlayerHUD.Notify(openMessage);
 
