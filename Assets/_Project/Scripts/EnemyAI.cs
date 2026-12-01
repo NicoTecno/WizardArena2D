@@ -115,6 +115,13 @@ public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable, IBurnable
         UpdateTint();
     }
 
+    /// <summary>Tiñe al enemigo sin perder el color propio de su prefab (cada nivel usa el suyo).</summary>
+    public void ApplyTint(Color tint)
+    {
+        baseColor *= tint;
+        UpdateTint();
+    }
+
     // El color base se multiplica por el del estado activo
     private void UpdateTint()
     {

@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using Game.Levels;
 
 /// <summary>
 /// Reproduce las animaciones del Boss final directamente desde la hoja de sprites,
@@ -152,10 +153,12 @@ public class BossSpriteAnimator : MonoBehaviour
 
     private void LoadSprites()
     {
-        Sprite[] all = Resources.LoadAll<Sprite>(spriteSheetPath);
+        // El nivel puede pedir otra hoja (mismo corte, otros colores)
+        string path = LevelContext.SheetOrDefault(LevelContext.Data?.bossSpriteSheet, spriteSheetPath);
+        Sprite[] all = Resources.LoadAll<Sprite>(path);
         if (all == null || all.Length == 0)
         {
-            Debug.LogError("BossSpriteAnimator: no encontre sprites en Resources/" + spriteSheetPath +
+            Debug.LogError("BossSpriteAnimator: no encontre sprites en Resources/" + path +
                            ". Revisa que la hoja este en Assets/Resources/Boss/ y que este cortada (Sprite Editor > Slice).");
             enabled = false;
             return;

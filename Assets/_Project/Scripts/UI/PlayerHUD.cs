@@ -1,4 +1,5 @@
 using Game.Core;
+using Game.Levels;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -30,6 +31,14 @@ namespace Game.UI
             noticeText = UIFactory.Text("Notice", transform, new Vector2(0.5f, 0f), new Vector2(0f, 150f),
                                         new Vector2(1000f, 50f), 30f, TextAlignmentOptions.Center);
             noticeText.text = string.Empty;
+
+            // Nombre del nivel arriba a la derecha (en la aldea no hay)
+            LevelData level = LevelContext.Data;
+            if (level != null)
+            {
+                UIFactory.Text("Level", transform, new Vector2(1f, 1f), new Vector2(-30f, -25f), new Vector2(700f, 60f),
+                               34f, TextAlignmentOptions.TopRight).text = $"Nivel {level.levelNumber}: {level.displayName}";
+            }
 
             health = FindFirstObjectByType<PlayerHealth>();
             if (health != null)
