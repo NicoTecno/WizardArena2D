@@ -28,7 +28,7 @@ RectTransform:
   m_GameObject: {fileID: 700885619636924087}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.007999999, y: 0.0039999997, z: 0.01}
+  m_LocalScale: {x: 0.008, y: 0.008, z: 0.01}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2450809953101700556}
@@ -36,7 +36,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -0.019429684, y: 0.8}
+  m_AnchoredPosition: {x: 0, y: 1.9}
   m_SizeDelta: {x: 200, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &6459084800910529230
@@ -251,6 +251,7 @@ GameObject:
   - component: {fileID: 4678688095869048219}
   - component: {fileID: 6802593011986739730}
   - component: {fileID: 7832667998567820604}
+  - component: {fileID: 314404707890762348}
   m_Layer: 0
   m_Name: Portal
   m_TagString: Untagged
@@ -268,7 +269,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -2, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4572198777115008485}
@@ -323,8 +324,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.514151, g: 1, b: 0.9855808, a: 1}
+  m_Sprite: {fileID: 21300000, guid: f60c1afb1b2c49e48972e2063bfaa300, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -371,13 +372,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.5, y: 2.5}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.5, y: 2}
+  m_Size: {x: 2.5, y: 4}
   m_EdgeRadius: 0
 --- !u!114 &7832667998567820604
 MonoBehaviour:
@@ -393,3 +394,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Portal
   targetSceneName: Scene_Hub
   interactionPrompt: {fileID: 700885619636924087}
+--- !u!114 &314404707890762348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7266399946412497950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4f42a1d30a552246bf87f7ff0a9409d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  frames:
+  - {fileID: 21300000, guid: f60c1afb1b2c49e48972e2063bfaa300, type: 3}
+  - {fileID: 21300000, guid: 0b6e9f9a550d7f549bf9dd15ebc1b975, type: 3}
+  - {fileID: 21300000, guid: ebb6d8f98fd87204094eb362d9608d5c, type: 3}
+  - {fileID: 21300000, guid: 0adab6b4983113746a608a5a161d686a, type: 3}
+  framesPerSecond: 6
+  randomStart: 0

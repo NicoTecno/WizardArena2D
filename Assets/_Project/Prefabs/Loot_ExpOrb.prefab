@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3775732139000356825}
   - component: {fileID: 5406636316532677239}
   - component: {fileID: 1191683249483676357}
+  - component: {fileID: 629872973189298213}
   m_Layer: 0
   m_Name: Loot_ExpOrb
   m_TagString: Untagged
@@ -31,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.02179, y: -0.01202, z: 0}
-  m_LocalScale: {x: 0.3, y: 0.3, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,8 +86,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 11
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.5235849, g: 1, b: 0.73716426, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 1a13958736b96af49860ebe7bda9a5c3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -214,3 +215,22 @@ MonoBehaviour:
   magnetRadius: 5
   magnetAcceleration: 40
   collectDistance: 0.6
+--- !u!114 &629872973189298213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850651935094016026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4f42a1d30a552246bf87f7ff0a9409d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  frames:
+  - {fileID: 21300000, guid: 1a13958736b96af49860ebe7bda9a5c3, type: 3}
+  - {fileID: 21300000, guid: f280fe6736953dd43be574b91e63aa74, type: 3}
+  - {fileID: 21300000, guid: 3023ee2d13c8eca4f99be5835c95024b, type: 3}
+  - {fileID: 21300000, guid: 6ab03c357a93eb84f90169647d2326c5, type: 3}
+  framesPerSecond: 7
+  randomStart: 1

@@ -94,6 +94,8 @@ namespace Game.UI
             text.color = color;
             text.alignment = TextAlignmentOptions.Center;
             text.raycastTarget = false;
+            text.outlineWidth = 0.2f;
+            text.outlineColor = new Color32(0, 0, 0, 255);
         }
 
         private void Update()

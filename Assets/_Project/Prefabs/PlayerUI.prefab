@@ -134,6 +134,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Game.UI.PlayerHUD
   healthBarFill: {fileID: 3324404205074664795}
   elementText: {fileID: 8458500890655234185}
+  coinIcon: {fileID: 21300000, guid: 14c90f07f7de4c1449fa329fdf196b39, type: 3}
+  expIcon: {fileID: 21300000, guid: 1a13958736b96af49860ebe7bda9a5c3, type: 3}
+  lockedIcon: {fileID: 21300000, guid: 6a5682a37f0242f4fa7d2233a1d11b8f, type: 3}
 --- !u!1 &1727466581381998770
 GameObject:
   m_ObjectHideFlags: 0
