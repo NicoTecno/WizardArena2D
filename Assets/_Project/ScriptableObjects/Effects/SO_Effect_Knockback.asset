@@ -12,4 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57aad67bd85b3904fa3274d4a33176db, type: 3}
   m_Name: SO_Effect_Knockback
   m_EditorClassIdentifier: Assembly-CSharp::Game.Spells.Effects.KnockbackEffect
-  force: 8
+  forceByLevel:
+  - 9
+  - 12
+  - 15

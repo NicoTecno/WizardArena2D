@@ -15,13 +15,27 @@ MonoBehaviour:
   elementType: 2
   elementName: Rayo
   elementColor: {r: 1, g: 0.9011407, b: 0, a: 1}
+  description: "Rapid\xEDsimo. La descarga salta entre enemigos cercanos."
+  goldCost: 120
+  levels:
+  - experienceCost: 25
+    damage: 9
+    fireInterval: 0.18
+    pierce: 0
+  - experienceCost: 50
+    damage: 11
+    fireInterval: 0.16
+    pierce: 0
+  - experienceCost: 90
+    damage: 14
+    fireInterval: 0.14
+    pierce: 0
   animatorController: {fileID: 0}
   spellSFX: {fileID: 0}
-  damage: 15
-  projectileSpeed: 14
+  projectileSpeed: 28
   lifetime: 3
-  projectileScale: 1
-  visualScale: 2
-  realColliderRadius: 0.2
+  visualScale: 0.5
+  realColliderRadius: 0.25
   colliderOffset: {x: 0, y: 0}
-  effects: []
+  effects:
+  - {fileID: 11400000, guid: 904bb81f9aaccae489967ae1eae6863f, type: 2}

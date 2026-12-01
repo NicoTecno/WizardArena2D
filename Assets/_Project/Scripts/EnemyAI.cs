@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using Game.Interfaces;
 
-public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable
+public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable, IBurnable
 {
     [Header("Parámetros de Persecución")]
     [SerializeField] private float baseMoveSpeed = 3.5f;
@@ -18,12 +18,21 @@ public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable
     private Coroutine slowCoroutine;
 
     private bool isBeingKnockbacked = false;
+    private bool isSlowed;
+    private bool isBurning;
+    private Coroutine burnCoroutine;
+    private SpriteRenderer spriteRenderer;
+    private Color baseColor = Color.white;
+    private Health health;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>(); // 2. Obtenemos el componente Animator
         currentMoveSpeed = baseMoveSpeed;
+        health = GetComponent<Health>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (spriteRenderer != null) baseColor = spriteRenderer.color;
     }
 
     private void Start()
@@ -78,8 +87,43 @@ public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable
     private IEnumerator SlowRoutine(float slowFactor, float duration)
     {
         currentMoveSpeed = baseMoveSpeed * slowFactor;
+        isSlowed = true;
+        UpdateTint();
         yield return new WaitForSeconds(duration);
         currentMoveSpeed = baseMoveSpeed;
+        isSlowed = false;
+        UpdateTint();
+    }
+
+    // --- Contrato IBurnable (Fuego) ---
+    public void ApplyBurn(float damagePerTick, int ticks, float interval)
+    {
+        if (burnCoroutine != null) StopCoroutine(burnCoroutine);
+        burnCoroutine = StartCoroutine(BurnRoutine(damagePerTick, ticks, interval));
+    }
+
+    private IEnumerator BurnRoutine(float damagePerTick, int ticks, float interval)
+    {
+        isBurning = true;
+        UpdateTint();
+        for (int i = 0; i < ticks && health != null && !health.IsDead; i++)
+        {
+            yield return new WaitForSeconds(interval);
+            health.TakeDamage(damagePerTick);
+        }
+        isBurning = false;
+        UpdateTint();
+    }
+
+    // El color base se multiplica por el del estado activo
+    private void UpdateTint()
+    {
+        if (spriteRenderer == null) return;
+
+        Color tint = Color.white;
+        if (isBurning) tint *= new Color(1f, 0.55f, 0.3f);
+        if (isSlowed) tint *= new Color(0.45f, 0.75f, 1f);
+        spriteRenderer.color = baseColor * tint;
     }
 
     // --- Contrato IKnockbackable (Tierra) ---

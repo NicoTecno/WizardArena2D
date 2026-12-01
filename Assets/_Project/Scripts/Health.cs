@@ -13,6 +13,8 @@ public class Health : MonoBehaviour, IDamageable
     [SerializeField] private Slider healthSlider;
     [Tooltip("Segundos sin recibir daño después de un golpe. 0 = sin protección (enemigos y boss)")]
     [SerializeField] private float invulnerabilityAfterHit = 0f;
+    [Tooltip("Daño máximo que puede recibir de un solo golpe. 0 = sin límite. El boss lo usa para no saltarse fases")]
+    [SerializeField] private float maxDamagePerHit = 0f;
 
     private float currentHealth;
     private bool isInvulnerableByState;
@@ -54,6 +56,8 @@ public class Health : MonoBehaviour, IDamageable
     public void TakeDamage(float damageAmount)
     {
         if (isDead || IsInvulnerable || damageAmount <= 0f) return;
+
+        if (maxDamagePerHit > 0f) damageAmount = Mathf.Min(damageAmount, maxDamagePerHit);
 
         currentHealth = Mathf.Max(currentHealth - damageAmount, 0f);
         UpdateSlider();

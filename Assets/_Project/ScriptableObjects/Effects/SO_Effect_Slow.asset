@@ -12,5 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b513e7e83b507746943370ee3134d08, type: 3}
   m_Name: SO_Effect_Slow
   m_EditorClassIdentifier: Assembly-CSharp::Game.Spells.Effects.SlowEffect
-  slowFactor: 0.4
-  duration: 2.5
+  speedFactor:
+  - 0.55
+  - 0.4
+  - 0.25
+  durationByLevel:
+  - 2
+  - 2.5
+  - 3

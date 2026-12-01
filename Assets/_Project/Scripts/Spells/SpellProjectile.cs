@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using Game.Interfaces;
 using Game.Spells.Effects;
@@ -14,7 +15,12 @@ public class SpellProjectile : MonoBehaviour
     [SerializeField] private float flashDuration = 0.15f;
 
     private static readonly int HitTrigger = Animator.StringToHash("Hit");
+
+    private readonly HashSet<Collider2D> alreadyHit = new HashSet<Collider2D>();
     private ElementData currentData;
+    private int level;
+    private int pierceLeft;
+    private bool impacted;
 
     private void Awake()
     {
@@ -24,9 +30,11 @@ public class SpellProjectile : MonoBehaviour
         if (audioSource == null) audioSource = GetComponent<AudioSource>();
     }
 
-    public void Setup(ElementData data, Vector2 direction)
+    public void Setup(ElementData data, Vector2 direction, int spellLevel)
     {
         currentData = data;
+        level = spellLevel;
+        pierceLeft = data.GetLevel(level).pierce;
 
         // 1. Escala Visual (Agranda o achica el dibujo en pantalla)
         float scale = data.visualScale > 0 ? data.visualScale : 1f;
@@ -75,36 +83,42 @@ public class SpellProjectile : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (currentData == null) return;
+        if (currentData == null || impacted) return;
         if (collision.CompareTag("Player")) return;
         if (collision.isTrigger) return;
+        if (!alreadyHit.Add(collision)) return; // un golpe por objetivo
 
-        Debug.Log($"[Proyectil] Chocó con: {collision.gameObject.name} (Tag: {collision.tag})");
+        float damage = currentData.GetLevel(level).damage;
+
         // 1. Aplicar daño
         if (collision.TryGetComponent<IDamageable>(out var damageable))
         {
-            damageable.TakeDamage(currentData.damage);
+            damageable.TakeDamage(damage);
         }
 
         // 2. Aplicar efectos
-        if (currentData.effects != null)
+        foreach (EffectStrategy effect in currentData.effects)
         {
-            foreach (var effect in currentData.effects)
+            if (effect != null)
             {
-                if (effect != null)
-                {
-                    effect.ApplyEffect(collision.gameObject, gameObject);
-                }
+                effect.ApplyEffect(collision.gameObject, gameObject, damage, level);
             }
         }
 
-        // 3. Manejo de Impacto y Destrucción
+        // 3. Atraviesa enemigos mientras le queden cargas
+        if (pierceLeft > 0 && collision.TryGetComponent<EnemyAI>(out _))
+        {
+            pierceLeft--;
+            return;
+        }
+
         StartCoroutine(HandleImpact());
     }
 
     private System.Collections.IEnumerator HandleImpact()
     {
         // Frenar el proyectil y desactivar colisiones para que no vuelva a dañar
+        impacted = true;
         rb.linearVelocity = Vector2.zero;
         if (TryGetComponent<Collider2D>(out var col)) col.enabled = false;
 

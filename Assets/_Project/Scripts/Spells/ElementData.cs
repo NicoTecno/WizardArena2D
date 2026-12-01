@@ -1,8 +1,22 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using Game.Spells.Effects;
 
 public enum ElementType { Fire, Ice, Lightning, Earth }
+
+/// <summary>Valores de un hechizo en un nivel concreto.</summary>
+[Serializable]
+public class SpellLevel
+{
+    [Tooltip("EXP para llegar a este nivel (activar o mejorar)")]
+    public int experienceCost = 25;
+    public float damage = 10f;
+    [Tooltip("Segundos entre disparos")]
+    public float fireInterval = 0.25f;
+    [Tooltip("Enemigos que atraviesa antes de impactar")]
+    public int pierce = 0;
+}
 
 [CreateAssetMenu(fileName = "NewElementData", menuName = "Wizard/Element Data")]
 public class ElementData : ScriptableObject
@@ -11,6 +25,14 @@ public class ElementData : ScriptableObject
     public ElementType elementType;
     public string elementName;
     public Color elementColor = Color.red;
+    [TextArea(1, 3)] public string description;
+
+    [Header("Economía")]
+    [Tooltip("Oro para comprarlo en el Grimorio (el Fuego ya viene incluido)")]
+    public int goldCost = 100;
+
+    [Header("Niveles (1, 2 y 3)")]
+    public SpellLevel[] levels = { new SpellLevel(), new SpellLevel(), new SpellLevel() };
 
     [Header("Visuales y Animaciones")]
     public RuntimeAnimatorController animatorController;
@@ -19,10 +41,8 @@ public class ElementData : ScriptableObject
     public AudioClip spellSFX;
 
     [Header("Parámetros del Proyectil")]
-    public float damage = 10f;
     public float projectileSpeed = 15f;
     public float lifetime = 3f;
-    public float projectileScale = 1f;
 
     [Header("Ajustes de Tamaño y Colisión")]
     public float visualScale = 2f;         // Qué tan GRANDE se ve el dibujo (ej: 2.5 para Fireball)
@@ -31,4 +51,24 @@ public class ElementData : ScriptableObject
 
     [Header("Efectos de Impacto (Strategy Pattern)")]
     public List<EffectStrategy> effects = new List<EffectStrategy>();
+
+    /// <summary>Valores del nivel pedido (1 a 3).</summary>
+    public SpellLevel GetLevel(int level)
+    {
+        return levels[Mathf.Clamp(level - 1, 0, levels.Length - 1)];
+    }
+
+    /// <summary>Resumen para mostrar en el Grimorio.</summary>
+    public string Describe(int level)
+    {
+        SpellLevel stats = GetLevel(level);
+        string text = $"Daño {stats.damage:0} · {1f / stats.fireInterval:0.0} disparos/s";
+        if (stats.pierce > 0) text += $" · atraviesa {stats.pierce}";
+
+        foreach (EffectStrategy effect in effects)
+        {
+            if (effect != null) text += " · " + effect.Describe(level);
+        }
+        return text;
+    }
 }

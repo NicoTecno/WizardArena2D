@@ -15,14 +15,27 @@ MonoBehaviour:
   elementType: 3
   elementName: Tierra
   elementColor: {r: 0.8, g: 0.5529412, b: 0, a: 1}
+  description: Una roca lenta y pesada que golpea fuerte y empuja.
+  goldCost: 160
+  levels:
+  - experienceCost: 25
+    damage: 32
+    fireInterval: 0.7
+    pierce: 0
+  - experienceCost: 50
+    damage: 42
+    fireInterval: 0.65
+    pierce: 0
+  - experienceCost: 90
+    damage: 55
+    fireInterval: 0.6
+    pierce: 0
   animatorController: {fileID: 0}
   spellSFX: {fileID: 0}
-  damage: 15
-  projectileSpeed: 14
+  projectileSpeed: 10
   lifetime: 3
-  projectileScale: 1
-  visualScale: 2
-  realColliderRadius: 0.2
+  visualScale: 1.2
+  realColliderRadius: 0.55
   colliderOffset: {x: 0, y: 0}
   effects:
   - {fileID: 11400000, guid: a977742d0aa517748abebbe9be5cf813, type: 2}

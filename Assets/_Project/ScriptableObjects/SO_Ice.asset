@@ -15,14 +15,27 @@ MonoBehaviour:
   elementType: 1
   elementName: Hielo
   elementColor: {r: 0.0141509175, g: 0.895301, b: 1, a: 1}
+  description: Frena a los enemigos. Al mejorarlo atraviesa filas.
+  goldCost: 80
+  levels:
+  - experienceCost: 25
+    damage: 10
+    fireInterval: 0.32
+    pierce: 0
+  - experienceCost: 50
+    damage: 13
+    fireInterval: 0.3
+    pierce: 1
+  - experienceCost: 90
+    damage: 16
+    fireInterval: 0.28
+    pierce: 2
   animatorController: {fileID: 9100000, guid: 1cbfc0a86a11b0249a286c37b3fd488f, type: 2}
   spellSFX: {fileID: 0}
-  damage: 15
-  projectileSpeed: 14
+  projectileSpeed: 16
   lifetime: 5
-  projectileScale: 1
   visualScale: 1
-  realColliderRadius: 0.2
+  realColliderRadius: 0.3
   colliderOffset: {x: 0, y: 0}
   effects:
   - {fileID: 11400000, guid: 880e6af9ec396af409aac8c21d0a383e, type: 2}
