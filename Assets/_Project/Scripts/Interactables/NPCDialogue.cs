@@ -198,7 +198,11 @@ public class NPCDialogue : MonoBehaviour
         PlayerControlLock.Lock(this);
 
         if (dialoguePanel != null)
+        {
             dialoguePanel.SetActive(true);
+            // El HUD (barra de hechizos, vida) comparte el canvas: el cuadro se mueve al final para dibujarse por encima
+            dialoguePanel.transform.SetAsLastSibling();
+        }
 
         // El contorno se pone con el panel ya activo (con el panel apagado el texto todavía no tiene material)
         if (dialogueText != null && dialogueText.outlineWidth < 0.1f)
