@@ -4,11 +4,11 @@ using Game.Interfaces;
 
 public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable
 {
-    [Header("Par·metros de PersecuciÛn")]
+    [Header("Par√°metros de Persecuci√≥n")]
     [SerializeField] private float baseMoveSpeed = 3.5f;
     [SerializeField] private float stopDistance = 0.5f;
 
-    [Header("Par·metros de Knockback")]
+    [Header("Par√°metros de Knockback")]
     [SerializeField] private float knockbackDuration = 0.2f;
 
     private float currentMoveSpeed;
@@ -43,17 +43,17 @@ public class EnemyAI : MonoBehaviour, ISlowable, IKnockbackable
             Vector2 direction = ((Vector2)playerTransform.position - rb.position).normalized;
             rb.MovePosition(rb.position + direction * currentMoveSpeed * Time.fixedDeltaTime);
 
-            // 3. Enviamos la direcciÛn actual al Blend Tree
+            // 3. Enviamos la direcci√≥n actual al Blend Tree
             UpdateAnimator(direction);
         }
         else
         {
-            // Si est· frenado, enviamos 0 para que no camine
+            // Si est√° frenado, enviamos 0 para que no camine
             UpdateAnimator(Vector2.zero);
         }
     }
 
-    // 4. MÈtodo para actualizar MoveX, MoveY e IsMoving
+    // 4. M√©todo para actualizar MoveX, MoveY e IsMoving
     private void UpdateAnimator(Vector2 dir)
     {
         if (animator == null) return;

@@ -10,64 +10,64 @@ public class BossController : MonoBehaviour
     [SerializeField] private SpriteRenderer bossSprite;
     [SerializeField] private Rigidbody2D rb;
 
-    [Header("AnimaciÛn (hoja de sprites)")]
-    [SerializeField] private BossSpriteAnimator visual;                 // Se busca solo en este GameObject si lo dej·s vacÌo
+    [Header("Animaci√≥n (hoja de sprites)")]
+    [SerializeField] private BossSpriteAnimator visual;                 // Se busca solo en este GameObject si lo dej√°s vac√≠o
     [SerializeField] private float introIdleTime = 1.0f;                // Segundos flotando con el ojo abierto antes del primer ataque
     [SerializeField] private float deathLingerTime = 1.0f;            // Segundos que queda el casco apagado antes de desaparecer
 
-    [Header("Comportamiento y P·nico de Velocidad")]
+    [Header("Comportamiento y P√°nico de Velocidad")]
     [SerializeField] private float bossMoveSpeed = 2.5f;               // Velocidad normal de movimiento
     [SerializeField] private float panicDistance = 4.0f;               // Distancia a la que acelera si el jugador se acerca
     [SerializeField] private float panicSpeedMultiplier = 1.8f;      // Multiplicador de velocidad al huir
     [SerializeField] private float directShootInterval = 3.0f;        // Tiempo entre disparos al jugador
     [SerializeField] private GameObject directBulletPrefab;           // Prefab del proyectil directo
 
-    [Header("IA de EvitaciÛn de Paredes")]
+    [Header("IA de Evitaci√≥n de Paredes")]
     [SerializeField] private float wallCheckDistance = 2.0f;          // Distancia del raycast para paredes
     [SerializeField] private LayerMask wallLayer;                      // Capa (Layer) de paredes
-    [SerializeField] private float strafeChangeInterval = 3.0f;        // Frecuencia para alternar direcciÛn de flanqueo
+    [SerializeField] private float strafeChangeInterval = 3.0f;        // Frecuencia para alternar direcci√≥n de flanqueo
     [SerializeField] private float roomCornerOffset = 6.0f;           // Distancia del centro a las esquinas de la sala
 
     [Header("Fase 3 - Torreta Central")]
     [SerializeField] private CentralTurret centralTurretPrefab;
     [SerializeField] private Transform turretSpawnPoint;
     [SerializeField] private float delayBeforeBullets = 2.0f;
-    [Tooltip("Dispara las balas en ·rea (ondas radiales) desde la torreta. Apagado = solo l·seres.")]
+    [Tooltip("Dispara las balas en √°rea (ondas radiales) desde la torreta. Apagado = solo l√°seres.")]
     [SerializeField] private bool phase3RadialBullets = false;
-    [Tooltip("Velocidad de giro de los l·seres de la torreta en grados por segundo. El dibujo de la torreta se sincroniza solo.")]
+    [Tooltip("Velocidad de giro de los l√°seres de la torreta en grados por segundo. El dibujo de la torreta se sincroniza solo.")]
     [SerializeField] private float turretRotationSpeed = 40f;
-    [Tooltip("Opcional: torreta ya puesta en la escena (con la escotilla cerrada desde el inicio). Si queda vacÌo, se busca sola en la escena.")]
+    [Tooltip("Opcional: torreta ya puesta en la escena (con la escotilla cerrada desde el inicio). Si queda vac√≠o, se busca sola en la escena.")]
     [SerializeField] private CentralTurret sceneTurret;
 
     [Header("Fase 4 - Centro de la sala")]
     [SerializeField] private float centerMoveSpeed = 5f;              // Velocidad con la que vuela al centro
-    [SerializeField] private float moveToCenterTimeout = 4f;          // Tiempo m·ximo para llegar al centro
+    [SerializeField] private float moveToCenterTimeout = 4f;          // Tiempo m√°ximo para llegar al centro
 
     [Header("Fase 4 - Giro con pinchos")]
     [SerializeField] private float spikeSpinDuration = 5f;            // Segundos girando y disparando pinchos
-    [SerializeField] private float spikeBurstInterval = 0.3f;         // Segundos entre r·fagas
-    [SerializeField] private int spikesPerBurst = 6;                  // Pinchos por r·faga (repartidos en cÌrculo)
-    [SerializeField] private float spikePatternSpin = 70f;            // Cu·nto gira el patrÛn de disparo (grados/seg)
+    [SerializeField] private float spikeBurstInterval = 0.3f;         // Segundos entre r√°fagas
+    [SerializeField] private int spikesPerBurst = 6;                  // Pinchos por r√°faga (repartidos en c√≠rculo)
+    [SerializeField] private float spikePatternSpin = 70f;            // Cu√°nto gira el patr√≥n de disparo (grados/seg)
     [SerializeField] private float spikeSpeed = 9f;
-    [SerializeField] private float spikeRangeMin = 4f;                // Hasta dÛnde vuelan antes de clavarse
+    [SerializeField] private float spikeRangeMin = 4f;                // Hasta d√≥nde vuelan antes de clavarse
     [SerializeField] private float spikeRangeMax = 9f;
-    [SerializeField] private float spikeStuckTime = 2.5f;             // Segundos que quedan clavados haciendo daÒo
+    [SerializeField] private float spikeStuckTime = 2.5f;             // Segundos que quedan clavados haciendo da√±o
     [SerializeField] private int spikeDamage = 15;
     [SerializeField] private float spikeScale = 1f;
 
-    [Header("Fase 4 - L·ser del ojo")]
-    [SerializeField] private int eyeLaserShots = 3;                   // L·seres seguidos
-    [SerializeField] private float eyeLaserCharge = 1.0f;             // Carga (el ojo brilla y la lÌnea fina apunta)
+    [Header("Fase 4 - L√°ser del ojo")]
+    [SerializeField] private int eyeLaserShots = 3;                   // L√°seres seguidos
+    [SerializeField] private float eyeLaserCharge = 1.0f;             // Carga (el ojo brilla y la l√≠nea fina apunta)
     [SerializeField] private float eyeLaserDuration = 2.0f;           // Segundos que dispara
-    [SerializeField] private float eyeLaserCooldown = 1.5f;           // Recarga entre l·seres
-    [SerializeField] private float eyeLaserFollowSpeed = 18f;          // QuÈ tan r·pido sigue al jugador (grados/seg). 18 = lento. M·s bajo = m·s f·cil
+    [SerializeField] private float eyeLaserCooldown = 1.5f;           // Recarga entre l√°seres
+    [SerializeField] private float eyeLaserFollowSpeed = 18f;          // Qu√© tan r√°pido sigue al jugador (grados/seg). 18 = lento. M√°s bajo = m√°s f√°cil
     [SerializeField] private float eyeLaserWidth = 1.2f;
-    [SerializeField] private int eyeLaserDamage = 30;                 // DaÒo por pulso (cada 0.5 s)
-    [SerializeField] private Vector2 eyeOffset = new Vector2(0f, 0.1f); // PosiciÛn del ojo respecto al centro del boss
+    [SerializeField] private int eyeLaserDamage = 30;                 // Da√±o por pulso (cada 0.5 s)
+    [SerializeField] private Vector2 eyeOffset = new Vector2(0f, 0.1f); // Posici√≥n del ojo respecto al centro del boss
 
     [Header("Misiles (Fase 1 y Fase 4)")]
     [SerializeField] private MissileStrike missileStrikePrefab;
-    [Tooltip("Pausa despuÈs del impacto (tiempo de la explosiÛn) antes de la siguiente tanda")]
+    [Tooltip("Pausa despu√©s del impacto (tiempo de la explosi√≥n) antes de la siguiente tanda")]
     [SerializeField] private float missileAftermath = 0.7f;
 
     [Header("Prefabs Horizontales / Direccionales (Fase 2)")]
@@ -84,20 +84,20 @@ public class BossController : MonoBehaviour
     [SerializeField] private string hWave2Name = "H_Wave_2";
     [SerializeField] private string hWave3Name = "H_Wave_3";
 
-    [Header("DuraciÛn del Rayo Visible")]
+    [Header("Duraci√≥n del Rayo Visible")]
     [SerializeField] private float laserDuration = 1.8f;
 
-    [Header("ConfiguraciÛn Wave 1")]
+    [Header("Configuraci√≥n Wave 1")]
     [SerializeField] private float startDelayWave1 = 0.0f;
     [SerializeField] private float telegraphDelayWave1 = 2.0f;
     [SerializeField] private float pauseAfterWave1 = 0.4f;
 
-    [Header("ConfiguraciÛn Wave 2")]
+    [Header("Configuraci√≥n Wave 2")]
     [SerializeField] private float startDelayWave2 = 0.2f;
     [SerializeField] private float telegraphDelayWave2 = 1.0f;
     [SerializeField] private float pauseAfterWave2 = 0.4f;
 
-    [Header("ConfiguraciÛn Wave 3 (Fuego Cruzado)")]
+    [Header("Configuraci√≥n Wave 3 (Fuego Cruzado)")]
     [SerializeField] private float startDelayWave3 = 0.2f;
     [SerializeField] private float telegraphDelayWave3 = 0.5f;
     [SerializeField] private float pauseAfterWave3 = 0.6f;
@@ -106,7 +106,7 @@ public class BossController : MonoBehaviour
     [Header("Premio al derrotar al boss")]
     [Tooltip("Prefab con el cofre (con el loot de este boss) y el portal. Aparece cuando el boss muere.")]
     [SerializeField] private GameObject rewardPrefab;
-    [Tooltip("DÛnde aparece el premio. Si queda vacÌo, aparece en el centro de la sala (BossRoomCenter).")]
+    [Tooltip("D√≥nde aparece el premio. Si queda vac√≠o, aparece en el centro de la sala (BossRoomCenter).")]
     [SerializeField] private Transform rewardSpawnPoint;
 
     [Header("Agotamiento (Vulnerable)")]
@@ -124,12 +124,12 @@ public class BossController : MonoBehaviour
     private bool isInvulnerable = false;
     private bool isDead = false;
 
-    // true solo mientras el boss est· en su etapa de ataque (ojo cerrado, flotando, moviÈndose y disparando)
+    // true solo mientras el boss est√° en su etapa de ataque (ojo cerrado, flotando, movi√©ndose y disparando)
     private bool isAttackActive = false;
-    private bool suppressDirectShots = false;   // true durante el ataque de la fase 4 (pinchos + l·ser)
+    private bool suppressDirectShots = false;   // true durante el ataque de la fase 4 (pinchos + l√°ser)
     private float lastHealth;
 
-    private BossMissileBattery battery;       // animaciÛn de los lanzamisiles (fase 1)
+    private BossMissileBattery battery;       // animaci√≥n de los lanzamisiles (fase 1)
     private CentralTurret activeTurretInstance;
     private bool turretIsPersistent = false;   // true = la torreta es la de la escena, no se instancia ni se destruye
     private Transform playerTransform;
@@ -140,7 +140,7 @@ public class BossController : MonoBehaviour
 
     private void Start()
     {
-        // Sintaxis segura de asignaciÛn de componentes
+        // Sintaxis segura de asignaci√≥n de componentes
         if (bossHealth == null) bossHealth = GetComponent(typeof(Health)) as Health;
         if (bossCollider == null) bossCollider = GetComponent(typeof(Collider2D)) as Collider2D;
         if (bossSprite == null) bossSprite = GetComponent(typeof(SpriteRenderer)) as SpriteRenderer;
@@ -152,7 +152,7 @@ public class BossController : MonoBehaviour
             Debug.LogWarning("BossController: no hay BossSpriteAnimator en el boss. Agregalo con Add Component para ver las animaciones.");
         }
 
-        // Lanzamisiles: se agrega solo si no est·
+        // Lanzamisiles: se agrega solo si no est√°
         battery = GetComponent(typeof(BossMissileBattery)) as BossMissileBattery;
         if (battery == null) battery = gameObject.AddComponent(typeof(BossMissileBattery)) as BossMissileBattery;
 
@@ -175,7 +175,7 @@ public class BossController : MonoBehaviour
         GameObject hw3 = GameObject.Find(hWave3Name);
         if (hw3 != null) hWave3Container = hw3.transform;
 
-        // OJO: hTelegraphPrefab puede quedar vacÌo a propÛsito. En la fase 2 el aviso lo da el emisor fijo
+        // OJO: hTelegraphPrefab puede quedar vac√≠o a prop√≥sito. En la fase 2 el aviso lo da el emisor fijo
         // de cada punto (se enciende durante el delay).
 
         if (turretSpawnPoint == null)
@@ -210,7 +210,7 @@ public class BossController : MonoBehaviour
 
         UpdatePhaseFromHealth();
 
-        // ReacciÛn visual al recibir daÒo (solo se nota si est· flotando o recargando)
+        // Reacci√≥n visual al recibir da√±o (solo se nota si est√° flotando o recargando)
         if (bossHealth != null)
         {
             float hp = bossHealth.CurrentHealth;
@@ -382,7 +382,7 @@ public class BossController : MonoBehaviour
             isAttackActive = true;
             yield return StartCoroutine(PlayVisual(BossSpriteAnimator.Anim.CloseEye));
 
-            // En la fase 4 el ataque arranca con la animaciÛn de pinchos (la maneja ExecutePhase4Routine)
+            // En la fase 4 el ataque arranca con la animaci√≥n de pinchos (la maneja ExecutePhase4Routine)
             if (visual != null && currentPhase != 4) visual.Play(BossSpriteAnimator.Anim.Attack);
 
             if (currentPhase == 1)
@@ -473,7 +473,7 @@ public class BossController : MonoBehaviour
 
         if (activeTurretInstance == null) yield break;
 
-        // Abre la escotilla y sube la torreta antes del aviso y los l·seres
+        // Abre la escotilla y sube la torreta antes del aviso y los l√°seres
         yield return StartCoroutine(activeTurretInstance.RaiseTurretRoutine());
 
         yield return StartCoroutine(activeTurretInstance.ShowTelegraphsRoutine(1.5f));
@@ -491,7 +491,7 @@ public class BossController : MonoBehaviour
 
         yield return new WaitForSeconds(1.0f);
 
-        // La torreta de la escena se queda (con la escotilla cerr·ndose); solo la instanciada se destruye
+        // La torreta de la escena se queda (con la escotilla cerr√°ndose); solo la instanciada se destruye
         if (!turretIsPersistent && activeTurretInstance != null)
         {
             Destroy(activeTurretInstance.gameObject);
@@ -499,7 +499,7 @@ public class BossController : MonoBehaviour
         }
     }
 
-    // ------------------------------------------------------------------ FASE 4: PINCHOS + L¡SER DEL OJO
+    // ------------------------------------------------------------------ FASE 4: PINCHOS + L√ÅSER DEL OJO
 
     private IEnumerator ExecutePhase4Routine()
     {
@@ -519,10 +519,10 @@ public class BossController : MonoBehaviour
         currentMoveMode = MovementMode.Stay;
         yield return new WaitForSeconds(0.3f);
 
-        // 2) Gira disparando pinchos en ·rea
+        // 2) Gira disparando pinchos en √°rea
         yield return StartCoroutine(SpikeSpinRoutine());
 
-        // 3) Guarda los pinchos, abre el ojo y dispara el l·ser grueso varias veces, con recarga entre cada uno
+        // 3) Guarda los pinchos, abre el ojo y dispara el l√°ser grueso varias veces, con recarga entre cada uno
         if (visual != null)
         {
             yield return StartCoroutine(PlayVisual(BossSpriteAnimator.Anim.SpikeRetract));
@@ -557,7 +557,7 @@ public class BossController : MonoBehaviour
         {
             t += Time.deltaTime;
 
-            // El patrÛn de disparo gira para un lado y en la segunda mitad para el otro
+            // El patr√≥n de disparo gira para un lado y en la segunda mitad para el otro
             float dir = (t < spikeSpinDuration * 0.5f) ? 1f : -1f;
             patternAngle += spikePatternSpin * dir * Time.deltaTime;
 
@@ -587,7 +587,7 @@ public class BossController : MonoBehaviour
 
     // ------------------------------------------------------------------ FASE 1: MISILES
 
-    // Se abren los lanzadores, salen 3 tandas de misiles y reciÈn al terminar la ˙ltima se cierran
+    // Se abren los lanzadores, salen 3 tandas de misiles y reci√©n al terminar la √∫ltima se cierran
     private IEnumerator ExecuteMissileSequence()
     {
         if (battery != null) yield return StartCoroutine(battery.OpenAndWait());
@@ -596,7 +596,7 @@ public class BossController : MonoBehaviour
         yield return StartCoroutine(MissileWaveStep(wave1Container, null, startDelayWave1, telegraphDelayWave1, pauseAfterWave1, false));
         yield return StartCoroutine(MissileWaveStep(wave2Container, null, startDelayWave2, telegraphDelayWave2, pauseAfterWave2, false));
 
-        // Tanda 3 (la ˙ltima: los lanzadores quedan vacÌos)
+        // Tanda 3 (la √∫ltima: los lanzadores quedan vac√≠os)
         if (startDelayWave3 > 0f) yield return new WaitForSeconds(startDelayWave3);
 
         if (wave3Container != null && wave3Container.childCount > 0)
@@ -612,7 +612,7 @@ public class BossController : MonoBehaviour
         if (battery != null) yield return StartCoroutine(battery.CloseAndWait());
     }
 
-    // Una tanda: disparan los lanzadores, aparecen los cÌrculos, caen los misiles y explotan
+    // Una tanda: disparan los lanzadores, aparecen los c√≠rculos, caen los misiles y explotan
     private IEnumerator MissileWaveStep(Transform containerA, Transform containerB, float startDelay, float telegraphDelay, float pauseAfter, bool isLastSalvo)
     {
         if (startDelay > 0f) yield return new WaitForSeconds(startDelay);
@@ -627,12 +627,12 @@ public class BossController : MonoBehaviour
             SpawnMissileWave(containerB, telegraphDelay, true);
         }
 
-        // Espera hasta el impacto de la ˙ltima zona + la explosiÛn
+        // Espera hasta el impacto de la √∫ltima zona + la explosi√≥n
         yield return new WaitForSeconds(telegraphDelay);
         yield return new WaitForSeconds(missileAftermath + pauseAfter);
     }
 
-    // Crea un misil en cada punto de la carpeta (cada uno pega "delay" segundos despuÈs)
+    // Crea un misil en cada punto de la carpeta (cada uno pega "delay" segundos despu√©s)
     private void SpawnMissileWave(Transform container, float delay, bool launchFromBoss)
     {
         if (container == null) return;
@@ -674,7 +674,7 @@ public class BossController : MonoBehaviour
             if (child == null) continue;
 
             // Los emisores (H_Emitter) son objetos FIJOS de la escena, hijos de cada punto P#.
-            // Nunca se instancian ni se destruyen: ac· solo se encienden como aviso previo al l·ser.
+            // Nunca se instancian ni se destruyen: ac√° solo se encienden como aviso previo al l√°ser.
             // Si el punto no tiene emisor (ej. los puntos verticales de la fase 1), simplemente se ignora.
             emitters[i] = child.GetComponentInChildren(typeof(Animator)) as Animator;
             if (emitters[i] != null) emitters[i].SetTrigger("TurnOn");
@@ -700,7 +700,7 @@ public class BossController : MonoBehaviour
             {
                 GameObject laser = Instantiate(lPrefab, child.position, child.rotation);
 
-                // Al l·ser se le entrega el Animator del emisor SOLO para que lo apague (TurnOff) al terminar.
+                // Al l√°ser se le entrega el Animator del emisor SOLO para que lo apague (TurnOff) al terminar.
                 LaserBeam beam = laser.GetComponent(typeof(LaserBeam)) as LaserBeam;
                 if (beam != null) beam.SetEmitter(emitters[i]);
             }
@@ -735,12 +735,12 @@ public class BossController : MonoBehaviour
         isAttackActive = false;
         StopAllCoroutines();
 
-        // Cortar la animaciÛn de lanzadores (devuelve el control al animador del boss) y borrar misiles en vuelo
+        // Cortar la animaci√≥n de lanzadores (devuelve el control al animador del boss) y borrar misiles en vuelo
         if (battery != null) battery.Abort();
         MissileStrike[] flying = FindObjectsByType<MissileStrike>(FindObjectsSortMode.None);
         for (int i = 0; i < flying.Length; i++) Destroy(flying[i].gameObject);
 
-        // Fase 4: borrar pinchos y l·ser del ojo, y enderezar el dibujo
+        // Fase 4: borrar pinchos y l√°ser del ojo, y enderezar el dibujo
         BossSpike[] spikes = FindObjectsByType<BossSpike>(FindObjectsSortMode.None);
         for (int i = 0; i < spikes.Length; i++) Destroy(spikes[i].gameObject);
         EyeLaser[] eyeLasers = FindObjectsByType<EyeLaser>(FindObjectsSortMode.None);

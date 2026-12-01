@@ -31,7 +31,7 @@ public class Health : MonoBehaviour, IDamageable
 
     public void TakeDamage(float damageAmount)
     {
-        // Si est· invulnerable o ya muriÛ, ignoramos el daÒo
+        // Si est√° invulnerable o ya muri√≥, ignoramos el da√±o
         if (isInvulnerable || isDead) return;
 
         currentHealth -= damageAmount;
@@ -45,7 +45,7 @@ public class Health : MonoBehaviour, IDamageable
         }
         else
         {
-            // 3. Disparamos la animaciÛn de daÒo si sigue vivo
+            // 3. Disparamos la animaci√≥n de da√±o si sigue vivo
             if (animator != null)
             {
                 animator.SetTrigger("Hurt");
@@ -71,14 +71,14 @@ public class Health : MonoBehaviour, IDamageable
             animator.SetBool("IsDead", true);
         }
 
-        // Apagamos los colliders y la IA para que no siga persiguiendo ni haciendo daÒo mientras muere
+        // Apagamos los colliders y la IA para que no siga persiguiendo ni haciendo da√±o mientras muere
         Collider2D col = GetComponent<Collider2D>();
         if (col != null) col.enabled = false;
 
         EnemyAI ai = GetComponent<EnemyAI>();
         if (ai != null) ai.enabled = false;
 
-        // Esperamos 1 segundo (duraciÛn de la animaciÛn de muerte) antes de destruir el GameObject
+        // Esperamos 1 segundo (duraci√≥n de la animaci√≥n de muerte) antes de destruir el GameObject
         Destroy(gameObject, 1.0f);
     }
 

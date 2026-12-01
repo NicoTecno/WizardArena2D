@@ -7,7 +7,7 @@ public enum ElementType { Fire, Ice, Lightning, Earth }
 [CreateAssetMenu(fileName = "NewElementData", menuName = "Wizard/Element Data")]
 public class ElementData : ScriptableObject
 {
-    [Header("ConfiguraciÛn B·sica")]
+    [Header("Configuraci√≥n B√°sica")]
     public ElementType elementType;
     public string elementName;
     public Color elementColor = Color.red;
@@ -18,14 +18,14 @@ public class ElementData : ScriptableObject
     [Header("Efectos Sonoros")]
     public AudioClip spellSFX;
 
-    [Header("Par·metros del Proyectil")]
+    [Header("Par√°metros del Proyectil")]
     public float damage = 10f;
     public float projectileSpeed = 15f;
     public float lifetime = 3f;
     public float projectileScale = 1f;
 
-    [Header("Ajustes de TamaÒo y ColisiÛn")]
-    public float visualScale = 2f;         // QuÈ tan GRANDE se ve el dibujo (ej: 2.5 para Fireball)
+    [Header("Ajustes de Tama√±o y Colisi√≥n")]
+    public float visualScale = 2f;         // Qu√© tan GRANDE se ve el dibujo (ej: 2.5 para Fireball)
     public float realColliderRadius = 0.2f; // El radio REAL de choque en el mundo (ej: 0.2)
     public Vector2 colliderOffset = Vector2.zero; // Para centrar el choque en la cabeza
 

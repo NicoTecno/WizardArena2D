@@ -6,28 +6,28 @@ public class LaserBeam : MonoBehaviour
     [Header("Referencias")]
     [SerializeField] private Transform rayBody;                // El objeto hijo RayBody que escala y choca
 
-    [Header("DetecciÛn de Paredes")]
+    [Header("Detecci√≥n de Paredes")]
     [SerializeField] private LayerMask wallLayer;            // Capa asignada a paredes
 
-    [Header("OrientaciÛn")]
-    // El sprite del emisor apunta hacia ABAJO sin rotar, y los puntos de spawn (P1, P2...) est·n rotados
-    // para que el emisor mire hacia adentro de la sala. Eso significa que la direcciÛn real del rayo es
-    // "abajo" local del punto (-up), no su "right". Este offset gira el l·ser -90∞ al nacer para que su eje X
-    // (el que se escala y el que usa el Raycast) coincida con la direcciÛn del emisor.
-    // Si alg˙n dÌa el rayo sale 90∞ desfasado, prob· con 0 o con 90 desde el Inspector.
+    [Header("Orientaci√≥n")]
+    // El sprite del emisor apunta hacia ABAJO sin rotar, y los puntos de spawn (P1, P2...) est√°n rotados
+    // para que el emisor mire hacia adentro de la sala. Eso significa que la direcci√≥n real del rayo es
+    // "abajo" local del punto (-up), no su "right". Este offset gira el l√°ser -90¬∞ al nacer para que su eje X
+    // (el que se escala y el que usa el Raycast) coincida con la direcci√≥n del emisor.
+    // Si alg√∫n d√≠a el rayo sale 90¬∞ desfasado, prob√° con 0 o con 90 desde el Inspector.
     [SerializeField] private float beamAngleOffset = -90f;
 
-    [Header("ConfiguraciÛn de DaÒo")]
+    [Header("Configuraci√≥n de Da√±o")]
     [SerializeField] private int damage = 15;
     [SerializeField] private float damageInterval = 0.4f;
 
-    [Header("ConfiguraciÛn de AnimaciÛn y Emisor")]
+    [Header("Configuraci√≥n de Animaci√≥n y Emisor")]
     [SerializeField] private float shootDuration = 0.3f;
     [SerializeField] private float holdDuration = 1.8f;
     [SerializeField] private float targetScaleX = 50f;
 
     // El emisor es un objeto FIJO de la escena (hijo del punto P#). Lo asigna el BossController con SetEmitter().
-    // Este l·ser nunca lo instancia ni lo destruye: solo le manda TurnOff al terminar (el TurnOn lo manda el BossController).
+    // Este l√°ser nunca lo instancia ni lo destruye: solo le manda TurnOff al terminar (el TurnOn lo manda el BossController).
     private Animator emitterAnimator;
     private bool emitterTurnedOff = false;
 
@@ -46,7 +46,7 @@ public class LaserBeam : MonoBehaviour
 
     private void Start()
     {
-        // Alinear el l·ser con la direcciÛn real del emisor (ver beamAngleOffset)
+        // Alinear el l√°ser con la direcci√≥n real del emisor (ver beamAngleOffset)
         transform.Rotate(0f, 0f, beamAngleOffset);
 
         if (rayBody == null)
@@ -54,7 +54,7 @@ public class LaserBeam : MonoBehaviour
             rayBody = transform.Find("RayBody");
         }
 
-        // Prefabs simples (ej. el l·ser de la torreta): sin hijo RayBody, el propio objeto es el rayo
+        // Prefabs simples (ej. el l√°ser de la torreta): sin hijo RayBody, el propio objeto es el rayo
         if (rayBody == null)
         {
             rayBody = transform;
@@ -66,7 +66,7 @@ public class LaserBeam : MonoBehaviour
             initialBodyScale = rayBody.localScale;
             rayBody.localScale = new Vector3(0f, initialBodyScale.y, initialBodyScale.z);
 
-            // Ancho real del sprite en unidades (ej. 7.68). Sin esto el rayo saldrÌa mucho m·s largo de lo que mide el raycast.
+            // Ancho real del sprite en unidades (ej. 7.68). Sin esto el rayo saldr√≠a mucho m√°s largo de lo que mide el raycast.
             SpriteRenderer bodyRenderer = rayBody.GetComponent(typeof(SpriteRenderer)) as SpriteRenderer;
             if (bodyRenderer != null && bodyRenderer.sprite != null)
             {
@@ -76,8 +76,8 @@ public class LaserBeam : MonoBehaviour
 
         originPosition = transform.position;
 
-        // El emisor ya se encendiÛ (TurnOn) desde el BossController al empezar el aviso.
-        // No se vuelve a mandar TurnOn ac·: un trigger repetido queda "pegado" en el Animator.
+        // El emisor ya se encendi√≥ (TurnOn) desde el BossController al empezar el aviso.
+        // No se vuelve a mandar TurnOn ac√°: un trigger repetido queda "pegado" en el Animator.
 
         StartCoroutine(ExtendAndHoldRoutine());
     }
@@ -150,7 +150,7 @@ public class LaserBeam : MonoBehaviour
 
     private void OnDestroy()
     {
-        // Seguro: si este l·ser se destruye por cualquier motivo, el emisor fijo no se queda encendido
+        // Seguro: si este l√°ser se destruye por cualquier motivo, el emisor fijo no se queda encendido
         TurnOffEmitter();
     }
 

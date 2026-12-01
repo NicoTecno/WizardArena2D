@@ -7,7 +7,7 @@ public class LightningStrike : MonoBehaviour
 
     private void Start()
     {
-        // El rayo desaparece r·pidamente tras caer
+        // El rayo desaparece r√°pidamente tras caer
         Destroy(gameObject, duration);
     }
 
