@@ -1,13 +1,12 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using TMPro; // Necesario para TextMeshPro
 
 public class SpellCaster : MonoBehaviour
 {
     [Header("Referencias")]
     [SerializeField] private Transform firePoint;
     [SerializeField] private GameObject projectilePrefab;
-    [SerializeField] private TMP_Text elementText; // Referencia al texto del HUD
 
     [Header("Elementos Disponibles (1, 2, 3, 4)")]
     [SerializeField] private ElementData[] elements;
@@ -19,13 +18,17 @@ public class SpellCaster : MonoBehaviour
     private ElementData currentElement;
     private Camera mainCamera;
 
+    /// <summary>Se dispara al cambiar de hechizo (lo escucha el HUD).</summary>
+    public event Action<ElementData> ElementChanged;
+    public ElementData CurrentElement => currentElement;
+
     private void Awake()
     {
         mainCamera = Camera.main;
 
         if (elements != null && elements.Length > 0)
         {
-            SelectElement(0); // Selecciona e inicializa el primer elemento en la UI
+            SelectElement(0); // Empieza con el primer elemento
         }
     }
 
@@ -60,17 +63,8 @@ public class SpellCaster : MonoBehaviour
         if (index >= 0 && index < elements.Length && elements[index] != null)
         {
             currentElement = elements[index];
-            UpdateUI();
+            ElementChanged?.Invoke(currentElement);
             Debug.Log($"Elemento cambiado a: <color=#{ColorUtility.ToHtmlStringRGB(currentElement.elementColor)}>{currentElement.elementName}</color>");
-        }
-    }
-
-    private void UpdateUI()
-    {
-        if (elementText != null && currentElement != null)
-        {
-            elementText.text = "Elemento: " + currentElement.elementName;
-            elementText.color = currentElement.elementColor;
         }
     }
 

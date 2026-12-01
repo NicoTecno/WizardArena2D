@@ -13,9 +13,15 @@ MonoBehaviour:
   m_Name: SO_Lightning
   m_EditorClassIdentifier: Assembly-CSharp::ElementData
   elementType: 2
-  elementName: Lightning
+  elementName: Rayo
   elementColor: {r: 1, g: 0.9011407, b: 0, a: 1}
+  animatorController: {fileID: 0}
+  spellSFX: {fileID: 0}
   damage: 15
   projectileSpeed: 14
   lifetime: 3
+  projectileScale: 1
+  visualScale: 2
+  realColliderRadius: 0.2
+  colliderOffset: {x: 0, y: 0}
   effects: []

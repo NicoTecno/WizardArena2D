@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SO_Fire
   m_EditorClassIdentifier: Assembly-CSharp::ElementData
   elementType: 0
-  elementName: Fire
+  elementName: Fuego
   elementColor: {r: 1, g: 0, b: 0, a: 1}
   animatorController: {fileID: 9100000, guid: f008201c85c7d0e46a428bab283b1168, type: 2}
   spellSFX: {fileID: 8300000, guid: f2e2dbc3cda9b8f46beacc9da9e41e88, type: 3}

@@ -13,27 +13,6 @@ public class LightningStrike : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player") || collision.transform.root.CompareTag("Player"))
-        {
-            Health health = collision.GetComponent(typeof(Health)) as Health;
-            if (health == null) health = collision.GetComponentInParent(typeof(Health)) as Health;
-            if (health == null) health = collision.transform.root.GetComponent(typeof(Health)) as Health;
-
-            if (health != null)
-            {
-                health.TakeDamage(damage);
-            }
-            else
-            {
-                PlayerHealth pHealth = collision.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-                if (pHealth == null) pHealth = collision.GetComponentInParent(typeof(PlayerHealth)) as PlayerHealth;
-                if (pHealth == null) pHealth = collision.transform.root.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-
-                if (pHealth != null)
-                {
-                    pHealth.TakeDamage(damage);
-                }
-            }
-        }
+        PlayerDamage.TryDamage(collision, damage);
     }
 }

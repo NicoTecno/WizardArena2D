@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SO_Ice
   m_EditorClassIdentifier: Assembly-CSharp::ElementData
   elementType: 1
-  elementName: Ice
+  elementName: Hielo
   elementColor: {r: 0.0141509175, g: 0.895301, b: 1, a: 1}
   animatorController: {fileID: 9100000, guid: 1cbfc0a86a11b0249a286c37b3fd488f, type: 2}
   spellSFX: {fileID: 0}

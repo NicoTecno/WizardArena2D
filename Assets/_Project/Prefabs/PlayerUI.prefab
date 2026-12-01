@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1460236871395164701}
   - component: {fileID: 2702207861794098867}
   - component: {fileID: 3865542775202343215}
+  - component: {fileID: 3838274922771152772}
   m_Layer: 5
   m_Name: PlayerUI
   m_TagString: Untagged
@@ -119,6 +120,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Game.UI.BossHealthBar
   barContainer: {fileID: 1992968563939007610}
   healthSlider: {fileID: 7063390079970958060}
+--- !u!114 &3838274922771152772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1031892980171605578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 851348dc7b41aae4d814c638e7242413, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.UI.PlayerHUD
+  healthBarFill: {fileID: 3324404205074664795}
+  elementText: {fileID: 8458500890655234185}
 --- !u!1 &1727466581381998770
 GameObject:
   m_ObjectHideFlags: 0

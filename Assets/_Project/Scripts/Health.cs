@@ -1,73 +1,90 @@
-using System.Collections;
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 using Game.Interfaces;
 
+/// <summary>
+/// Única fuente de verdad de vida y daño: la usan enemigos, boss y jugador (PlayerHealth hereda de acá).
+/// </summary>
 public class Health : MonoBehaviour, IDamageable
 {
     [SerializeField] private float maxHealth = 100f;
+    [Tooltip("Opcional: barra de vida que se actualiza sola")]
     [SerializeField] private Slider healthSlider;
+    [Tooltip("Segundos sin recibir daño después de un golpe. 0 = sin protección (enemigos y boss)")]
+    [SerializeField] private float invulnerabilityAfterHit = 0f;
 
     private float currentHealth;
-    private bool isInvulnerable = false;
-    private Animator animator; // 1. Guardamos la referencia al Animator
-    private bool isDead = false;
+    private bool isInvulnerableByState;
+    private float invulnerableUntil;
+    private bool isDead;
+    private Animator animator;
 
     public float MaxHealth => maxHealth;
     public float CurrentHealth => currentHealth;
-    public bool IsInvulnerable => isInvulnerable;
+    public bool IsDead => isDead;
+    public bool IsInvulnerable => isInvulnerableByState || Time.time < invulnerableUntil;
+    protected float InvulnerabilityAfterHit => invulnerabilityAfterHit;
 
-    private void Awake()
+    /// <summary>Se dispara cada vez que cambia la vida.</summary>
+    public event Action Changed;
+
+    /// <summary>Se dispara una sola vez, al llegar a cero.</summary>
+    public event Action Died;
+
+    protected virtual void Awake()
     {
         currentHealth = maxHealth;
-        animator = GetComponent<Animator>(); // 2. Obtenemos el Animator del objeto
-        UpdateUI();
+        animator = GetComponent<Animator>();
+        UpdateSlider();
     }
 
+    /// <summary>Invulnerabilidad sin tiempo límite (el boss la usa mientras ataca).</summary>
     public void SetInvulnerable(bool state)
     {
-        isInvulnerable = state;
+        isInvulnerableByState = state;
+    }
+
+    /// <summary>Protege durante "seconds" (dash, golpe recibido). No acorta una protección más larga.</summary>
+    public void GrantInvulnerability(float seconds)
+    {
+        invulnerableUntil = Mathf.Max(invulnerableUntil, Time.time + seconds);
     }
 
     public void TakeDamage(float damageAmount)
     {
-        // Si está invulnerable o ya murió, ignoramos el daño
-        if (isInvulnerable || isDead) return;
+        if (isDead || IsInvulnerable || damageAmount <= 0f) return;
 
-        currentHealth -= damageAmount;
-        currentHealth = Mathf.Max(currentHealth, 0f);
-
-        UpdateUI();
+        currentHealth = Mathf.Max(currentHealth - damageAmount, 0f);
+        UpdateSlider();
+        Changed?.Invoke();
 
         if (currentHealth <= 0f)
         {
-            Die();
+            isDead = true;
+            OnDeath();
+            Died?.Invoke();
+            return;
         }
-        else
-        {
-            // 3. Disparamos la animación de daño si sigue vivo
-            if (animator != null)
-            {
-                animator.SetTrigger("Hurt");
-            }
-        }
+
+        if (invulnerabilityAfterHit > 0f) GrantInvulnerability(invulnerabilityAfterHit);
+        OnDamaged();
     }
 
-    private void UpdateUI()
+    /// <summary>Reacción a un golpe que no mata.</summary>
+    protected virtual void OnDamaged()
     {
-        if (healthSlider != null)
-        {
-            healthSlider.value = currentHealth / maxHealth;
-        }
-    }
-
-    private void Die()
-    {
-        isDead = true;
-
         if (animator != null)
         {
-            // 4. Activamos el estado de muerte en el Animator
+            animator.SetTrigger("Hurt");
+        }
+    }
+
+    /// <summary>Muerte por defecto (enemigos y boss).</summary>
+    protected virtual void OnDeath()
+    {
+        if (animator != null)
+        {
             animator.SetBool("IsDead", true);
         }
 
@@ -85,11 +102,11 @@ public class Health : MonoBehaviour, IDamageable
         Destroy(gameObject, 1.0f);
     }
 
-    private void Start()
+    private void UpdateSlider()
     {
-        if (CompareTag("Boss") && Game.UI.BossHealthBar.Instance != null)
+        if (healthSlider != null)
         {
-            Game.UI.BossHealthBar.Instance.RegisterBoss(this);
+            healthSlider.value = currentHealth / maxHealth;
         }
     }
 }

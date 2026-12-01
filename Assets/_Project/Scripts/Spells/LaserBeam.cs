@@ -156,46 +156,17 @@ public class LaserBeam : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (IsPlayer(collision))
+        if (PlayerDamage.TryDamage(collision, damage))
         {
-            TryApplyDamage(collision);
             nextDamageTime = Time.time + damageInterval;
         }
     }
 
     private void OnTriggerStay2D(Collider2D collision)
     {
-        if (Time.time >= nextDamageTime && IsPlayer(collision))
+        if (Time.time >= nextDamageTime && PlayerDamage.TryDamage(collision, damage))
         {
-            TryApplyDamage(collision);
             nextDamageTime = Time.time + damageInterval;
-        }
-    }
-
-    private bool IsPlayer(Collider2D collision)
-    {
-        return collision.CompareTag("Player") || collision.transform.root.CompareTag("Player");
-    }
-
-    private void TryApplyDamage(Collider2D collision)
-    {
-        Health health = collision.GetComponent(typeof(Health)) as Health;
-        if (health == null) health = collision.GetComponentInParent(typeof(Health)) as Health;
-        if (health == null) health = collision.transform.root.GetComponent(typeof(Health)) as Health;
-
-        if (health != null)
-        {
-            health.TakeDamage(damage);
-            return;
-        }
-
-        PlayerHealth pHealth = collision.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-        if (pHealth == null) pHealth = collision.GetComponentInParent(typeof(PlayerHealth)) as PlayerHealth;
-        if (pHealth == null) pHealth = collision.transform.root.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-
-        if (pHealth != null)
-        {
-            pHealth.TakeDamage(damage);
         }
     }
 }

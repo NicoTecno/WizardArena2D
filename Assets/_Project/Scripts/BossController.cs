@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Game.Core;
 using Game.Interfaces;
 
 public class BossController : MonoBehaviour, IHandlesOwnDeath
@@ -104,6 +105,10 @@ public class BossController : MonoBehaviour, IHandlesOwnDeath
     [SerializeField] private float pauseAfterWave3 = 0.6f;
     [SerializeField] private float crossfireOffset = 0.15f;
 
+    [Header("Progreso")]
+    [Tooltip("Nivel que se marca como completado en la partida al derrotar a este boss")]
+    [SerializeField] private int levelNumber = 1;
+
     [Header("Agotamiento (Vulnerable)")]
     [SerializeField] private float exhaustionDuration = 5.0f;
 
@@ -187,7 +192,11 @@ public class BossController : MonoBehaviour, IHandlesOwnDeath
             turretIsPersistent = true;
         }
 
-        if (bossHealth != null) lastHealth = bossHealth.CurrentHealth;
+        if (bossHealth != null)
+        {
+            lastHealth = bossHealth.CurrentHealth;
+            if (Game.UI.BossHealthBar.Instance != null) Game.UI.BossHealthBar.Instance.RegisterBoss(bossHealth);
+        }
 
         StartCoroutine(MainBossLoop());
         StartCoroutine(DirectShootRoutine());
@@ -729,6 +738,7 @@ public class BossController : MonoBehaviour, IHandlesOwnDeath
         isDead = true;
         isAttackActive = false;
         StopAllCoroutines();
+        GameState.RegisterLevelCompleted(levelNumber);
 
         // Cortar la animación de lanzadores (devuelve el control al animador del boss) y borrar misiles en vuelo
         if (battery != null) battery.Abort();

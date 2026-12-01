@@ -1,9 +1,9 @@
+using Game.Core;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.UI;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace Game.UI
@@ -19,17 +19,15 @@ namespace Game.UI
         private static DeathScreen current;
 
         private CanvasGroup group;
-        private string targetScene;
         private float elapsed;
         private bool leaving;
 
-        public static void Show(string sceneName)
+        public static void Show()
         {
             if (current != null) return;
 
             GameObject go = new GameObject("DeathScreen");
             current = go.AddComponent<DeathScreen>();
-            current.targetScene = sceneName;
             current.Build();
 
             PlayerControlLock.Lock(current);
@@ -119,8 +117,8 @@ namespace Game.UI
             if (leaving || elapsed < FadeTime) return;
             leaving = true;
 
-            Time.timeScale = 1f;
-            SceneManager.LoadScene(targetScene);
+            // SceneFlow reanuda el tiempo recién cuando la pantalla ya está cubierta
+            SceneFlow.LoadHub();
         }
 
         private void OnDestroy()

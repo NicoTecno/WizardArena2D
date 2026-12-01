@@ -20,32 +20,8 @@ public class BossProjectile : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        // 1. Comprobar si el impacto fue contra el Jugador
-        if (collision.CompareTag("Player") || collision.transform.root.CompareTag("Player"))
+        if (PlayerDamage.TryDamage(collision, damage))
         {
-            // 2. Buscar componente 'Health' usando paréntesis normales ()
-            Health health = collision.GetComponent(typeof(Health)) as Health;
-            if (health == null) health = collision.GetComponentInParent(typeof(Health)) as Health;
-            if (health == null) health = collision.transform.root.GetComponent(typeof(Health)) as Health;
-
-            if (health != null)
-            {
-                health.TakeDamage(damage);
-            }
-            else
-            {
-                // 3. Buscar componente 'PlayerHealth' usando paréntesis normales ()
-                PlayerHealth pHealth = collision.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-                if (pHealth == null) pHealth = collision.GetComponentInParent(typeof(PlayerHealth)) as PlayerHealth;
-                if (pHealth == null) pHealth = collision.transform.root.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-
-                if (pHealth != null)
-                {
-                    pHealth.TakeDamage(damage);
-                }
-            }
-
-            // Destruir el proyectil
             Destroy(gameObject);
         }
     }
