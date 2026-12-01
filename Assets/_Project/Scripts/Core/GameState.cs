@@ -10,15 +10,112 @@ namespace Game.Core
     /// </summary>
     public static class GameState
     {
-        private const string FileName = "save.json";
         public const int MaxSpellLevel = 3;
+        public const int SlotCount = 3;
+        private const string SlotPreference = "WizardArena.Slot";
+
+        private static int slot;
 
         private static SaveData data;
 
         /// <summary>Se dispara cuando cambia algún dato (para actualizar la interfaz).</summary>
         public static event Action Changed;
 
-        public static string SavePath => Path.Combine(Application.persistentDataPath, FileName);
+        /// <summary>Ranura activa (1 a 3). Se recuerda entre sesiones; la 1 es el archivo de guardado de siempre.</summary>
+        public static int Slot
+        {
+            get
+            {
+                if (slot == 0) slot = Mathf.Clamp(PlayerPrefs.GetInt(SlotPreference, 1), 1, SlotCount);
+                return slot;
+            }
+        }
+
+        /// <summary>Archivo de una ranura. La ranura 1 sigue siendo save.json, así que las partidas viejas siguen funcionando.</summary>
+        public static string PathFor(int slotNumber)
+        {
+            return Path.Combine(Application.persistentDataPath, slotNumber == 1 ? "save.json" : $"save_slot{slotNumber}.json");
+        }
+
+        public static string SavePath => PathFor(Slot);
+
+        /// <summary>Resumen de una ranura para mostrar en los menús, sin cargarla.</summary>
+        public struct SlotSummary
+        {
+            public bool exists;
+            public int gold, experience, highestLevelCompleted, deaths, spellsOwned;
+            public System.DateTime lastWrite;
+        }
+
+        public static SlotSummary Peek(int slotNumber)
+        {
+            SlotSummary summary = new SlotSummary();
+            string path = PathFor(slotNumber);
+            if (!File.Exists(path)) return summary;
+
+            try
+            {
+                SaveData saved = JsonUtility.FromJson<SaveData>(File.ReadAllText(path));
+                if (saved == null) return summary;
+
+                summary.exists = true;
+                summary.gold = saved.gold;
+                summary.experience = saved.experience;
+                summary.highestLevelCompleted = saved.highestLevelCompleted;
+                summary.deaths = saved.deaths;
+                summary.spellsOwned = saved.spells.FindAll(s => s.owned).Count;
+                summary.lastWrite = File.GetLastWriteTime(path);
+            }
+            catch (Exception e) when (e is ArgumentException || e is IOException || e is UnauthorizedAccessException)
+            {
+                summary.exists = false;
+            }
+            return summary;
+        }
+
+        public static bool AnySave()
+        {
+            for (int i = 1; i <= SlotCount; i++)
+            {
+                if (File.Exists(PathFor(i))) return true;
+            }
+            return false;
+        }
+
+        private static void RememberSlot(int slotNumber)
+        {
+            slot = Mathf.Clamp(slotNumber, 1, SlotCount);
+            PlayerPrefs.SetInt(SlotPreference, slot);
+            PlayerPrefs.Save();
+        }
+
+        /// <summary>Cambia a otra ranura (la actual se guarda antes). La nueva se carga al usarla.</summary>
+        public static void SelectSlot(int slotNumber)
+        {
+            Save();
+            RememberSlot(slotNumber);
+            data = null;
+            Changed?.Invoke();
+        }
+
+        /// <summary>Empieza una partida desde cero en esa ranura, pisando lo que hubiera.</summary>
+        public static void NewGame(int slotNumber)
+        {
+            RememberSlot(slotNumber);
+            string path = PathFor(slot);
+            if (File.Exists(path)) File.Delete(path);
+            data = SaveData.CreateNew();
+            Save();
+            Changed?.Invoke();
+        }
+
+        public static void DeleteSlot(int slotNumber)
+        {
+            if (slotNumber == Slot) data = null;
+            string path = PathFor(slotNumber);
+            if (File.Exists(path)) File.Delete(path);
+            Changed?.Invoke();
+        }
 
         public static int Gold => Data.gold;
         public static int Experience => Data.experience;
@@ -79,6 +176,7 @@ namespace Game.Core
 
         public static void RegisterLevelCompleted(int level)
         {
+            if (level > Data.highestLevelCompleted) GameAudio.Play("level_complete", 1f, 0f);
             Data.highestLevelCompleted = Mathf.Max(Data.highestLevelCompleted, level);
             Save();
             Changed?.Invoke();
@@ -201,6 +299,7 @@ namespace Game.Core
         private static void Initialize()
         {
             data = null;
+            slot = 0;
             Changed = null;
             Application.quitting -= Save;
             Application.quitting += Save;

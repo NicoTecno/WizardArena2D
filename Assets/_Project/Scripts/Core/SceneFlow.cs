@@ -14,6 +14,7 @@ namespace Game.Core
         // Los nombres de escena se escriben una sola vez, acá
         public const string HubScene = "Scene_Hub";
         public const string DungeonScene = "SampleScene";
+        public const string MenuScene = "Scene_MainMenu";
 
         private const float FadeTime = 0.25f;
 
@@ -26,6 +27,11 @@ namespace Game.Core
         public static void LoadHub()
         {
             Load(HubScene);
+        }
+
+        public static void LoadMenu()
+        {
+            Load(MenuScene);
         }
 
         public static void Load(string sceneName)
