@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class TelegraphBeam : MonoBehaviour
 {
-    [Header("Detección de Paredes")]
+    [Header("DetecciÃ³n de Paredes")]
     [SerializeField] private LayerMask wallLayer;
     [SerializeField] private float maxDistance = 50f;
 

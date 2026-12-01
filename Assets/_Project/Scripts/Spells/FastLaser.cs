@@ -7,7 +7,7 @@ public class FastLaser : MonoBehaviour
 
     private void Start()
     {
-        // Se destruye automáticamente después de 0.3 segundos
+        // Se destruye automÃ¡ticamente despuÃ©s de 0.3 segundos
         Destroy(gameObject, lifeTime);
     }
 

@@ -16,7 +16,7 @@ public static class AddEmittersToWaves
         GameObject emitterPrefab = FindEmitterPrefab();
         if (emitterPrefab == null)
         {
-            Debug.LogError("No encontré un prefab llamado '" + EmitterPrefabName + "' en el proyecto.");
+            Debug.LogError("No encontrÃ© un prefab llamado '" + EmitterPrefabName + "' en el proyecto.");
             return;
         }
 
@@ -47,7 +47,7 @@ public static class AddEmittersToWaves
             }
         }
 
-        Debug.Log("H_Emitter agregados: " + added + " | puntos que ya tenían emisor: " + skipped);
+        Debug.Log("H_Emitter agregados: " + added + " | puntos que ya tenÃ­an emisor: " + skipped);
     }
 
     private static GameObject FindEmitterPrefab()

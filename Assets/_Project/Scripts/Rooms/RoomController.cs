@@ -5,7 +5,7 @@ using Unity.Cinemachine; // Namespace oficial de Cinemachine 3
 
 namespace Game.Rooms
 {
-    // Clase auxiliar para definir en el Inspector qué enemigo nace en qué punto
+    // Clase auxiliar para definir en el Inspector quÃ© enemigo nace en quÃ© punto
     [System.Serializable]
     public class SpawnData
     {
@@ -15,14 +15,14 @@ namespace Game.Rooms
 
     public class RoomController : MonoBehaviour
     {
-        [Header("Configuración de la Sala")]
+        [Header("ConfiguraciÃ³n de la Sala")]
         [SerializeField] private List<SpawnData> spawnDataList = new List<SpawnData>();
         [SerializeField] private RoomTrigger roomTrigger;
 
         [Header("Bloqueo de Sala (Puertas/Paredes)")]
         [SerializeField] private List<GameObject> doorsToLock = new List<GameObject>();
 
-        [Header("Cámara de Sala")]
+        [Header("CÃ¡mara de Sala")]
         [SerializeField] private CinemachineCamera roomCamera;
 
         private List<GameObject> spawnedEnemies = new List<GameObject>();
@@ -47,7 +47,7 @@ namespace Game.Rooms
 
             isRoomActive = true;
 
-            // Subimos prioridad para que la cámara enfoque la sala
+            // Subimos prioridad para que la cÃ¡mara enfoque la sala
             if (roomCamera != null)
             {
                 roomCamera.Priority.Value = 20;
@@ -64,7 +64,7 @@ namespace Game.Rooms
             {
                 if (data.point != null && data.enemyPrefab != null)
                 {
-                    // Instancia el enemigo específico asignado a este punto exacto
+                    // Instancia el enemigo especÃ­fico asignado a este punto exacto
                     GameObject enemy = Instantiate(data.enemyPrefab, data.point.position, Quaternion.identity);
                     spawnedEnemies.Add(enemy);
                 }
@@ -93,7 +93,7 @@ namespace Game.Rooms
 
             SetDoorsState(false);
 
-            // Desactivamos la cámara fija de la sala
+            // Desactivamos la cÃ¡mara fija de la sala
             if (roomCamera != null)
             {
                 roomCamera.Priority.Value = 0;
@@ -110,7 +110,7 @@ namespace Game.Rooms
                 Instantiate(rewardPrefab, rewardSpawnPoint.position, Quaternion.identity);
             }
 
-            Debug.Log("¡Sala Limpia!");
+            Debug.Log("Â¡Sala Limpia!");
         }
 
         private void SetDoorsState(bool locked)

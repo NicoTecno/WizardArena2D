@@ -9,22 +9,22 @@
         public class LootDrop
         {
             public string name = "Premio";      // Nombre descriptivo (ej: "Monedas", "Exp")
-            public GameObject prefab;           // Prefab del Ìtem a instanciar
-            public int minAmount = 1;           // Cantidad mÌnima si sale
-            public int maxAmount = 1;           // Cantidad m·xima si sale
+            public GameObject prefab;           // Prefab del √≠tem a instanciar
+            public int minAmount = 1;           // Cantidad m√≠nima si sale
+            public int maxAmount = 1;           // Cantidad m√°xima si sale
             [Range(0f, 100f)]
             public float chance = 100f;         // Probabilidad (%) de que este premio salga. 100 = siempre
         }
 
-        [Header("ConfiguraciÛn del Cofre")]
+        [Header("Configuraci√≥n del Cofre")]
         [SerializeField] private GameObject interactionPrompt;
         [SerializeField] private Transform lootSpawnPoint;
 
         [Header("Posibles premios (de este cofre / este boss)")]
         [SerializeField] private List<LootDrop> lootTable = new List<LootDrop>();
 
-        [Header("Rangos de InteracciÛn")]
-        [Tooltip("Distancia exacta en metros entre los bordes fÌsicos para permitir la apertura.")]
+        [Header("Rangos de Interacci√≥n")]
+        [Tooltip("Distancia exacta en metros entre los bordes f√≠sicos para permitir la apertura.")]
         [SerializeField] private float interactionDistance = 0.5f;
 
         [Header("Referencias de Colliders")]
@@ -101,7 +101,7 @@
 
             if (interactionPrompt != null) interactionPrompt.SetActive(false);
 
-            Debug.Log("°Cofre Abierto!");
+            Debug.Log("¬°Cofre Abierto!");
 
             SpawnLoot();
         }
@@ -114,7 +114,7 @@
             {
                 if (drop == null || drop.prefab == null) continue;
 
-                // øSale este premio? (tirada de probabilidad)
+                // ¬øSale este premio? (tirada de probabilidad)
                 if (Random.Range(0f, 100f) > drop.chance) continue;
 
                 int min = Mathf.Max(0, drop.minAmount);

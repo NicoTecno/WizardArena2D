@@ -67,8 +67,8 @@ public class BossSpriteAnimator : MonoBehaviour
         // Fase 4 (roja): pinchos. Usan los mismos cuadros que Attack, pero separados
         new ClipDef(11, 4, 12f, false),        // SpikeSprout: le salen los pinchos (una sola vez)
         new ClipDef(14, 5, 12f, true),         // SpikeHold: pinchos afuera mientras gira
-        new ClipDef(11, 8, 14f, false, true),  // SpikeRetract: guarda los pinchos (Attack al revés)
-        new ClipDef(6, 5, 12f, false, true),   // EyeOpen: abre el ojo (CloseEye al revés)
+        new ClipDef(11, 8, 14f, false, true),  // SpikeRetract: guarda los pinchos (Attack al revÃ©s)
+        new ClipDef(6, 5, 12f, false, true),   // EyeOpen: abre el ojo (CloseEye al revÃ©s)
     };
 
     // Centro del cuerpo de cada frame, en pixeles de la celda de 160x160 (X desde la izquierda, Y desde ARRIBA).

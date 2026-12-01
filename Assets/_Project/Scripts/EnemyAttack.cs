@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class EnemyAttack : MonoBehaviour
 {
-    [Header("Par·metros de Ataque")]
+    [Header("Par√°metros de Ataque")]
     [SerializeField] private float attackDamage = 15f;
     [SerializeField] private float attackInterval = 1.0f; // Tiempo en segundos entre cada ataque
 

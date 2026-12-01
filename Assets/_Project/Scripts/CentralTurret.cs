@@ -7,7 +7,7 @@ public class CentralTurret : MonoBehaviour
     [SerializeField] private Animator hatchAnimator;
     [SerializeField] private Animator turretAnimator;
     [SerializeField] private GameObject turretVisualObject;
-    [Tooltip("Objeto vacÌo que contiene los firePoints. Es lo ˙nico que rota por cÛdigo.")]
+    [Tooltip("Objeto vac√≠o que contiene los firePoints. Es lo √∫nico que rota por c√≥digo.")]
     [SerializeField] private Transform rotatingWeaponsContainer;
 
     [Header("Nombres de estados del Animator (exactos)")]
@@ -16,11 +16,11 @@ public class CentralTurret : MonoBehaviour
     [SerializeField] private string turretSpinState = "turret_spin";
 
     [Header("Escotilla")]
-    [Tooltip("Segundos que dura la animaciÛn de abrir / cerrar la escotilla")]
+    [Tooltip("Segundos que dura la animaci√≥n de abrir / cerrar la escotilla")]
     [SerializeField] private float hatchAnimTime = 0.5f;
 
-    [Header("SincronÌa del giro dibujado")]
-    [Tooltip("DuraciÛn en segundos del clip turret_spin con el Animator a velocidad 1")]
+    [Header("Sincron√≠a del giro dibujado")]
+    [Tooltip("Duraci√≥n en segundos del clip turret_spin con el Animator a velocidad 1")]
     [SerializeField] private float spinClipLength = 1f;
     [Tooltip("Grados de giro que cubre un loop del clip (4 brazos iguales = 90)")]
     [SerializeField] private float degreesPerSpinLoop = 90f;
@@ -36,12 +36,12 @@ public class CentralTurret : MonoBehaviour
     [Tooltip("Tienen que ser HIJOS de rotatingWeaponsContainer")]
     [SerializeField] private Transform[] firePoints;
 
-    [Header("ConfiguraciÛn de RotaciÛn")]
+    [Header("Configuraci√≥n de Rotaci√≥n")]
     [SerializeField] private float rotationSpeed = 45f;
-    [Tooltip("Marcalo para que los l·seres giren en sentido contrario")]
+    [Tooltip("Marcalo para que los l√°seres giren en sentido contrario")]
     [SerializeField] private bool reverseLaserRotation = true;
 
-    [Header("ConfiguraciÛn Disparo en ¡rea (Onda Radial)")]
+    [Header("Configuraci√≥n Disparo en √Årea (Onda Radial)")]
     [SerializeField] private int bulletsPerWave = 12;
     [SerializeField] private float offsetStep = 15f;
     [SerializeField] private float bulletFireInterval = 2.0f;
@@ -64,7 +64,7 @@ public class CentralTurret : MonoBehaviour
         else
             ValidateFirePoints();
 
-        // Estado inicial: torreta oculta y escotilla CERRADA (primer frame de la animaciÛn de abrir, congelado)
+        // Estado inicial: torreta oculta y escotilla CERRADA (primer frame de la animaci√≥n de abrir, congelado)
         if (turretVisualObject != null)
             turretVisualObject.SetActive(false);
 
@@ -90,7 +90,7 @@ public class CentralTurret : MonoBehaviour
         foreach (Transform p in firePoints)
         {
             if (p != null && !p.IsChildOf(rotatingWeaponsContainer))
-                Debug.LogWarning($"CentralTurret: {p.name} no es hijo de {rotatingWeaponsContainer.name}, los l·seres no van a girar.", this);
+                Debug.LogWarning($"CentralTurret: {p.name} no es hijo de {rotatingWeaponsContainer.name}, los l√°seres no van a girar.", this);
         }
     }
 
@@ -123,7 +123,7 @@ public class CentralTurret : MonoBehaviour
         hatchAnimator.speed = 0f;   // y la congela
     }
 
-    // Cierra la escotilla reproduciendo la animaciÛn de abrir al revÈs
+    // Cierra la escotilla reproduciendo la animaci√≥n de abrir al rev√©s
     private IEnumerator CloseHatchRoutine()
     {
         if (hatchAnimator == null) yield break;
@@ -140,7 +140,7 @@ public class CentralTurret : MonoBehaviour
         hatchCoroutine = null;
     }
 
-    // Sincroniza la velocidad del dibujo con la rotaciÛn real de los l·seres
+    // Sincroniza la velocidad del dibujo con la rotaci√≥n real de los l√°seres
     private void ApplySpinSpeed()
     {
         if (turretAnimator == null) return;
@@ -159,7 +159,7 @@ public class CentralTurret : MonoBehaviour
         PlayState(turretAnimator, turretSpinState);
     }
 
-    // Muestra la torreta si nadie la mostrÛ todavÌa (caso: no se usÛ la secuencia de subida)
+    // Muestra la torreta si nadie la mostr√≥ todav√≠a (caso: no se us√≥ la secuencia de subida)
     private void EnsureTurretVisible()
     {
         if (turretShown) return;
@@ -172,7 +172,7 @@ public class CentralTurret : MonoBehaviour
     }
 
     // Abre la escotilla, sube la torreta y deja el giro dibujado andando.
-    // NO activa la rotaciÛn de l·seres ni las balas: eso lo decide quien la llama.
+    // NO activa la rotaci√≥n de l√°seres ni las balas: eso lo decide quien la llama.
     public IEnumerator RaiseTurretRoutine()
     {
         turretShown = true; // evita que EnsureTurretVisible se adelante a la secuencia

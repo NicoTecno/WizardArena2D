@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class BossProjectile : MonoBehaviour
 {
-    [Header("Configuración de Movimiento y Daño")]
+    [Header("ConfiguraciÃ³n de Movimiento y DaÃ±o")]
     [SerializeField] private float speed = 7f;         // Velocidad con la que se desplaza la bala
     [SerializeField] private int damage = 10;
     [SerializeField] private float lifetime = 4f;
@@ -23,7 +23,7 @@ public class BossProjectile : MonoBehaviour
         // 1. Comprobar si el impacto fue contra el Jugador
         if (collision.CompareTag("Player") || collision.transform.root.CompareTag("Player"))
         {
-            // 2. Buscar componente 'Health' usando paréntesis normales ()
+            // 2. Buscar componente 'Health' usando parÃ©ntesis normales ()
             Health health = collision.GetComponent(typeof(Health)) as Health;
             if (health == null) health = collision.GetComponentInParent(typeof(Health)) as Health;
             if (health == null) health = collision.transform.root.GetComponent(typeof(Health)) as Health;
@@ -34,7 +34,7 @@ public class BossProjectile : MonoBehaviour
             }
             else
             {
-                // 3. Buscar componente 'PlayerHealth' usando paréntesis normales ()
+                // 3. Buscar componente 'PlayerHealth' usando parÃ©ntesis normales ()
                 PlayerHealth pHealth = collision.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
                 if (pHealth == null) pHealth = collision.GetComponentInParent(typeof(PlayerHealth)) as PlayerHealth;
                 if (pHealth == null) pHealth = collision.transform.root.GetComponent(typeof(PlayerHealth)) as PlayerHealth;

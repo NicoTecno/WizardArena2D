@@ -33,14 +33,14 @@ public class PlayerHealth : MonoBehaviour
     {
         if (healthBarFill != null)
         {
-            // Modifica la barra en una proporción de 0.0 a 1.0
+            // Modifica la barra en una proporciÃ³n de 0.0 a 1.0
             healthBarFill.fillAmount = currentHealth / maxHealth;
         }
     }
 
     private void Die()
     {
-        Debug.Log("¡El Player ha muerto!");
+        Debug.Log("Â¡El Player ha muerto!");
         UnityEngine.SceneManagement.SceneManager.LoadScene(
             UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex
         );

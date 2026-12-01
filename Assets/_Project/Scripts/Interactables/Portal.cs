@@ -4,12 +4,12 @@ using UnityEngine.InputSystem;
 
 public class Portal : MonoBehaviour
 {
-    [Header("Configuración de Destino")]
+    [Header("ConfiguraciÃ³n de Destino")]
     [Tooltip("Nombre exacto de la escena a la que debe viajar este portal.")]
     [SerializeField] private string targetSceneName = "SampleScene";
 
-    [Header("UI de Interacción")]
-    [Tooltip("Arrastrar aquí el objeto o Canvas hijo que tiene la imagen/texto de la 'E'")]
+    [Header("UI de InteracciÃ³n")]
+    [Tooltip("Arrastrar aquÃ­ el objeto o Canvas hijo que tiene la imagen/texto de la 'E'")]
     [SerializeField] private GameObject interactionPrompt;
 
     private bool isPlayerInRange = false;

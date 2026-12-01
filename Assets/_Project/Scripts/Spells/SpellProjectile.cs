@@ -36,7 +36,7 @@ public class SpellProjectile : MonoBehaviour
             circleCol.offset = data.colliderOffset / scale;
         }
 
-        // 3. Visuales y Animación
+        // 3. Visuales y AnimaciÃ³n
         if (anim != null)
         {
             if (data.animatorController != null)
@@ -59,7 +59,7 @@ public class SpellProjectile : MonoBehaviour
             audioSource.Play();
         }
 
-        // 5. Física y Rotación
+        // 5. FÃ­sica y RotaciÃ³n
         rb.linearVelocity = direction * data.projectileSpeed;
 
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
@@ -74,8 +74,8 @@ public class SpellProjectile : MonoBehaviour
         if (collision.CompareTag("Player")) return;
         if (collision.isTrigger) return;
 
-        Debug.Log($"[Proyectil] Chocó con: {collision.gameObject.name} (Tag: {collision.tag})");
-        // 1. Aplicar daño
+        Debug.Log($"[Proyectil] ChocÃ³ con: {collision.gameObject.name} (Tag: {collision.tag})");
+        // 1. Aplicar daÃ±o
         if (collision.TryGetComponent<IDamageable>(out var damageable))
         {
             damageable.TakeDamage(currentData.damage);
@@ -93,17 +93,17 @@ public class SpellProjectile : MonoBehaviour
             }
         }
 
-        // 3. Manejo de Impacto y Destrucción
+        // 3. Manejo de Impacto y DestrucciÃ³n
         StartCoroutine(HandleImpact());
     }
 
     private System.Collections.IEnumerator HandleImpact()
     {
-        // Frenar el proyectil y desactivar colisiones para que no vuelva a dañar
+        // Frenar el proyectil y desactivar colisiones para que no vuelva a daÃ±ar
         rb.linearVelocity = Vector2.zero;
         if (TryGetComponent<Collider2D>(out var col)) col.enabled = false;
 
-        // Si tiene animador, gatillar animación de choque y esperar a que termine
+        // Si tiene animador, gatillar animaciÃ³n de choque y esperar a que termine
         if (anim != null && anim.enabled)
         {
             anim.SetTrigger("Hit");
