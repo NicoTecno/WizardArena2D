@@ -70,6 +70,7 @@ public class SpellCaster : MonoBehaviour
         if (Keyboard.current.digit2Key.wasPressedThisFrame) SelectElement(1);
         if (Keyboard.current.digit3Key.wasPressedThisFrame) SelectElement(2);
         if (Keyboard.current.digit4Key.wasPressedThisFrame) SelectElement(3);
+        if (Keyboard.current.digit5Key.wasPressedThisFrame) SelectElement(4);
     }
 
     private static bool IsUsable(ElementData element)
@@ -88,7 +89,9 @@ public class SpellCaster : MonoBehaviour
             bool owned = GameState.GetSpell(element.elementType).owned;
             SelectionRejected?.Invoke(owned
                 ? $"{element.elementName}: activalo con EXP en el Grimorio"
-                : $"{element.elementName}: compralo en el Grimorio");
+                : element.exclusive
+                    ? "Hechizo secreto: todavía no lo encontraste"
+                    : $"{element.elementName}: compralo en el Grimorio");
             return;
         }
 

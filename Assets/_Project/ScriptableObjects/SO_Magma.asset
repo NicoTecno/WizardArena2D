@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f0ff3ed535a5a1479a8dd67ce46d83a, type: 3}
+  m_Name: SO_Magma
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  elementType: 4
+  elementName: Magma
+  elementColor: {r: 1, g: 0.42, b: 0.05, a: 1}
+  description: 'Un orbe de roca fundida: atraviesa enemigos y los deja ardiendo mucho
+    tiempo.'
+  goldCost: 0
+  exclusive: 1
+  unlockHint: Un pergamino ardiente se esconde en una sala secreta de la Forja de
+    lava.
+  levels:
+  - experienceCost: 0
+    damage: 20
+    fireInterval: 0.5
+    pierce: 1
+  - experienceCost: 60
+    damage: 27
+    fireInterval: 0.46
+    pierce: 2
+  - experienceCost: 110
+    damage: 35
+    fireInterval: 0.42
+    pierce: 3
+  animatorController: {fileID: 0}
+  spellSFX: {fileID: 0}
+  projectileSpeed: 11
+  lifetime: 3
+  visualScale: 1.7
+  realColliderRadius: 0.7
+  colliderOffset: {x: 0, y: 0}
+  effects:
+  - {fileID: 11400000, guid: 4faaca09e69291b4d8f4f3766dcf5da7, type: 2}

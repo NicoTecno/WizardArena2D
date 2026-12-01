@@ -3,7 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using Game.Spells.Effects;
 
-public enum ElementType { Fire, Ice, Lightning, Earth }
+// Los valores nuevos van siempre al final: el archivo de guardado guarda el número
+public enum ElementType { Fire, Ice, Lightning, Earth, Magma }
 
 /// <summary>Valores de un hechizo en un nivel concreto.</summary>
 [Serializable]
@@ -30,6 +31,10 @@ public class ElementData : ScriptableObject
     [Header("Economía")]
     [Tooltip("Oro para comprarlo en el Grimorio (el Fuego ya viene incluido)")]
     public int goldCost = 100;
+
+    [Tooltip("Hechizo que no se compra: se consigue en una sala secreta (mientras no se tenga, el Grimorio muestra la pista)")]
+    public bool exclusive;
+    [TextArea(1, 2)] public string unlockHint = "Se encuentra en algún lugar secreto.";
 
     [Header("Niveles (1, 2 y 3)")]
     public SpellLevel[] levels = { new SpellLevel(), new SpellLevel(), new SpellLevel() };
