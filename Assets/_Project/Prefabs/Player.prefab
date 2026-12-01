@@ -222,6 +222,10 @@ MonoBehaviour:
   dashDuration: 0.15
   dashCooldown: 0.8
   dashInvulnerabilityExtra: 0.1
+  dashPassThrough:
+    serializedVersion: 2
+    m_Bits: 2048
+  maxPassThroughExtension: 0.4
   audioSource: {fileID: 647059903603991061}
   dashSFX: {fileID: 8300000, guid: dd7786c062dacb04482c33fc81595795, type: 3}
   firePoint: {fileID: 2580954091894564468}
@@ -245,7 +249,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 96eca037067cb4c4c99b4a571b41f3df, type: 2}
   - {fileID: 11400000, guid: 6cf92c44f498c7f4eaf504897a5c5613, type: 2}
   - {fileID: 11400000, guid: 0c179f14a4b4e7e4792dd0b86435dab4, type: 2}
-  fireRate: 0.25
 --- !u!114 &7249623014219595771
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -261,6 +264,7 @@ MonoBehaviour:
   maxHealth: 100
   healthSlider: {fileID: 0}
   invulnerabilityAfterHit: 0.6
+  maxDamagePerHit: 0
   blinkInterval: 0.08
 --- !u!95 &118312490403814267
 Animator:

@@ -28,7 +28,9 @@ public class NPCDialogue : MonoBehaviour
         "Con W, A, S, D o las flechas te movés por el mapa.",
         "Con Click Izquierdo lanzás tu hechizo hacia el cursor.",
         "Con Espacio, mientras te movés, hacés un dash. Durante el dash no recibís daño.",
-        "Tenés 4 hechizos: cambialos con 1 (Fuego), 2 (Hielo), 3 (Rayo) y 4 (Tierra).",
+        "Empezás con el Fuego. Los enemigos y los cofres sueltan oro y experiencia (EXP).",
+        "En el Grimorio, a la izquierda del camino, comprás hechizos con oro y los activás o mejorás con EXP.",
+        "Cambiá de hechizo con 1 (Fuego), 2 (Hielo), 3 (Rayo) y 4 (Tierra).",
         "Cuando estés listo, andá hasta la cueva y apretá E para entrar."
     };
 

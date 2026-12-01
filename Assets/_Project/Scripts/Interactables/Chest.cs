@@ -9,9 +9,11 @@
         public class LootDrop
         {
             public string name = "Premio";      // Nombre descriptivo (ej: "Monedas", "Exp")
-            public GameObject prefab;           // Prefab del ítem a instanciar
-            public int minAmount = 1;           // Cantidad mínima si sale
-            public int maxAmount = 1;           // Cantidad máxima si sale
+            public GameObject prefab;           // Prefab del ítem a instanciar (con LootItem)
+            [Tooltip("Total de oro o EXP que entrega este premio")]
+            public int totalAmount = 10;
+            [Tooltip("En cuántas piezas se reparte")]
+            public int pieces = 1;
             [Range(0f, 100f)]
             public float chance = 100f;         // Probabilidad (%) de que este premio salga. 100 = siempre
         }
@@ -104,6 +106,10 @@
 
             Debug.Log("¡Cofre Abierto!");
 
+            // Se oscurece para que se note que ya está abierto
+            SpriteRenderer sprite = GetComponent<SpriteRenderer>();
+            if (sprite != null) sprite.color *= new Color(0.45f, 0.45f, 0.45f, 1f);
+
             SpawnLoot();
         }
 
@@ -118,14 +124,7 @@
                 // ¿Sale este premio? (tirada de probabilidad)
                 if (Random.Range(0f, 100f) > drop.chance) continue;
 
-                int min = Mathf.Max(0, drop.minAmount);
-                int max = Mathf.Max(min, drop.maxAmount);
-                int count = Random.Range(min, max + 1);
-
-                for (int i = 0; i < count; i++)
-                {
-                    Instantiate(drop.prefab, spawnPos, Quaternion.identity);
-                }
+                LootSpawner.Spawn(drop.prefab, spawnPos, drop.totalAmount, drop.pieces);
             }
         }
     }

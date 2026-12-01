@@ -17,7 +17,13 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float dashCooldown = 0.8f;
     [Tooltip("Segundos de invulnerabilidad que se suman al terminar el dash")]
     [SerializeField] private float dashInvulnerabilityExtra = 0.1f;
+    [Tooltip("Capas que se atraviesan durante el dash. Las paredes no van acá.")]
+    [SerializeField] private LayerMask dashPassThrough;
+    [Tooltip("Tiempo extra máximo para terminar de salir de un enemigo al final del dash")]
+    [SerializeField] private float maxPassThroughExtension = 0.4f;
     private PlayerHealth health;
+    private Collider2D bodyCollider;
+    private LayerMask normalExcludeLayers;
     private bool isDashing;
     private bool canDash = true;
 
@@ -39,6 +45,14 @@ public class PlayerController : MonoBehaviour
         if (mainCamera == null) mainCamera = Camera.main;
         if (audioSource == null) audioSource = GetComponent<AudioSource>();
         health = GetComponent<PlayerHealth>();
+        bodyCollider = GetComponent<Collider2D>();
+        normalExcludeLayers = rb.excludeLayers;
+    }
+
+    private void OnDisable()
+    {
+        // Si se corta el dash a la mitad, el jugador no queda atravesando enemigos
+        if (isDashing) rb.excludeLayers = normalExcludeLayers;
     }
 
     private void Update()
@@ -113,6 +127,8 @@ public class PlayerController : MonoBehaviour
             audioSource.PlayOneShot(dashSFX);
         }
 
+        // Atravesar enemigos para escapar cuando te rodean
+        rb.excludeLayers = normalExcludeLayers | dashPassThrough;
         rb.linearVelocity = moveInput * dashSpeed;
 
         // Protección durante el dash
@@ -121,7 +137,24 @@ public class PlayerController : MonoBehaviour
         yield return new WaitForSeconds(dashDuration);
         isDashing = false;
 
-        yield return new WaitForSeconds(dashCooldown);
+        // Si el dash termina encima de un enemigo, se sigue atravesando hasta salir
+        float extension = 0f;
+        while (extension < maxPassThroughExtension && IsOverlappingPassThrough())
+        {
+            if (health != null) health.GrantInvulnerability(dashInvulnerabilityExtra);
+            extension += Time.deltaTime;
+            yield return null;
+        }
+        rb.excludeLayers = normalExcludeLayers;
+
+        yield return new WaitForSeconds(Mathf.Max(0f, dashCooldown - extension));
         canDash = true;
+    }
+
+    private bool IsOverlappingPassThrough()
+    {
+        if (bodyCollider == null) return false;
+        Bounds bounds = bodyCollider.bounds;
+        return Physics2D.OverlapBox(bounds.center, bounds.size, 0f, dashPassThrough) != null;
     }
 }

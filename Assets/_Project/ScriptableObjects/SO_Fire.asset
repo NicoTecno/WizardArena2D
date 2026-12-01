@@ -15,13 +15,27 @@ MonoBehaviour:
   elementType: 0
   elementName: Fuego
   elementColor: {r: 1, g: 0, b: 0, a: 1}
+  description: "Equilibrado. El enemigo sigue ardiendo despu\xE9s del golpe."
+  goldCost: 0
+  levels:
+  - experienceCost: 0
+    damage: 15
+    fireInterval: 0.25
+    pierce: 0
+  - experienceCost: 50
+    damage: 19
+    fireInterval: 0.24
+    pierce: 0
+  - experienceCost: 90
+    damage: 24
+    fireInterval: 0.22
+    pierce: 0
   animatorController: {fileID: 9100000, guid: f008201c85c7d0e46a428bab283b1168, type: 2}
   spellSFX: {fileID: 8300000, guid: f2e2dbc3cda9b8f46beacc9da9e41e88, type: 3}
-  damage: 15
   projectileSpeed: 14
   lifetime: 3
-  projectileScale: 5
   visualScale: 5
   realColliderRadius: 0.5
   colliderOffset: {x: 0, y: 0}
-  effects: []
+  effects:
+  - {fileID: 11400000, guid: ff20c14e4295ed54685c881991716121, type: 2}

@@ -11,6 +11,7 @@ namespace Game.Core
     public static class GameState
     {
         private const string FileName = "save.json";
+        public const int MaxSpellLevel = 3;
 
         private static SaveData data;
 
@@ -95,6 +96,41 @@ namespace Game.Core
             return spell;
         }
 
+        // ------------------------------------------------------------ hechizos
+
+        public static ElementType SelectedSpell
+        {
+            get => Data.selectedSpell;
+            set => Data.selectedSpell = value;
+        }
+
+        /// <summary>Compra un hechizo con oro. Queda sin activar (nivel 0).</summary>
+        public static bool TryBuySpell(ElementType element, int goldCost)
+        {
+            SpellProgress spell = GetSpell(element);
+            if (spell.owned || goldCost < 0 || Data.gold < goldCost) return false;
+
+            Data.gold -= goldCost;
+            spell.owned = true;
+            Save();
+            Changed?.Invoke();
+            return true;
+        }
+
+        /// <summary>Activa (nivel 1) o sube de nivel un hechizo comprado, pagando con EXP.</summary>
+        public static bool TryUpgradeSpell(ElementType element, int experienceCost)
+        {
+            SpellProgress spell = GetSpell(element);
+            if (!spell.owned || spell.level >= MaxSpellLevel) return false;
+            if (experienceCost < 0 || Data.experience < experienceCost) return false;
+
+            Data.experience -= experienceCost;
+            spell.level++;
+            Save();
+            Changed?.Invoke();
+            return true;
+        }
+
         // ------------------------------------------------------------ archivo
 
         public static void Save()
@@ -134,6 +170,11 @@ namespace Game.Core
             }
 
             if (data == null) data = SaveData.CreateNew();
+
+            // El Fuego es el hechizo inicial: siempre disponible
+            SpellProgress fire = GetSpell(ElementType.Fire);
+            fire.owned = true;
+            fire.level = Mathf.Clamp(fire.level, 1, MaxSpellLevel);
         }
 
         public static void DeleteSave()

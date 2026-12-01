@@ -91,15 +91,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].name
-      value: Gold
+      value: Oro
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].name
-      value: Exp
+      value: EXP
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].amount
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
+      propertyPath: lootTable.Array.data[0].pieces
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].prefab
@@ -110,9 +114,21 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
+      propertyPath: lootTable.Array.data[1].pieces
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].prefab
       value: 
       objectReference: {fileID: 850651935094016026, guid: a5347efb7d65a474c9aa54be5af880f9, type: 3}
+    - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
+      propertyPath: lootTable.Array.data[0].totalAmount
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
+      propertyPath: lootTable.Array.data[1].totalAmount
+      value: 60
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

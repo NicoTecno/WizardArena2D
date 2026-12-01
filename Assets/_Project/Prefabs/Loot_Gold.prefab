@@ -147,7 +147,7 @@ CircleCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 2816
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -206,7 +206,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 10fe90a4bb17f824d92788465e5d616f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LootItem
-  itemName: Oro
+  type: 0
   amount: 10
   rb: {fileID: 0}
   dropForce: 3
+  pickupDelay: 0.4
+  magnetRadius: 5
+  magnetAcceleration: 40
+  collectDistance: 0.6

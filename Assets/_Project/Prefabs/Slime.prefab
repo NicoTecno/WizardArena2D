@@ -216,6 +216,7 @@ GameObject:
   - component: {fileID: 7421321384471602338}
   - component: {fileID: 2497472351605701293}
   - component: {fileID: 2956442634855551199}
+  - component: {fileID: 634856353312691155}
   m_Layer: 11
   m_Name: Slime
   m_TagString: Untagged
@@ -375,6 +376,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 100
   healthSlider: {fileID: 3250760787159274398}
+  invulnerabilityAfterHit: 0
+  maxDamagePerHit: 0
 --- !u!114 &7421321384471602338
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -426,6 +429,23 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &634856353312691155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4242515667171230821}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75dee85c4dec85140a212a8779f70918, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyLoot
+  goldPrefab: {fileID: 5928308191277645898, guid: 6ee8a665fa9583448973d105741c0822, type: 3}
+  gold: {x: 5, y: 7}
+  experiencePrefab: {fileID: 850651935094016026, guid: a5347efb7d65a474c9aa54be5af880f9, type: 3}
+  experience: {x: 4, y: 6}
+  piecesPerType: 2
 --- !u!1 &7423888369824651703
 GameObject:
   m_ObjectHideFlags: 0

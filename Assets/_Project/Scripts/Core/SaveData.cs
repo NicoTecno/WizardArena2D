@@ -26,6 +26,7 @@ namespace Game.Core
         public int experience;
         public int highestLevelCompleted;
         public int deaths;
+        public ElementType selectedSpell = ElementType.Fire;
         public List<SpellProgress> spells = new List<SpellProgress>();
 
         public static SaveData CreateNew()
