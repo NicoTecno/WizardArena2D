@@ -131,10 +131,13 @@ public class CentralTurret : MonoBehaviour
         int hash = Animator.StringToHash(hatchOpenState);
         if (!hatchAnimator.HasState(0, hash)) yield break;
 
-        hatchAnimator.speed = -1f;
-        hatchAnimator.Play(hash, 0, 1f);
-
-        yield return new WaitForSeconds(hatchAnimTime);
+        // El Animator no admite velocidad negativa: se recorre el clip del final al principio a mano
+        hatchAnimator.speed = 0f;
+        for (float t = 0f; t < hatchAnimTime; t += Time.deltaTime)
+        {
+            hatchAnimator.Play(hash, 0, 1f - t / hatchAnimTime);
+            yield return null;
+        }
 
         FreezeHatchClosed();
         hatchCoroutine = null;

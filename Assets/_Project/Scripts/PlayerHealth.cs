@@ -7,8 +7,31 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float maxHealth = 100f;
     private float currentHealth;
 
+    [Header("Invulnerabilidad")]
+    [Tooltip("Segundos sin recibir daño después de un golpe")]
+    [SerializeField] private float invulnerabilityAfterHit = 0.6f;
+    [SerializeField] private float blinkInterval = 0.08f;
+
+    [Header("Muerte")]
+    [Tooltip("Escena a la que se vuelve desde la pantalla de muerte")]
+    [SerializeField] private string hubSceneName = "Scene_Hub";
+
     [Header("Referencias de UI")]
     [SerializeField] private Image healthBarFill;
+
+    private SpriteRenderer spriteRenderer;
+    private float invulnerableUntil;
+    private float blinkUntil;
+    private bool isDead;
+
+    public bool IsDead => isDead;
+    public bool IsInvulnerable => Time.time < invulnerableUntil;
+    public float CurrentHealth => currentHealth;
+
+    private void Awake()
+    {
+        spriteRenderer = GetComponent<SpriteRenderer>();
+    }
 
     private void Start()
     {
@@ -16,8 +39,25 @@ public class PlayerHealth : MonoBehaviour
         UpdateHealthUI();
     }
 
+    private void Update()
+    {
+        // Parpadeo mientras dura la invulnerabilidad por golpe
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.enabled = Time.time >= blinkUntil || Mathf.FloorToInt(Time.time / blinkInterval) % 2 == 0;
+        }
+    }
+
+    /// <summary>Protege al jugador durante "seconds" (lo usa el dash). No acorta una protección más larga.</summary>
+    public void GrantInvulnerability(float seconds)
+    {
+        invulnerableUntil = Mathf.Max(invulnerableUntil, Time.time + seconds);
+    }
+
     public void TakeDamage(float amount)
     {
+        if (isDead || IsInvulnerable) return;
+
         currentHealth -= amount;
         currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth); // Evita valores negativos
 
@@ -26,7 +66,11 @@ public class PlayerHealth : MonoBehaviour
         if (currentHealth <= 0)
         {
             Die();
+            return;
         }
+
+        GrantInvulnerability(invulnerabilityAfterHit);
+        blinkUntil = Time.time + invulnerabilityAfterHit;
     }
 
     private void UpdateHealthUI()
@@ -40,9 +84,9 @@ public class PlayerHealth : MonoBehaviour
 
     private void Die()
     {
+        isDead = true;
+        blinkUntil = 0f;
         Debug.Log("¡El Player ha muerto!");
-        UnityEngine.SceneManagement.SceneManager.LoadScene(
-            UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex
-        );
+        Game.UI.DeathScreen.Show(hubSceneName);
     }
 }

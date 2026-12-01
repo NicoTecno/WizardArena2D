@@ -78,6 +78,9 @@ public class Health : MonoBehaviour, IDamageable
         EnemyAI ai = GetComponent<EnemyAI>();
         if (ai != null) ai.enabled = false;
 
+        // Quien maneja su propia muerte (el boss) se destruye solo cuando termina su secuencia
+        if (TryGetComponent<IHandlesOwnDeath>(out _)) return;
+
         // Esperamos 1 segundo (duración de la animación de muerte) antes de destruir el GameObject
         Destroy(gameObject, 1.0f);
     }

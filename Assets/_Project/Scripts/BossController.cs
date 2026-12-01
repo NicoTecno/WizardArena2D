@@ -1,8 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Game.Interfaces;
 
-public class BossController : MonoBehaviour
+public class BossController : MonoBehaviour, IHandlesOwnDeath
 {
     [Header("Referencias Principales")]
     [SerializeField] private Health bossHealth;
@@ -102,12 +103,6 @@ public class BossController : MonoBehaviour
     [SerializeField] private float telegraphDelayWave3 = 0.5f;
     [SerializeField] private float pauseAfterWave3 = 0.6f;
     [SerializeField] private float crossfireOffset = 0.15f;
-
-    [Header("Premio al derrotar al boss")]
-    [Tooltip("Prefab con el cofre (con el loot de este boss) y el portal. Aparece cuando el boss muere.")]
-    [SerializeField] private GameObject rewardPrefab;
-    [Tooltip("Dónde aparece el premio. Si queda vacío, aparece en el centro de la sala (BossRoomCenter).")]
-    [SerializeField] private Transform rewardSpawnPoint;
 
     [Header("Agotamiento (Vulnerable)")]
     [SerializeField] private float exhaustionDuration = 5.0f;
@@ -747,6 +742,12 @@ public class BossController : MonoBehaviour
         for (int i = 0; i < eyeLasers.Length; i++) Destroy(eyeLasers[i].gameObject);
         if (bossSprite != null) bossSprite.transform.rotation = Quaternion.identity;
 
+        // Balas y láseres que quedaron en pantalla: no deben dañar durante la muerte
+        BossProjectile[] bullets = FindObjectsByType<BossProjectile>(FindObjectsSortMode.None);
+        for (int i = 0; i < bullets.Length; i++) Destroy(bullets[i].gameObject);
+        LaserBeam[] beams = FindObjectsByType<LaserBeam>(FindObjectsSortMode.None);
+        for (int i = 0; i < beams.Length; i++) Destroy(beams[i].gameObject);
+
         if (rb != null) rb.linearVelocity = Vector2.zero;
         if (bossCollider != null) bossCollider.enabled = false;
 
@@ -759,28 +760,12 @@ public class BossController : MonoBehaviour
         StartCoroutine(DeathRoutine());
     }
 
-    private void SpawnReward()
-    {
-        if (rewardPrefab == null)
-        {
-            Debug.LogWarning("BossController: falta asignar 'Reward Prefab' (cofre + portal) en el Boss.");
-            return;
-        }
-
-        Vector3 pos;
-        if (rewardSpawnPoint != null) pos = rewardSpawnPoint.position;
-        else if (turretSpawnPoint != null) pos = turretSpawnPoint.position;
-        else pos = transform.position;
-
-        Instantiate(rewardPrefab, pos, Quaternion.identity);
-    }
-
     private IEnumerator DeathRoutine()
     {
         if (visual != null) yield return StartCoroutine(visual.PlayDeathAndWait());
         yield return new WaitForSeconds(deathLingerTime);
 
-        SpawnReward();
+        // El cofre y el portal los crea el RoomController de la sala al detectar que el boss ya no existe
         Destroy(gameObject);
     }
 }

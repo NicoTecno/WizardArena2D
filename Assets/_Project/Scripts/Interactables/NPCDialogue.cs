@@ -24,11 +24,16 @@ public class NPCDialogue : MonoBehaviour
     [SerializeField]
     private string[] lines = new string[]
     {
-        "Con W, A, S, D te movés por el mapa.",
-        "Con Click Izquierdo atacás lanzando tus hechizos hacia el cursor.",
-        "Con Espacio hacés un dash rápido para esquivar ataques.",
-        "Tenés 4 hechizos diferentes y los cambiás con las teclas 1, 2, 3 y 4."
+        "¡Hola! Para interactuar (hablarme, entrar a la cueva, abrir un cofre o usar un portal) acercate y apretá E.",
+        "Con W, A, S, D o las flechas te movés por el mapa.",
+        "Con Click Izquierdo lanzás tu hechizo hacia el cursor.",
+        "Con Espacio, mientras te movés, hacés un dash. Durante el dash no recibís daño.",
+        "Tenés 4 hechizos: cambialos con 1 (Fuego), 2 (Hielo), 3 (Rayo) y 4 (Tierra).",
+        "Cuando estés listo, andá hasta la cueva y apretá E para entrar."
     };
+
+    private const string ContinueHint =
+        "\n<size=70%><color=#9FD8FF>E / Espacio / Enter: continuar    Esc: cerrar</color></size>";
 
     private bool playerInRange = false;
     private bool isOpen = false;
@@ -129,7 +134,7 @@ public class NPCDialogue : MonoBehaviour
             }
 
             dialogueText.fontSize = 24f;
-            dialogueText.enableWordWrapping = true;
+            dialogueText.textWrappingMode = TextWrappingModes.Normal;
             dialogueText.alignment = TextAlignmentOptions.Center;
         }
     }
@@ -174,11 +179,13 @@ public class NPCDialogue : MonoBehaviour
         isOpen = true;
         currentLine = 0;
 
+        // Mientras se habla no se puede atacar ni hacer dash
+        PlayerControlLock.Lock(this);
+
         if (dialoguePanel != null)
             dialoguePanel.SetActive(true);
 
-        if (dialogueText != null)
-            dialogueText.text = lines[currentLine];
+        ShowCurrentLine();
 
         // Ocultar la [E] flotante mientras se está dialogando
         if (interactionPrompt != null)
@@ -190,8 +197,7 @@ public class NPCDialogue : MonoBehaviour
         currentLine++;
         if (lines != null && currentLine < lines.Length)
         {
-            if (dialogueText != null)
-                dialogueText.text = lines[currentLine];
+            ShowCurrentLine();
         }
         else
         {
@@ -199,10 +205,17 @@ public class NPCDialogue : MonoBehaviour
         }
     }
 
+    private void ShowCurrentLine()
+    {
+        if (dialogueText != null)
+            dialogueText.text = lines[currentLine] + ContinueHint;
+    }
+
     private void CloseDialogue()
     {
         isOpen = false;
         currentLine = 0;
+        PlayerControlLock.Unlock(this);
 
         if (dialoguePanel != null)
             dialoguePanel.SetActive(false);

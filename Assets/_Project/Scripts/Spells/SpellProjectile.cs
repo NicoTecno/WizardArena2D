@@ -9,6 +9,11 @@ public class SpellProjectile : MonoBehaviour
     [SerializeField] private Animator anim;
     [SerializeField] private AudioSource audioSource;
 
+    [Header("Impacto")]
+    [Tooltip("Duración del destello para hechizos sin animación de impacto")]
+    [SerializeField] private float flashDuration = 0.15f;
+
+    private static readonly int HitTrigger = Animator.StringToHash("Hit");
     private ElementData currentData;
 
     private void Awake()
@@ -103,14 +108,42 @@ public class SpellProjectile : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         if (TryGetComponent<Collider2D>(out var col)) col.enabled = false;
 
-        // Si tiene animador, gatillar animación de choque y esperar a que termine
-        if (anim != null && anim.enabled)
+        if (HasHitAnimation())
         {
-            anim.SetTrigger("Hit");
-            // Espera el tiempo del clip actual (o un breve retardo si no hay trigger configurado)
+            anim.SetTrigger(HitTrigger);
             yield return new WaitForSeconds(0.25f);
+        }
+        else
+        {
+            // Sin animación de impacto (fuego, rayo, tierra): destello corto que crece y se apaga
+            Vector3 startScale = transform.localScale;
+            Color startColor = spriteRenderer != null ? spriteRenderer.color : Color.white;
+
+            for (float t = 0f; t < flashDuration; t += Time.deltaTime)
+            {
+                float p = t / flashDuration;
+                transform.localScale = startScale * (1f + 0.6f * p);
+                if (spriteRenderer != null)
+                {
+                    Color c = startColor;
+                    c.a = startColor.a * (1f - p);
+                    spriteRenderer.color = c;
+                }
+                yield return null;
+            }
         }
 
         Destroy(gameObject);
+    }
+
+    private bool HasHitAnimation()
+    {
+        if (anim == null || !anim.enabled || anim.runtimeAnimatorController == null) return false;
+
+        foreach (AnimatorControllerParameter parameter in anim.parameters)
+        {
+            if (parameter.nameHash == HitTrigger) return true;
+        }
+        return false;
     }
 }

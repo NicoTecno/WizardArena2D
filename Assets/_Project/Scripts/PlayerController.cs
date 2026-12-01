@@ -15,6 +15,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float dashSpeed = 18f;
     [SerializeField] private float dashDuration = 0.15f;
     [SerializeField] private float dashCooldown = 0.8f;
+    [Tooltip("Segundos de invulnerabilidad que se suman al terminar el dash")]
+    [SerializeField] private float dashInvulnerabilityExtra = 0.1f;
+    private PlayerHealth health;
     private bool isDashing;
     private bool canDash = true;
 
@@ -35,6 +38,7 @@ public class PlayerController : MonoBehaviour
         if (anim == null) anim = GetComponent<Animator>();
         if (mainCamera == null) mainCamera = Camera.main;
         if (audioSource == null) audioSource = GetComponent<AudioSource>();
+        health = GetComponent<PlayerHealth>();
     }
 
     private void Update()
@@ -52,7 +56,8 @@ public class PlayerController : MonoBehaviour
             moveInput = moveInput.normalized;
 
             // 2. Lectura moderna de la tecla Espacio para Dash
-            if (Keyboard.current.spaceKey.wasPressedThisFrame && canDash && moveInput != Vector2.zero)
+            if (Keyboard.current.spaceKey.wasPressedThisFrame && canDash && moveInput != Vector2.zero
+                && !PlayerControlLock.IsLocked)
             {
                 StartCoroutine(PerformDash());
             }
@@ -109,6 +114,9 @@ public class PlayerController : MonoBehaviour
         }
 
         rb.linearVelocity = moveInput * dashSpeed;
+
+        // Protección durante el dash
+        if (health != null) health.GrantInvulnerability(dashDuration + dashInvulnerabilityExtra);
 
         yield return new WaitForSeconds(dashDuration);
         isDashing = false;

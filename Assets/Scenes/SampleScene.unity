@@ -20030,6 +20030,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Size.x
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Size.y
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Offset.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7627563330262158817, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: Lens.OrthographicSize
       value: 9.11468
@@ -21533,6 +21545,10 @@ PrefabInstance:
       propertyPath: m_DrawMode
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2494029282473272700, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 2570401778260449304, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5
@@ -21550,6 +21566,10 @@ PrefabInstance:
       value: Room_01
       objectReference: {fileID: 0}
     - target: {fileID: 7189272719189905047, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: doorsToLock.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7189272719189905047, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: spawnDataList.Array.data[0].enemyPrefab
       value: 
       objectReference: {fileID: 4242515667171230821, guid: f1c73594d5072314698b0e50d889fb82, type: 3}
@@ -21561,6 +21581,18 @@ PrefabInstance:
       propertyPath: spawnDataList.Array.data[2].enemyPrefab
       value: 
       objectReference: {fileID: 4242515667171230821, guid: f1c73594d5072314698b0e50d889fb82, type: 3}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Size.x
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Size.y
+      value: 12.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7591568109415852793, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_Offset.y
+      value: 2.25
+      objectReference: {fileID: 0}
     - target: {fileID: 7627563330262158817, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: Lens.OrthographicSize
       value: 9
@@ -21604,6 +21636,10 @@ PrefabInstance:
     - target: {fileID: 8378953545207652318, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8632743935363685205, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8716616638743157880, guid: 304a24e8a00d7f04286b4a1dd64292dc, type: 3}
       propertyPath: m_SpriteTilingProperty.drawMode
