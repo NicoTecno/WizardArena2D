@@ -17,8 +17,8 @@ MonoBehaviour:
   sceneName: Scene_Forge
   nextLevel: {fileID: 0}
   enemyHealthMultiplier: 1.3
-  enemyTint: {r: 1, g: 0.68, b: 0.52, a: 1}
+  enemyTint: {r: 1, g: 1, b: 1, a: 1}
   lootMultiplier: 1.5
-  bossSpriteSheet: boss_forge/boss_spritesheet
-  bossBatterySheet: boss_forge/boss_battery
-  bossSpikeSheet: boss_forge/boss_spike
+  bossSpriteSheet: 
+  bossBatterySheet: 
+  bossSpikeSheet: 
