@@ -33,6 +33,8 @@ public class SpellCaster : MonoBehaviour
     {
         HandleElementSelection();
 
+        if (PlayerControlLock.IsLocked) return;
+
         if (Mouse.current != null && Mouse.current.leftButton.isPressed)
         {
             if (Time.time >= nextFireTime)

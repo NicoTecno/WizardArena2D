@@ -201,7 +201,7 @@ MonoBehaviour:
   wallCheckDistance: 2
   wallLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 1024
   strafeChangeInterval: 3
   roomCornerOffset: 6
   centralTurretPrefab: {fileID: 7357322092517791270, guid: 7dd5e9c9ccb652249b6d5f2f3e543d6a, type: 3}
@@ -251,8 +251,6 @@ MonoBehaviour:
   telegraphDelayWave3: 0.5
   pauseAfterWave3: 0.6
   crossfireOffset: 0.15
-  rewardPrefab: {fileID: 6015817754858800953, guid: 0f01f79057ad99a46891970a4a4a7dee, type: 3}
-  rewardSpawnPoint: {fileID: 0}
   exhaustionDuration: 5
 --- !u!114 &4388563608341957733
 MonoBehaviour:
