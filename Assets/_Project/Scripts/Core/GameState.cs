@@ -117,6 +117,19 @@ namespace Game.Core
             return true;
         }
 
+        /// <summary>Entrega un hechizo exclusivo (pergamino de sala secreta). Devuelve false si ya se tenía.</summary>
+        public static bool UnlockSpell(ElementType element)
+        {
+            SpellProgress spell = GetSpell(element);
+            if (spell.owned) return false;
+
+            spell.owned = true;
+            spell.level = Mathf.Max(spell.level, 1);
+            Save();
+            Changed?.Invoke();
+            return true;
+        }
+
         /// <summary>Activa (nivel 1) o sube de nivel un hechizo comprado, pagando con EXP.</summary>
         public static bool TryUpgradeSpell(ElementType element, int experienceCost)
         {

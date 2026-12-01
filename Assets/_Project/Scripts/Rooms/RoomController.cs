@@ -30,6 +30,12 @@ namespace Game.Rooms
         private bool isRoomActive = false;
         private bool isRoomCleared = false;
 
+        /// <summary>Verdadero cuando se derrotó a todos los enemigos de la sala.</summary>
+        public bool IsCleared => isRoomCleared;
+
+        /// <summary>Se dispara una sola vez, al limpiar la sala.</summary>
+        public event System.Action Cleared;
+
         [Header("Recompensa de Sala (Opcional)")]
         [SerializeField] private GameObject rewardPrefab;
         [SerializeField] private Transform rewardSpawnPoint;
@@ -92,6 +98,7 @@ namespace Game.Rooms
         {
             isRoomCleared = true;
             isRoomActive = false;
+            Cleared?.Invoke();
 
             SetDoorsState(false);
 

@@ -17,14 +17,23 @@ namespace Game.UI
         [SerializeField] private Image healthBarFill;
         [SerializeField] private TMP_Text elementText;
 
+        private static PlayerHUD instance;
+
         private PlayerHealth health;
         private SpellCaster caster;
         private TMP_Text resourcesText;
         private TMP_Text noticeText;
         private float noticeUntil;
 
+        /// <summary>Muestra un aviso breve sobre el nombre del hechizo (pergaminos, pasadizos secretos...).</summary>
+        public static void Notify(string message)
+        {
+            if (instance != null) instance.ShowNotice(message);
+        }
+
         private void Start()
         {
+            instance = this;
             // Oro y EXP arriba a la izquierda; avisos encima del nombre del hechizo
             resourcesText = UIFactory.Text("Resources", transform, new Vector2(0f, 1f), new Vector2(30f, -25f),
                                            new Vector2(600f, 60f), 38f, TextAlignmentOptions.TopLeft);
@@ -61,6 +70,7 @@ namespace Game.UI
 
         private void OnDestroy()
         {
+            if (instance == this) instance = null;
             if (health != null) health.Changed -= RefreshHealth;
             if (caster != null)
             {
