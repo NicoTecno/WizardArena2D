@@ -16,6 +16,9 @@ public class Health : MonoBehaviour, IDamageable
     [Tooltip("Daño máximo que puede recibir de un solo golpe. 0 = sin límite. El boss lo usa para no saltarse fases")]
     [SerializeField] private float maxDamagePerHit = 0f;
 
+    [Tooltip("Opcional: de dónde salen las chispas y los números de daño (por defecto, el centro del objeto)")]
+    [SerializeField] private Transform feedbackAnchor;
+
     private float currentHealth;
     private bool isInvulnerableByState;
     private float invulnerableUntil;
@@ -25,6 +28,14 @@ public class Health : MonoBehaviour, IDamageable
     public float MaxHealth => maxHealth;
     public float CurrentHealth => currentHealth;
     public bool IsDead => isDead;
+
+    /// <summary>Punto donde se muestran chispas y números de daño.</summary>
+    public Vector2 FeedbackPoint => feedbackAnchor != null ? feedbackAnchor.position : transform.position;
+
+    public void SetFeedbackAnchor(Transform anchor)
+    {
+        feedbackAnchor = anchor;
+    }
     public bool IsInvulnerable => isInvulnerableByState || Time.time < invulnerableUntil;
     protected float InvulnerabilityAfterHit => invulnerabilityAfterHit;
 
@@ -77,11 +88,13 @@ public class Health : MonoBehaviour, IDamageable
         if (currentHealth <= 0f)
         {
             isDead = true;
+            Game.Core.CombatFeedback.Died(this);
             OnDeath();
             Died?.Invoke();
             return;
         }
 
+        Game.Core.CombatFeedback.Damaged(this, damageAmount);
         if (invulnerabilityAfterHit > 0f) GrantInvulnerability(invulnerabilityAfterHit);
         OnDamaged();
     }
