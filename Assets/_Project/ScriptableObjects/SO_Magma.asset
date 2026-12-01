@@ -15,25 +15,34 @@ MonoBehaviour:
   elementType: 4
   elementName: Magma
   elementColor: {r: 1, g: 0.42, b: 0.05, a: 1}
-  description: 'Un orbe de roca fundida: atraviesa enemigos y los deja ardiendo mucho
-    tiempo.'
+  description: "Hace brotar lava donde hagas clic: da\xF1a en \xE1rea y deja un charco
+    que sigue quemando."
   goldCost: 0
   exclusive: 1
   unlockHint: Un pergamino ardiente se esconde en una sala secreta de la Forja de
     lava.
+  areaSpell: 1
+  castRange: 9
+  areaVisuals: {fileID: 11400000, guid: e38a506186a21b749a0e46a3338cb838, type: 2}
   levels:
   - experienceCost: 0
     damage: 20
-    fireInterval: 0.5
-    pierce: 1
+    fireInterval: 0.8
+    pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 60
     damage: 27
-    fireInterval: 0.46
-    pierce: 2
+    fireInterval: 0.7
+    pierce: 0
+    areaRadius: 2.4
+    poolDuration: 3.8
   - experienceCost: 110
     damage: 35
-    fireInterval: 0.42
-    pierce: 3
+    fireInterval: 0.6
+    pierce: 0
+    areaRadius: 2.8
+    poolDuration: 4.6
   animatorController: {fileID: 0}
   spellSFX: {fileID: 0}
   projectileSpeed: 11

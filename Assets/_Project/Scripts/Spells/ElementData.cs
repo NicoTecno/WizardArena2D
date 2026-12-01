@@ -17,6 +17,10 @@ public class SpellLevel
     public float fireInterval = 0.25f;
     [Tooltip("Enemigos que atraviesa antes de impactar")]
     public int pierce = 0;
+    [Tooltip("Solo hechizos de área: radio del daño y del charco")]
+    public float areaRadius = 2f;
+    [Tooltip("Solo hechizos de área: segundos que dura el charco")]
+    public float poolDuration = 3f;
 }
 
 [CreateAssetMenu(fileName = "NewElementData", menuName = "Wizard/Element Data")]
@@ -35,6 +39,13 @@ public class ElementData : ScriptableObject
     [Tooltip("Hechizo que no se compra: se consigue en una sala secreta (mientras no se tenga, el Grimorio muestra la pista)")]
     public bool exclusive;
     [TextArea(1, 2)] public string unlockHint = "Se encuentra en algún lugar secreto.";
+
+    [Header("Hechizo de área (en vez de proyectil)")]
+    [Tooltip("Al hacer clic cae en el punto elegido en vez de salir disparado")]
+    public bool areaSpell;
+    [Tooltip("Distancia máxima a la que se puede lanzar")]
+    public float castRange = 9f;
+    public AreaSpellVisuals areaVisuals;
 
     [Header("Niveles (1, 2 y 3)")]
     public SpellLevel[] levels = { new SpellLevel(), new SpellLevel(), new SpellLevel() };
@@ -68,7 +79,8 @@ public class ElementData : ScriptableObject
     {
         SpellLevel stats = GetLevel(level);
         string text = $"Daño {stats.damage:0} · {1f / stats.fireInterval:0.0} disparos/s";
-        if (stats.pierce > 0) text += $" · atraviesa {stats.pierce}";
+        if (areaSpell) text += $" · en área (radio {stats.areaRadius:0.#}) · charco {stats.poolDuration:0.#} s";
+        else if (stats.pierce > 0) text += $" · atraviesa {stats.pierce}";
 
         foreach (EffectStrategy effect in effects)
         {
