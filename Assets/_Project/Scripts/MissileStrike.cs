@@ -224,36 +224,7 @@ public class MissileStrike : MonoBehaviour
         Collider2D[] hits = Physics2D.OverlapCircleAll(center, radius);
         foreach (Collider2D hit in hits)
         {
-            if (!IsPlayer(hit)) continue;
-            DealDamage(hit);
-            break; // una sola vez por explosión
-        }
-    }
-
-    private bool IsPlayer(Collider2D collision)
-    {
-        return collision.CompareTag("Player") || collision.transform.root.CompareTag("Player");
-    }
-
-    private void DealDamage(Collider2D collision)
-    {
-        Health health = collision.GetComponent(typeof(Health)) as Health;
-        if (health == null) health = collision.GetComponentInParent(typeof(Health)) as Health;
-        if (health == null) health = collision.transform.root.GetComponent(typeof(Health)) as Health;
-
-        if (health != null)
-        {
-            health.TakeDamage(damage);
-            return;
-        }
-
-        PlayerHealth pHealth = collision.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-        if (pHealth == null) pHealth = collision.GetComponentInParent(typeof(PlayerHealth)) as PlayerHealth;
-        if (pHealth == null) pHealth = collision.transform.root.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
-
-        if (pHealth != null)
-        {
-            pHealth.TakeDamage(damage);
+            if (PlayerDamage.TryDamage(hit, damage)) break; // una sola vez por explosión
         }
     }
 }

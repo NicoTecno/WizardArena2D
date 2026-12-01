@@ -1,6 +1,6 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem;
+using Game.Core;
 
 public class Portal : MonoBehaviour
 {
@@ -25,7 +25,7 @@ public class Portal : MonoBehaviour
 
     private void Update()
     {
-        if (isPlayerInRange)
+        if (isPlayerInRange && !PlayerControlLock.IsLocked)
         {
             if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
             {
@@ -68,6 +68,6 @@ public class Portal : MonoBehaviour
         }
 
         Debug.Log($"Viajando a la escena: {targetSceneName}");
-        SceneManager.LoadScene(targetSceneName);
+        SceneFlow.Load(targetSceneName);
     }
 }

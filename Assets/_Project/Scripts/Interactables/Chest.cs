@@ -58,6 +58,7 @@
         private void Update()
         {
             if (isOpened || !isPlayerInTrigger || playerCollider == null || solidCollider == null) return;
+            if (PlayerControlLock.IsLocked) return;
 
             if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
             {
