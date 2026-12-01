@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using Game.Levels;
 
 /// <summary>
 /// Animación de los lanzamisiles del boss (hoja "boss_cyan_battery"), para la fase 1.
@@ -44,10 +45,11 @@ public class BossMissileBattery : MonoBehaviour
 
     private void LoadFrames()
     {
-        Sprite[] all = Resources.LoadAll<Sprite>(sheetPath);
+        string path = LevelContext.SheetOrDefault(LevelContext.Data?.bossBatterySheet, sheetPath);
+        Sprite[] all = Resources.LoadAll<Sprite>(path);
         if (all == null || all.Length == 0)
         {
-            Debug.LogWarning("BossMissileBattery: no encontré sprites en Resources/" + sheetPath +
+            Debug.LogWarning("BossMissileBattery: no encontré sprites en Resources/" + path +
                              ". Movela a Assets/Resources/Boss/ (dentro de Unity) y revisá que esté cortada.");
             return;
         }

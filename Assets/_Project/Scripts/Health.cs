@@ -41,6 +41,17 @@ public class Health : MonoBehaviour, IDamageable
         UpdateSlider();
     }
 
+    /// <summary>Multiplica la vida máxima de un enemigo recién creado (dificultad del nivel).</summary>
+    public void ScaleMaxHealth(float multiplier)
+    {
+        if (multiplier <= 0f) return;
+
+        maxHealth *= multiplier;
+        currentHealth = maxHealth;
+        UpdateSlider();
+        Changed?.Invoke();
+    }
+
     /// <summary>Invulnerabilidad sin tiempo límite (el boss la usa mientras ataca).</summary>
     public void SetInvulnerable(bool state)
     {

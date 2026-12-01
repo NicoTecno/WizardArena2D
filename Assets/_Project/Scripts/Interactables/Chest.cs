@@ -1,6 +1,7 @@
     using System.Collections.Generic;
     using UnityEngine;
     using UnityEngine.InputSystem;
+    using Game.Levels;
 
     public class Chest : MonoBehaviour
     {
@@ -124,7 +125,7 @@
                 // ¿Sale este premio? (tirada de probabilidad)
                 if (Random.Range(0f, 100f) > drop.chance) continue;
 
-                LootSpawner.Spawn(drop.prefab, spawnPos, drop.totalAmount, drop.pieces);
+                LootSpawner.Spawn(drop.prefab, spawnPos, LevelContext.ScaleLoot(drop.totalAmount), drop.pieces);
             }
         }
     }

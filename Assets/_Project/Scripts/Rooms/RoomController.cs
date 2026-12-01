@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Game.Levels;
 using Unity.Cinemachine; // Namespace oficial de Cinemachine 3
 
 namespace Game.Rooms
@@ -66,6 +67,7 @@ namespace Game.Rooms
                 {
                     // Instancia el enemigo específico asignado a este punto exacto
                     GameObject enemy = Instantiate(data.enemyPrefab, data.point.position, Quaternion.identity);
+                    LevelContext.ApplyToEnemy(enemy);
                     spawnedEnemies.Add(enemy);
                 }
             }

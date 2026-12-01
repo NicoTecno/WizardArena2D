@@ -1,3 +1,4 @@
+using Game.Levels;
 using UnityEngine;
 
 /// <summary>Oro y EXP que suelta un enemigo al morir.</summary>
@@ -31,7 +32,8 @@ public class EnemyLoot : MonoBehaviour
 
     private void Drop()
     {
-        LootSpawner.Spawn(goldPrefab, transform.position, Random.Range(gold.x, gold.y + 1), piecesPerType);
-        LootSpawner.Spawn(experiencePrefab, transform.position, Random.Range(experience.x, experience.y + 1), piecesPerType);
+        LootSpawner.Spawn(goldPrefab, transform.position, LevelContext.ScaleLoot(Random.Range(gold.x, gold.y + 1)), piecesPerType);
+        LootSpawner.Spawn(experiencePrefab, transform.position,
+                          LevelContext.ScaleLoot(Random.Range(experience.x, experience.y + 1)), piecesPerType);
     }
 }

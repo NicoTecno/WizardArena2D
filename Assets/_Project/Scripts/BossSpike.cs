@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using Game.Levels;
 
 /// <summary>
 /// Pincho de la fase 4. No necesita prefab: lo crea el BossController con BossSpike.Spawn(...).
@@ -21,6 +22,7 @@ public class BossSpike : MonoBehaviour
     private const float FadeTime = 0.5f;
 
     private static Sprite[] cachedFrames;
+    private static string cachedPath;
 
     private SpriteRenderer sr;
     private Sprite[] frames;
@@ -59,12 +61,13 @@ public class BossSpike : MonoBehaviour
 
     private static Sprite[] LoadFrames()
     {
-        if (cachedFrames != null && cachedFrames.Length > 0) return cachedFrames;
+        string path = LevelContext.SheetOrDefault(LevelContext.Data?.bossSpikeSheet, SheetPath);
+        if (cachedPath == path && cachedFrames != null && cachedFrames.Length > 0) return cachedFrames;
 
-        Sprite[] all = Resources.LoadAll<Sprite>(SheetPath);
+        Sprite[] all = Resources.LoadAll<Sprite>(path);
         if (all == null || all.Length == 0)
         {
-            Debug.LogWarning("BossSpike: no encontré sprites en Resources/" + SheetPath +
+            Debug.LogWarning("BossSpike: no encontré sprites en Resources/" + path +
                              ". Poné boss_spike.png dentro de una carpeta Resources y cortalo en 4 celdas.");
             return new Sprite[0];
         }
@@ -77,6 +80,7 @@ public class BossSpike : MonoBehaviour
             return a.rect.x.CompareTo(b.rect.x);
         });
         cachedFrames = all;
+        cachedPath = path;
         return all;
     }
 

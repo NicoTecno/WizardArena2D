@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using Game.Core;
 using Game.Interfaces;
+using Game.Levels;
 
 public class BossController : MonoBehaviour, IHandlesOwnDeath
 {
@@ -106,7 +107,7 @@ public class BossController : MonoBehaviour, IHandlesOwnDeath
     [SerializeField] private float crossfireOffset = 0.15f;
 
     [Header("Progreso")]
-    [Tooltip("Nivel que se marca como completado en la partida al derrotar a este boss")]
+    [Tooltip("Nivel que se marca como completado si la escena no tiene un LevelContext")]
     [SerializeField] private int levelNumber = 1;
 
     [Header("Agotamiento (Vulnerable)")]
@@ -738,7 +739,7 @@ public class BossController : MonoBehaviour, IHandlesOwnDeath
         isDead = true;
         isAttackActive = false;
         StopAllCoroutines();
-        GameState.RegisterLevelCompleted(levelNumber);
+        GameState.RegisterLevelCompleted(LevelContext.Data != null ? LevelContext.Data.levelNumber : levelNumber);
 
         // Cortar la animación de lanzadores (devuelve el control al animador del boss) y borrar misiles en vuelo
         if (battery != null) battery.Abort();
