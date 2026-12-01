@@ -17,20 +17,34 @@ MonoBehaviour:
   elementColor: {r: 1, g: 0, b: 0, a: 1}
   description: "Equilibrado. El enemigo sigue ardiendo despu\xE9s del golpe."
   goldCost: 0
+  exclusive: 0
+  unlockHint: "Se encuentra en alg\xFAn lugar secreto."
+  areaSpell: 0
+  castRange: 9
+  areaVisuals: {fileID: 0}
   levels:
   - experienceCost: 0
     damage: 15
     fireInterval: 0.25
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 50
     damage: 19
     fireInterval: 0.24
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 90
     damage: 24
     fireInterval: 0.22
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   animatorController: {fileID: 9100000, guid: f008201c85c7d0e46a428bab283b1168, type: 2}
+  icon: {fileID: 21300000, guid: 8b033e9eff7c3df4286a0adc04d74592, type: 3}
+  projectileFrames: []
+  projectileFrameRate: 10
   spellSFX: {fileID: 8300000, guid: f2e2dbc3cda9b8f46beacc9da9e41e88, type: 3}
   projectileSpeed: 14
   lifetime: 3

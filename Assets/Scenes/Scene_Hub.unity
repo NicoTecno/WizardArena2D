@@ -7491,6 +7491,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1537558372}
   - component: {fileID: 1537558373}
+  - component: {fileID: 1537558374}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -7508,7 +7509,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.3, y: 1.1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 621575234}
@@ -7562,8 +7563,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.45, g: 0.2, b: 0.65, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 9799a2ce55b81314b8b9afc77fc5153b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -7572,6 +7573,23 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1537558374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1537558371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4f42a1d30a552246bf87f7ff0a9409d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  frames:
+  - {fileID: 21300000, guid: 9799a2ce55b81314b8b9afc77fc5153b, type: 3}
+  - {fileID: 21300000, guid: 637c56204a6a1314f8b21f8e907c858b, type: 3}
+  framesPerSecond: 3
+  randomStart: 0
 --- !u!1 &1572198580
 GameObject:
   m_ObjectHideFlags: 0
@@ -7878,6 +7896,7 @@ GameObject:
   - component: {fileID: 1685504828}
   - component: {fileID: 1685504827}
   - component: {fileID: 1685504831}
+  - component: {fileID: 1685504832}
   m_Layer: 0
   m_Name: NPC_Guia
   m_TagString: Untagged
@@ -7900,7 +7919,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 1895630873}
   dialogueText: {fileID: 1437864573}
   interactionPrompt: {fileID: 791364712}
-  promptOffset: {x: 0, y: 1.15, z: 0}
+  promptOffset: {x: 0, y: 1.5, z: 0}
   autoFormatDialogueBox: 1
   lines:
   - "\xA1Hola! Para interactuar (hablarme, entrar a la cueva, abrir un cofre o usar
@@ -7953,7 +7972,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.625, y: 2.125}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -8010,7 +8029,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1771048ee12efb9468edced420fa6aab, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -8030,7 +8049,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.15485, y: -2.48628, z: 0}
-  m_LocalScale: {x: 1, y: 1.7, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 791364713}
@@ -8070,18 +8089,35 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.2}
+  m_Offset: {x: 0, y: -0.8}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1.625, y: 2.125}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 0.6}
+  m_Size: {x: 1, y: 0.7}
   m_EdgeRadius: 0
+--- !u!114 &1685504832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685504826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4f42a1d30a552246bf87f7ff0a9409d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimator
+  frames:
+  - {fileID: 21300000, guid: 1771048ee12efb9468edced420fa6aab, type: 3}
+  - {fileID: 21300000, guid: ff7653df1912cdc4bbd2b12493527d58, type: 3}
+  framesPerSecond: 2
+  randomStart: 0
 --- !u!1 &1895630873
 GameObject:
   m_ObjectHideFlags: 0

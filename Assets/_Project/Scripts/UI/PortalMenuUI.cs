@@ -31,8 +31,7 @@ namespace Game.UI
             scaler.matchWidthOrHeight = 0.5f;
             gameObject.AddComponent<GraphicRaycaster>();
 
-            Transform panel = UIFactory.Panel("Panel", transform, Vector2.zero, new Vector2(900f, 640f),
-                                              new Color(0.07f, 0.06f, 0.12f, 0.97f)).transform;
+            Transform panel = UIFactory.Framed("Panel", transform, Vector2.zero, new Vector2(900f, 640f));
             Vector2 center = new Vector2(0.5f, 0.5f);
 
             UIFactory.Text("Title", panel, center, new Vector2(0f, 245f), new Vector2(860f, 70f), 56f,

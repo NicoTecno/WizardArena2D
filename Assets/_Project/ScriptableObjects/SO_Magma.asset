@@ -44,6 +44,9 @@ MonoBehaviour:
     areaRadius: 2.8
     poolDuration: 4.6
   animatorController: {fileID: 0}
+  icon: {fileID: 21300000, guid: 944205e652205e5459a31f521ea5a4e4, type: 3}
+  projectileFrames: []
+  projectileFrameRate: 10
   spellSFX: {fileID: 0}
   projectileSpeed: 11
   lifetime: 3

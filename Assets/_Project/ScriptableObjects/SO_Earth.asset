@@ -17,20 +17,36 @@ MonoBehaviour:
   elementColor: {r: 0.8, g: 0.5529412, b: 0, a: 1}
   description: Una roca lenta y pesada que golpea fuerte y empuja.
   goldCost: 160
+  exclusive: 0
+  unlockHint: "Se encuentra en alg\xFAn lugar secreto."
+  areaSpell: 0
+  castRange: 9
+  areaVisuals: {fileID: 0}
   levels:
   - experienceCost: 25
     damage: 32
     fireInterval: 0.7
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 50
     damage: 42
     fireInterval: 0.65
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 90
     damage: 55
     fireInterval: 0.6
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   animatorController: {fileID: 0}
+  icon: {fileID: 21300000, guid: 3689143052abef4439f5b9144572725c, type: 3}
+  projectileFrames:
+  - {fileID: 21300000, guid: cc1c2a9b1c984204b882b2ca8bda1db0, type: 3}
+  - {fileID: 21300000, guid: 770bd1cfd5be0024c85013db5df0d69c, type: 3}
+  projectileFrameRate: 6
   spellSFX: {fileID: 0}
   projectileSpeed: 10
   lifetime: 3

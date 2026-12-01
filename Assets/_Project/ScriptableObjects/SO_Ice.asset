@@ -17,20 +17,34 @@ MonoBehaviour:
   elementColor: {r: 0.0141509175, g: 0.895301, b: 1, a: 1}
   description: Frena a los enemigos. Al mejorarlo atraviesa filas.
   goldCost: 80
+  exclusive: 0
+  unlockHint: "Se encuentra en alg\xFAn lugar secreto."
+  areaSpell: 0
+  castRange: 9
+  areaVisuals: {fileID: 0}
   levels:
   - experienceCost: 25
     damage: 10
     fireInterval: 0.32
     pierce: 0
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 50
     damage: 13
     fireInterval: 0.3
     pierce: 1
+    areaRadius: 2
+    poolDuration: 3
   - experienceCost: 90
     damage: 16
     fireInterval: 0.28
     pierce: 2
+    areaRadius: 2
+    poolDuration: 3
   animatorController: {fileID: 9100000, guid: 1cbfc0a86a11b0249a286c37b3fd488f, type: 2}
+  icon: {fileID: 21300000, guid: ac9ec016d77762b4ab4f6aaf2bf40832, type: 3}
+  projectileFrames: []
+  projectileFrameRate: 10
   spellSFX: {fileID: 0}
   projectileSpeed: 16
   lifetime: 5
