@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 6cf1920598c2f994fa9bfaca5a2b8b7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9156703053449703701
+    second: Slime3_Walk_full_0
+  - first:
+      213: -6015253151442431149
+    second: Slime3_Walk_full_1
+  - first:
+      213: 6797803624201677096
+    second: Slime3_Walk_full_2
+  - first:
+      213: -1080120494225793199
+    second: Slime3_Walk_full_3
+  - first:
+      213: 5852548609355258259
+    second: Slime3_Walk_full_4
+  - first:
+      213: -5261107993188655626
+    second: Slime3_Walk_full_5
+  - first:
+      213: -4323051625923466004
+    second: Slime3_Walk_full_6
+  - first:
+      213: 7135859100186429168
+    second: Slime3_Walk_full_7
+  - first:
+      213: -4051811738481366243
+    second: Slime3_Walk_full_8
+  - first:
+      213: -6742905848876319515
+    second: Slime3_Walk_full_9
+  - first:
+      213: -4967153963466138967
+    second: Slime3_Walk_full_10
+  - first:
+      213: -1503179306798822727
+    second: Slime3_Walk_full_11
+  - first:
+      213: 5902964125296524535
+    second: Slime3_Walk_full_12
+  - first:
+      213: 6532094321285788152
+    second: Slime3_Walk_full_13
+  - first:
+      213: -1637338213612297889
+    second: Slime3_Walk_full_14
+  - first:
+      213: 7421786773436531200
+    second: Slime3_Walk_full_15
+  - first:
+      213: -7933892210952035568
+    second: Slime3_Walk_full_16
+  - first:
+      213: -4612403092579569218
+    second: Slime3_Walk_full_17
+  - first:
+      213: -2768387810253533023
+    second: Slime3_Walk_full_18
+  - first:
+      213: 5083491172355964560
+    second: Slime3_Walk_full_19
+  - first:
+      213: 5373351011805372059
+    second: Slime3_Walk_full_20
+  - first:
+      213: -3543582665821802280
+    second: Slime3_Walk_full_21
+  - first:
+      213: -5938556912042284873
+    second: Slime3_Walk_full_22
+  - first:
+      213: -5947774891804358634
+    second: Slime3_Walk_full_23
+  - first:
+      213: 5055606897570597289
+    second: Slime3_Walk_full_24
+  - first:
+      213: 5388263978773947952
+    second: Slime3_Walk_full_25
+  - first:
+      213: -722003542061163305
+    second: Slime3_Walk_full_26
+  - first:
+      213: -5407387296793893962
+    second: Slime3_Walk_full_27
+  - first:
+      213: 470102544542096853
+    second: Slime3_Walk_full_28
+  - first:
+      213: 3021055973923374267
+    second: Slime3_Walk_full_29
+  - first:
+      213: 8382853171058751193
+    second: Slime3_Walk_full_30
+  - first:
+      213: -1025131065985063736
+    second: Slime3_Walk_full_31
+  - first:
+      213: 8436298257926337678
+    second: Slime3_Walk_full_32
+  - first:
+      213: -5143060728556050091
+    second: Slime3_Walk_full_33
+  - first:
+      213: 4882863623749447202
+    second: Slime3_Walk_full_34
+  - first:
+      213: -7444067849751601150
+    second: Slime3_Walk_full_35
+  - first:
+      213: -5501214731922987266
+    second: Slime3_Walk_full_36
+  - first:
+      213: 687796032616517220
+    second: Slime3_Walk_full_37
+  - first:
+      213: 5240317656270384945
+    second: Slime3_Walk_full_38
+  - first:
+      213: 8004373656248300881
+    second: Slime3_Walk_full_39
+  - first:
+      213: -1689856291756048888
+    second: Slime3_Walk_full_40
+  - first:
+      213: 4453744490025508586
+    second: Slime3_Walk_full_41
+  - first:
+      213: -4570720807549371541
+    second: Slime3_Walk_full_42
+  - first:
+      213: 7735605838728050997
+    second: Slime3_Walk_full_43
+  - first:
+      213: 7602018239728934483
+    second: Slime3_Walk_full_44
+  - first:
+      213: 4731806620170286953
+    second: Slime3_Walk_full_45
+  - first:
+      213: -3298501941032371892
+    second: Slime3_Walk_full_46
+  - first:
+      213: -6572999550106988330
+    second: Slime3_Walk_full_47
+  - first:
+      213: -7702482386382801807
+    second: Slime3_Walk_full_48
+  - first:
+      213: 7934865107914055966
+    second: Slime3_Walk_full_49
+  - first:
+      213: 8112132764941611330
+    second: Slime3_Walk_full_50
+  - first:
+      213: 7472652175788050835
+    second: Slime3_Walk_full_51
+  - first:
+      213: 1264860998235883904
+    second: Slime3_Walk_0_0
+  - first:
+      213: 7722326313717129276
+    second: Slime3_Walk_0_1
+  - first:
+      213: -1894983198619919354
+    second: Slime3_Walk_0_2
+  - first:
+      213: 2938966173170642605
+    second: Slime3_Walk_0_3
+  - first:
+      213: 69314733903039458
+    second: Slime3_Walk_0_4
+  - first:
+      213: -4492672797689346576
+    second: Slime3_Walk_0_5
+  - first:
+      213: -3732154168644020742
+    second: Slime3_Walk_0_6
+  - first:
+      213: 6868812307347006864
+    second: Slime3_Walk_0_7
+  - first:
+      213: 4438559873580457599
+    second: Slime3_Walk_1_0
+  - first:
+      213: 4792977717202593940
+    second: Slime3_Walk_1_1
+  - first:
+      213: -6739456753596086807
+    second: Slime3_Walk_1_2
+  - first:
+      213: -1376452090912890843
+    second: Slime3_Walk_1_3
+  - first:
+      213: 2286230644663765433
+    second: Slime3_Walk_1_4
+  - first:
+      213: 107684425599137345
+    second: Slime3_Walk_1_5
+  - first:
+      213: -4502318589370916788
+    second: Slime3_Walk_1_6
+  - first:
+      213: -3193058862863577233
+    second: Slime3_Walk_1_7
+  - first:
+      213: -5653077343768900421
+    second: Slime3_Walk_2_0
+  - first:
+      213: -8085629883433114818
+    second: Slime3_Walk_2_1
+  - first:
+      213: 6744836312143852477
+    second: Slime3_Walk_2_2
+  - first:
+      213: 7648980280006645991
+    second: Slime3_Walk_2_3
+  - first:
+      213: 7160117333938004075
+    second: Slime3_Walk_2_4
+  - first:
+      213: -510075787317308843
+    second: Slime3_Walk_2_5
+  - first:
+      213: -8518142601740261176
+    second: Slime3_Walk_2_6
+  - first:
+      213: 1488121876928734556
+    second: Slime3_Walk_2_7
+  - first:
+      213: 6633656688767318698
+    second: Slime3_Walk_3_0
+  - first:
+      213: 4418814888132202821
+    second: Slime3_Walk_3_1
+  - first:
+      213: -4985665645101889624
+    second: Slime3_Walk_3_2
+  - first:
+      213: 1338503451517857118
+    second: Slime3_Walk_3_3
+  - first:
+      213: 8937521473630316992
+    second: Slime3_Walk_3_4
+  - first:
+      213: -7733504929268841595
+    second: Slime3_Walk_3_5
+  - first:
+      213: -6334559910768925248
+    second: Slime3_Walk_3_6
+  - first:
+      213: 1294005677058796433
+    second: Slime3_Walk_3_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slime3_Walk_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089881a5060bd8110800000000000000
+      internalID: 1264860998235883904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30e2c02ed63b2b60800000000000000
+      internalID: 7722326313717129276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c1de622daa3b5e0800000000000000
+      internalID: -1894983198619919354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daea9b6c92e49c820800000000000000
+      internalID: 2938966173170642605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebcdfb126146f000800000000000000
+      internalID: 69314733903039458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f58aa9c4e1d6a1c0800000000000000
+      internalID: -4492672797689346576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5daf2be89b43cc0800000000000000
+      internalID: -3732154168644020742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_0_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095ef38a66ce25f50800000000000000
+      internalID: 6868812307347006864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ed01340bee89d30800000000000000
+      internalID: 4438559873580457599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498293ae6d3148240800000000000000
+      internalID: 4792977717202593940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54cce2ac3a872a0800000000000000
+      internalID: -6739456753596086807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202bc6bd1cd5ece0800000000000000
+      internalID: -1376452090912890843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9cbc988a25abf10800000000000000
+      internalID: 2286230644663765433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146bdaf1a629e7100800000000000000
+      internalID: 107684425599137345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40a8e6e81d8481c0800000000000000
+      internalID: -4502318589370916788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_1_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f8a1cb1e9ffa3d0800000000000000
+      internalID: -3193058862863577233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc88dc6b1c3c81b0800000000000000
+      internalID: -5653077343768900421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33afa4e5721acf80800000000000000
+      internalID: -8085629883433114818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db37d75e3e87a9d50800000000000000
+      internalID: 6744836312143852477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e893c3e903a62a60800000000000000
+      internalID: 7648980280006645991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60ed7f77c8dd5360800000000000000
+      internalID: 7160117333938004075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5529c6026c8dbe8f0800000000000000
+      internalID: -510075787317308843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8662d4f6a79c980800000000000000
+      internalID: -8518142601740261176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_2_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5523d076fed6a410800000000000000
+      internalID: 1488121876928734556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaabedf9c9b7f0c50800000000000000
+      internalID: 6633656688767318698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541d3579ab8c25d30800000000000000
+      internalID: 4418814888132202821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a745dec28b5fcab0800000000000000
+      internalID: -4985665645101889624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d2b562cc1539210800000000000000
+      internalID: 1338503451517857118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c929206d64780c70800000000000000
+      internalID: 8937521473630316992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583c23e9d321da490800000000000000
+      internalID: -7733504929268841595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c52036b25f1718a0800000000000000
+      internalID: -6334559910768925248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Walk_3_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bad6eae4b35f110800000000000000
+      internalID: 1294005677058796433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slime3_Walk_0_0: 1264860998235883904
+      Slime3_Walk_0_1: 7722326313717129276
+      Slime3_Walk_0_2: -1894983198619919354
+      Slime3_Walk_0_3: 2938966173170642605
+      Slime3_Walk_0_4: 69314733903039458
+      Slime3_Walk_0_5: -4492672797689346576
+      Slime3_Walk_0_6: -3732154168644020742
+      Slime3_Walk_0_7: 6868812307347006864
+      Slime3_Walk_1_0: 4438559873580457599
+      Slime3_Walk_1_1: 4792977717202593940
+      Slime3_Walk_1_2: -6739456753596086807
+      Slime3_Walk_1_3: -1376452090912890843
+      Slime3_Walk_1_4: 2286230644663765433
+      Slime3_Walk_1_5: 107684425599137345
+      Slime3_Walk_1_6: -4502318589370916788
+      Slime3_Walk_1_7: -3193058862863577233
+      Slime3_Walk_2_0: -5653077343768900421
+      Slime3_Walk_2_1: -8085629883433114818
+      Slime3_Walk_2_2: 6744836312143852477
+      Slime3_Walk_2_3: 7648980280006645991
+      Slime3_Walk_2_4: 7160117333938004075
+      Slime3_Walk_2_5: -510075787317308843
+      Slime3_Walk_2_6: -8518142601740261176
+      Slime3_Walk_2_7: 1488121876928734556
+      Slime3_Walk_3_0: 6633656688767318698
+      Slime3_Walk_3_1: 4418814888132202821
+      Slime3_Walk_3_2: -4985665645101889624
+      Slime3_Walk_3_3: 1338503451517857118
+      Slime3_Walk_3_4: 8937521473630316992
+      Slime3_Walk_3_5: -7733504929268841595
+      Slime3_Walk_3_6: -6334559910768925248
+      Slime3_Walk_3_7: 1294005677058796433
+      Slime3_Walk_full_0: 9156703053449703701
+      Slime3_Walk_full_1: -6015253151442431149
+      Slime3_Walk_full_10: -4967153963466138967
+      Slime3_Walk_full_11: -1503179306798822727
+      Slime3_Walk_full_12: 5902964125296524535
+      Slime3_Walk_full_13: 6532094321285788152
+      Slime3_Walk_full_14: -1637338213612297889
+      Slime3_Walk_full_15: 7421786773436531200
+      Slime3_Walk_full_16: -7933892210952035568
+      Slime3_Walk_full_17: -4612403092579569218
+      Slime3_Walk_full_18: -2768387810253533023
+      Slime3_Walk_full_19: 5083491172355964560
+      Slime3_Walk_full_2: 6797803624201677096
+      Slime3_Walk_full_20: 5373351011805372059
+      Slime3_Walk_full_21: -3543582665821802280
+      Slime3_Walk_full_22: -5938556912042284873
+      Slime3_Walk_full_23: -5947774891804358634
+      Slime3_Walk_full_24: 5055606897570597289
+      Slime3_Walk_full_25: 5388263978773947952
+      Slime3_Walk_full_26: -722003542061163305
+      Slime3_Walk_full_27: -5407387296793893962
+      Slime3_Walk_full_28: 470102544542096853
+      Slime3_Walk_full_29: 3021055973923374267
+      Slime3_Walk_full_3: -1080120494225793199
+      Slime3_Walk_full_30: 8382853171058751193
+      Slime3_Walk_full_31: -1025131065985063736
+      Slime3_Walk_full_32: 8436298257926337678
+      Slime3_Walk_full_33: -5143060728556050091
+      Slime3_Walk_full_34: 4882863623749447202
+      Slime3_Walk_full_35: -7444067849751601150
+      Slime3_Walk_full_36: -5501214731922987266
+      Slime3_Walk_full_37: 687796032616517220
+      Slime3_Walk_full_38: 5240317656270384945
+      Slime3_Walk_full_39: 8004373656248300881
+      Slime3_Walk_full_4: 5852548609355258259
+      Slime3_Walk_full_40: -1689856291756048888
+      Slime3_Walk_full_41: 4453744490025508586
+      Slime3_Walk_full_42: -4570720807549371541
+      Slime3_Walk_full_43: 7735605838728050997
+      Slime3_Walk_full_44: 7602018239728934483
+      Slime3_Walk_full_45: 4731806620170286953
+      Slime3_Walk_full_46: -3298501941032371892
+      Slime3_Walk_full_47: -6572999550106988330
+      Slime3_Walk_full_48: -7702482386382801807
+      Slime3_Walk_full_49: 7934865107914055966
+      Slime3_Walk_full_5: -5261107993188655626
+      Slime3_Walk_full_50: 8112132764941611330
+      Slime3_Walk_full_51: 7472652175788050835
+      Slime3_Walk_full_6: -4323051625923466004
+      Slime3_Walk_full_7: 7135859100186429168
+      Slime3_Walk_full_8: -4051811738481366243
+      Slime3_Walk_full_9: -6742905848876319515
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

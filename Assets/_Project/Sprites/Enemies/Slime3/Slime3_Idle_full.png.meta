@@ -1,0 +1,911 @@
+fileFormatVersion: 2
+guid: ef4d8caf329bb854b85de89e67bf25e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3726720421939613768
+    second: Slime3_Idle_full_0
+  - first:
+      213: -7575156832823409152
+    second: Slime3_Idle_full_1
+  - first:
+      213: 164013634832119470
+    second: Slime3_Idle_full_2
+  - first:
+      213: -8669039094995748535
+    second: Slime3_Idle_full_3
+  - first:
+      213: 8446554743841262902
+    second: Slime3_Idle_full_4
+  - first:
+      213: 8173544964245154972
+    second: Slime3_Idle_full_5
+  - first:
+      213: 1047303386538610249
+    second: Slime3_Idle_full_6
+  - first:
+      213: 6246904074165524361
+    second: Slime3_Idle_full_7
+  - first:
+      213: -5583655484898428775
+    second: Slime3_Idle_full_8
+  - first:
+      213: 8670882997968458962
+    second: Slime3_Idle_full_9
+  - first:
+      213: -8884765349071741268
+    second: Slime3_Idle_full_10
+  - first:
+      213: 683361487828634583
+    second: Slime3_Idle_full_11
+  - first:
+      213: 360137151652635274
+    second: Slime3_Idle_full_12
+  - first:
+      213: 2517562639476491599
+    second: Slime3_Idle_full_13
+  - first:
+      213: 7243589310175137723
+    second: Slime3_Idle_full_14
+  - first:
+      213: -4723717024443856536
+    second: Slime3_Idle_full_15
+  - first:
+      213: 5687990843098327800
+    second: Slime3_Idle_full_16
+  - first:
+      213: 1255641073154761191
+    second: Slime3_Idle_full_17
+  - first:
+      213: -2086738899618467211
+    second: Slime3_Idle_full_18
+  - first:
+      213: -454426866862880209
+    second: Slime3_Idle_full_19
+  - first:
+      213: 3019139615600551326
+    second: Slime3_Idle_full_20
+  - first:
+      213: -8753376585281449174
+    second: Slime3_Idle_full_21
+  - first:
+      213: 8157100411731104415
+    second: Slime3_Idle_full_22
+  - first:
+      213: -3206739749510577932
+    second: Slime3_Idle_full_23
+  - first:
+      213: -8965178840228210792
+    second: Slime3_Idle_full_24
+  - first:
+      213: 1137372503337524250
+    second: Slime3_Idle_full_25
+  - first:
+      213: 5246151976994369184
+    second: Slime3_Idle_full_26
+  - first:
+      213: -2059954066771330483
+    second: Slime3_Idle_full_27
+  - first:
+      213: 2839058565501314569
+    second: Slime3_Idle_full_28
+  - first:
+      213: -5217075800699160287
+    second: Slime3_Idle_full_29
+  - first:
+      213: -8938378450963772742
+    second: Slime3_Idle_full_30
+  - first:
+      213: -7649595893143005296
+    second: Slime3_Idle_full_31
+  - first:
+      213: 613971652737736044
+    second: Slime3_Idle_full_32
+  - first:
+      213: -8624682702324374724
+    second: Slime3_Idle_full_33
+  - first:
+      213: -67521228392698149
+    second: Slime3_Idle_full_34
+  - first:
+      213: 8592408314140818728
+    second: Slime3_Idle_full_35
+  - first:
+      213: 7902415892862091471
+    second: Slime3_Idle_0_0
+  - first:
+      213: 3943557019073029625
+    second: Slime3_Idle_0_1
+  - first:
+      213: 5563921595711765649
+    second: Slime3_Idle_0_2
+  - first:
+      213: 6652562004747122697
+    second: Slime3_Idle_0_3
+  - first:
+      213: 4636113376982239878
+    second: Slime3_Idle_0_4
+  - first:
+      213: -949016437204663353
+    second: Slime3_Idle_0_5
+  - first:
+      213: 1354506182208728032
+    second: Slime3_Idle_1_0
+  - first:
+      213: -8111559990789909432
+    second: Slime3_Idle_1_1
+  - first:
+      213: -3481911741247002076
+    second: Slime3_Idle_1_2
+  - first:
+      213: 9058871133470410584
+    second: Slime3_Idle_1_3
+  - first:
+      213: 5161052889321381758
+    second: Slime3_Idle_1_4
+  - first:
+      213: 8581632796251922399
+    second: Slime3_Idle_1_5
+  - first:
+      213: -5971508986687682524
+    second: Slime3_Idle_2_0
+  - first:
+      213: 9160871372419505122
+    second: Slime3_Idle_2_1
+  - first:
+      213: 5144194002200733337
+    second: Slime3_Idle_2_2
+  - first:
+      213: 1849737039891084384
+    second: Slime3_Idle_2_3
+  - first:
+      213: 6132879031891430076
+    second: Slime3_Idle_2_4
+  - first:
+      213: -6239180417073004848
+    second: Slime3_Idle_2_5
+  - first:
+      213: -6610098255602067104
+    second: Slime3_Idle_3_0
+  - first:
+      213: -1248688449727927033
+    second: Slime3_Idle_3_1
+  - first:
+      213: -5092490513475801560
+    second: Slime3_Idle_3_2
+  - first:
+      213: 2186096360234344103
+    second: Slime3_Idle_3_3
+  - first:
+      213: 7012701060970338702
+    second: Slime3_Idle_3_4
+  - first:
+      213: -2406770031220833317
+    second: Slime3_Idle_3_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slime3_Idle_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc04271c2650bad60800000000000000
+      internalID: 7902415892862091471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_0_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5a85907345ab630800000000000000
+      internalID: 3943557019073029625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_0_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c368e5635073d40800000000000000
+      internalID: 5563921595711765649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_0_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908763385e5a25c50800000000000000
+      internalID: 6652562004747122697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_0_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a867d9d88c65040800000000000000
+      internalID: 4636113376982239878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_0_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3c866149a64d2f0800000000000000
+      internalID: -949016437204663353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb2f9c323c2cc210800000000000000
+      internalID: 1354506182208728032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84452be4a23fd6f80800000000000000
+      internalID: -8111559990789909432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ae5b328b3cdafc0800000000000000
+      internalID: -3481911741247002076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8574b88cc4397bd70800000000000000
+      internalID: 9058871133470410584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f1107224ebf9740800000000000000
+      internalID: 5161052889321381758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_1_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf107d8f85181770800000000000000
+      internalID: 8581632796251922399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4288d6b0730f02da0800000000000000
+      internalID: -5971508986687682524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb1c121af3f12f70800000000000000
+      internalID: 9160871372419505122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996aedc9039d36740800000000000000
+      internalID: 5144194002200733337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064379699069ba910800000000000000
+      internalID: 1849737039891084384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba84527cfc5c1550800000000000000
+      internalID: 6132879031891430076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_2_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de3ace977af969a0800000000000000
+      internalID: -6239180417073004848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069d86888a63444a0800000000000000
+      internalID: -6610098255602067104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d65d68874cbaee0800000000000000
+      internalID: -1248688449727927033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e6a32fbd6d359b0800000000000000
+      internalID: -5092490513475801560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeda84ae03965e10800000000000000
+      internalID: 2186096360234344103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e895427c57e125160800000000000000
+      internalID: 7012701060970338702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slime3_Idle_3_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3c601886f699ed0800000000000000
+      internalID: -2406770031220833317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slime3_Idle_0_0: 7902415892862091471
+      Slime3_Idle_0_1: 3943557019073029625
+      Slime3_Idle_0_2: 5563921595711765649
+      Slime3_Idle_0_3: 6652562004747122697
+      Slime3_Idle_0_4: 4636113376982239878
+      Slime3_Idle_0_5: -949016437204663353
+      Slime3_Idle_1_0: 1354506182208728032
+      Slime3_Idle_1_1: -8111559990789909432
+      Slime3_Idle_1_2: -3481911741247002076
+      Slime3_Idle_1_3: 9058871133470410584
+      Slime3_Idle_1_4: 5161052889321381758
+      Slime3_Idle_1_5: 8581632796251922399
+      Slime3_Idle_2_0: -5971508986687682524
+      Slime3_Idle_2_1: 9160871372419505122
+      Slime3_Idle_2_2: 5144194002200733337
+      Slime3_Idle_2_3: 1849737039891084384
+      Slime3_Idle_2_4: 6132879031891430076
+      Slime3_Idle_2_5: -6239180417073004848
+      Slime3_Idle_3_0: -6610098255602067104
+      Slime3_Idle_3_1: -1248688449727927033
+      Slime3_Idle_3_2: -5092490513475801560
+      Slime3_Idle_3_3: 2186096360234344103
+      Slime3_Idle_3_4: 7012701060970338702
+      Slime3_Idle_3_5: -2406770031220833317
+      Slime3_Idle_full_0: 3726720421939613768
+      Slime3_Idle_full_1: -7575156832823409152
+      Slime3_Idle_full_10: -8884765349071741268
+      Slime3_Idle_full_11: 683361487828634583
+      Slime3_Idle_full_12: 360137151652635274
+      Slime3_Idle_full_13: 2517562639476491599
+      Slime3_Idle_full_14: 7243589310175137723
+      Slime3_Idle_full_15: -4723717024443856536
+      Slime3_Idle_full_16: 5687990843098327800
+      Slime3_Idle_full_17: 1255641073154761191
+      Slime3_Idle_full_18: -2086738899618467211
+      Slime3_Idle_full_19: -454426866862880209
+      Slime3_Idle_full_2: 164013634832119470
+      Slime3_Idle_full_20: 3019139615600551326
+      Slime3_Idle_full_21: -8753376585281449174
+      Slime3_Idle_full_22: 8157100411731104415
+      Slime3_Idle_full_23: -3206739749510577932
+      Slime3_Idle_full_24: -8965178840228210792
+      Slime3_Idle_full_25: 1137372503337524250
+      Slime3_Idle_full_26: 5246151976994369184
+      Slime3_Idle_full_27: -2059954066771330483
+      Slime3_Idle_full_28: 2839058565501314569
+      Slime3_Idle_full_29: -5217075800699160287
+      Slime3_Idle_full_3: -8669039094995748535
+      Slime3_Idle_full_30: -8938378450963772742
+      Slime3_Idle_full_31: -7649595893143005296
+      Slime3_Idle_full_32: 613971652737736044
+      Slime3_Idle_full_33: -8624682702324374724
+      Slime3_Idle_full_34: -67521228392698149
+      Slime3_Idle_full_35: 8592408314140818728
+      Slime3_Idle_full_4: 8446554743841262902
+      Slime3_Idle_full_5: 8173544964245154972
+      Slime3_Idle_full_6: 1047303386538610249
+      Slime3_Idle_full_7: 6246904074165524361
+      Slime3_Idle_full_8: -5583655484898428775
+      Slime3_Idle_full_9: 8670882997968458962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
