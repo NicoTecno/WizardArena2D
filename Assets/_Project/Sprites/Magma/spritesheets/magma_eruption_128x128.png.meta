@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 979c33ed9fa44924a812786b942f1b24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7594980628713431980
+    second: magma_eruption_128x128_0
+  - first:
+      213: 6568194377586487650
+    second: magma_eruption_128x128_1
+  - first:
+      213: 5441807338762081645
+    second: magma_eruption_128x128_2
+  - first:
+      213: -9147404221404716573
+    second: magma_eruption_128x128_3
+  - first:
+      213: -8425453000280368964
+    second: magma_eruption_128x128_4
+  - first:
+      213: 2136865835244457088
+    second: magma_eruption_128x128_5
+  - first:
+      213: 2773887846295888016
+    second: magma_eruption_128x128_6
+  - first:
+      213: -3870904392066415837
+    second: magma_eruption_128x128_7
+  - first:
+      213: -8941764080862950917
+    second: magma_eruption_128x128_8
+  - first:
+      213: -5848966472482549939
+    second: magma_eruption_128x128_9
+  - first:
+      213: 1079622983236003814
+    second: magma_eruption_128x128_10
+  - first:
+      213: 2071571262030686080
+    second: magma_eruption_128x128_11
+  - first:
+      213: -6534987666625299638
+    second: magma_eruption_128x128_12
+  - first:
+      213: -3974745497586760269
+    second: magma_eruption_128x128_13
+  - first:
+      213: -7570363129311653027
+    second: magma_eruption_128x128_14
+  - first:
+      213: -8832679036074206964
+    second: magma_eruption_128x128_15
+  - first:
+      213: 6901464754264714942
+    second: magma_eruption_128x128_16
+  - first:
+      213: -7058342827898931201
+    second: magma_eruption_128x128_17
+  - first:
+      213: -3653532213114641458
+    second: magma_eruption_128x128_18
+  - first:
+      213: -7873174592539713624
+    second: magma_eruption_128x128_19
+  - first:
+      213: 5981766103974903477
+    second: magma_eruption_128x128_20
+  - first:
+      213: 2891472866252513401
+    second: magma_eruption_128x128_21
+  - first:
+      213: 2119729130963267484
+    second: magma_eruption_128x128_22
+  - first:
+      213: -1627909344087394812
+    second: magma_eruption_128x128_23
+  - first:
+      213: -8088525396530883073
+    second: magma_eruption_128x128_24
+  - first:
+      213: -6304076685336796399
+    second: magma_eruption_128x128_25
+  - first:
+      213: 4222010181003163887
+    second: magma_eruption_128x128_26
+  - first:
+      213: 8517240461019016439
+    second: magma_eruption_128x128_27
+  - first:
+      213: 527121533034493531
+    second: magma_eruption_128x128_28
+  - first:
+      213: -3394358430662378217
+    second: magma_eruption_128x128_29
+  - first:
+      213: 4204286679394945253
+    second: magma_eruption_128x128_30
+  - first:
+      213: 2512414208840690332
+    second: magma_eruption_128x128_31
+  - first:
+      213: 8422985134730103782
+    second: magma_eruption_128x128_32
+  - first:
+      213: 4879755471795958205
+    second: magma_eruption_128x128_33
+  - first:
+      213: 1867596814235577505
+    second: magma_eruption_128x128_34
+  - first:
+      213: 2479705343103022794
+    second: magma_eruption_128x128_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: magma_eruption_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 39
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3ef6254aac66960800000000000000
+      internalID: 7594980628713431980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 39
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261b2c39cf9e62b50800000000000000
+      internalID: 6568194377586487650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 81
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65170351fe258b40800000000000000
+      internalID: 5441807338762081645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 43
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1634e5354ed0180800000000000000
+      internalID: -9147404221404716573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 38
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb81a8ed227c21b80800000000000000
+      internalID: -8425453000280368964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 30
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c0a62d72ca7ad10800000000000000
+      internalID: 2136865835244457088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 22
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906d3dac44de7620800000000000000
+      internalID: 2773887846295888016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 66
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c16fd6f8c74ac0800000000000000
+      internalID: -3870904392066415837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 53
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf901d6a1f878e380800000000000000
+      internalID: -8941764080862950917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 43
+        width: 20
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f02808bfb44dea0800000000000000
+      internalID: -5848966472482549939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 58
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7212712679bfe00800000000000000
+      internalID: 1079622983236003814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 66
+        width: 12
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0872f305613bfbc10800000000000000
+      internalID: 2071571262030686080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 53
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b7d3f475f0f45a0800000000000000
+      internalID: -6534987666625299638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 43
+        width: 21
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b502cf670ed6d8c0800000000000000
+      internalID: -3974745497586760269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 58
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d531aa8e7daa0f690800000000000000
+      internalID: -7570363129311653027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 81
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09d1c7d6350c6580800000000000000
+      internalID: -8832679036074206964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 66
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebea3d3e0ade6cf50800000000000000
+      internalID: 6901464754264714942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 53
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff77820489abb0e90800000000000000
+      internalID: -7058342827898931201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 43
+        width: 24
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3ead53fcb0c4dc0800000000000000
+      internalID: -3653532213114641458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 70
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af1a050c6ddcb290800000000000000
+      internalID: -7873174592539713624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 66
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be75ec2490830350800000000000000
+      internalID: 5981766103974903477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 43
+        width: 12
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97069ae8043902820800000000000000
+      internalID: 2891472866252513401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 51
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fec1fe96aca6d10800000000000000
+      internalID: 2119729130963267484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 75
+        width: 51
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406b12b93118869e0800000000000000
+      internalID: -1627909344087394812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 42
+        width: 183
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff51d07b109cfbf80800000000000000
+      internalID: -8088525396530883073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 51
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113ada5b7ab6388a0800000000000000
+      internalID: -6304076685336796399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 51
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8b6c4f3e7979a30800000000000000
+      internalID: 4222010181003163887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 51
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc6f91b211533670800000000000000
+      internalID: 8517240461019016439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 58
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56faf1dd36b05700800000000000000
+      internalID: 527121533034493531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d340ccdf0d4e0d0800000000000000
+      internalID: -3394358430662378217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 56
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e80e3ba570a85a30800000000000000
+      internalID: 4204286679394945253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 52
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ae79e5963edd220800000000000000
+      internalID: 2512414208840690332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 51
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebcbf76a5474e470800000000000000
+      internalID: 8422985134730103782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 51
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1ba2f5fbf58b340800000000000000
+      internalID: 4879755471795958205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 53
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aca92858690be910800000000000000
+      internalID: 1867596814235577505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: magma_eruption_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac63b4b1fdea96220800000000000000
+      internalID: 2479705343103022794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      magma_eruption_128x128_0: 7594980628713431980
+      magma_eruption_128x128_1: 6568194377586487650
+      magma_eruption_128x128_10: 1079622983236003814
+      magma_eruption_128x128_11: 2071571262030686080
+      magma_eruption_128x128_12: -6534987666625299638
+      magma_eruption_128x128_13: -3974745497586760269
+      magma_eruption_128x128_14: -7570363129311653027
+      magma_eruption_128x128_15: -8832679036074206964
+      magma_eruption_128x128_16: 6901464754264714942
+      magma_eruption_128x128_17: -7058342827898931201
+      magma_eruption_128x128_18: -3653532213114641458
+      magma_eruption_128x128_19: -7873174592539713624
+      magma_eruption_128x128_2: 5441807338762081645
+      magma_eruption_128x128_20: 5981766103974903477
+      magma_eruption_128x128_21: 2891472866252513401
+      magma_eruption_128x128_22: 2119729130963267484
+      magma_eruption_128x128_23: -1627909344087394812
+      magma_eruption_128x128_24: -8088525396530883073
+      magma_eruption_128x128_25: -6304076685336796399
+      magma_eruption_128x128_26: 4222010181003163887
+      magma_eruption_128x128_27: 8517240461019016439
+      magma_eruption_128x128_28: 527121533034493531
+      magma_eruption_128x128_29: -3394358430662378217
+      magma_eruption_128x128_3: -9147404221404716573
+      magma_eruption_128x128_30: 4204286679394945253
+      magma_eruption_128x128_31: 2512414208840690332
+      magma_eruption_128x128_32: 8422985134730103782
+      magma_eruption_128x128_33: 4879755471795958205
+      magma_eruption_128x128_34: 1867596814235577505
+      magma_eruption_128x128_35: 2479705343103022794
+      magma_eruption_128x128_4: -8425453000280368964
+      magma_eruption_128x128_5: 2136865835244457088
+      magma_eruption_128x128_6: 2773887846295888016
+      magma_eruption_128x128_7: -3870904392066415837
+      magma_eruption_128x128_8: -8941764080862950917
+      magma_eruption_128x128_9: -5848966472482549939
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

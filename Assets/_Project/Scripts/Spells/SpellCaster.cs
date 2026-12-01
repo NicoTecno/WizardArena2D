@@ -16,6 +16,7 @@ public class SpellCaster : MonoBehaviour
     private float nextFireTime;
     private ElementData currentElement;
     private Camera mainCamera;
+    private AreaAim aim;
 
     /// <summary>Se dispara al cambiar de hechizo o de nivel (lo escucha el HUD).</summary>
     public event Action<ElementData> ElementChanged;
@@ -44,11 +45,13 @@ public class SpellCaster : MonoBehaviour
     private void OnDisable()
     {
         GameState.Changed -= OnProgressChanged;
+        if (aim != null) aim.Hide();
     }
 
     private void Update()
     {
         HandleElementSelection();
+        UpdateAim();
 
         if (PlayerControlLock.IsLocked) return;
 
@@ -107,8 +110,49 @@ public class SpellCaster : MonoBehaviour
         ElementChanged?.Invoke(currentElement);
     }
 
+    // Dónde caería un hechizo de área apuntado a "target": limitado por el alcance y sin atravesar paredes
+    private Vector2 AreaTarget(Vector2 target)
+    {
+        Vector2 origin = firePoint != null ? (Vector2)firePoint.position : (Vector2)transform.position;
+        Vector2 offset = target - origin;
+        float distance = Mathf.Min(offset.magnitude, currentElement.castRange);
+        Vector2 direction = offset.sqrMagnitude > 0.0001f ? offset.normalized : Vector2.right;
+
+        RaycastHit2D wall = Physics2D.Raycast(origin, direction, distance, 1 << LayerMask.NameToLayer("Obstacle"));
+        if (wall.collider != null) distance = Mathf.Max(0f, wall.distance - 0.4f);
+        return origin + direction * distance;
+    }
+
+    private void UpdateAim()
+    {
+        bool aiming = currentElement != null && currentElement.areaSpell && currentElement.areaVisuals != null &&
+                      !PlayerControlLock.IsLocked && Mouse.current != null && mainCamera != null;
+        if (!aiming)
+        {
+            if (aim != null) aim.Hide();
+            return;
+        }
+
+        if (aim == null) aim = AreaAim.Create();
+        Vector2 mouse = mainCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        aim.Show(currentElement.areaVisuals, AreaTarget(mouse), currentElement.GetLevel(CurrentLevel).areaRadius);
+    }
+
+    /// <summary>Lanza el hechizo de área elegido apuntando a un punto del mundo.</summary>
+    public void CastAt(Vector2 worldPoint)
+    {
+        if (currentElement == null || !currentElement.areaSpell || currentElement.areaVisuals == null) return;
+        MagmaZone.Spawn(currentElement, CurrentLevel, AreaTarget(worldPoint));
+    }
+
     private void Shoot()
     {
+        if (currentElement.areaSpell)
+        {
+            CastAt(mainCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue()));
+            return;
+        }
+
         if (projectilePrefab == null || firePoint == null) return;
 
         Vector2 mouseWorldPos = mainCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
