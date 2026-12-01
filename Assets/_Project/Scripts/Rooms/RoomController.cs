@@ -1,0 +1,127 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using Unity.Cinemachine; // Namespace oficial de Cinemachine 3
+
+namespace Game.Rooms
+{
+    // Clase auxiliar para definir en el Inspector qué enemigo nace en qué punto
+    [System.Serializable]
+    public class SpawnData
+    {
+        public Transform point;
+        public GameObject enemyPrefab;
+    }
+
+    public class RoomController : MonoBehaviour
+    {
+        [Header("Configuración de la Sala")]
+        [SerializeField] private List<SpawnData> spawnDataList = new List<SpawnData>();
+        [SerializeField] private RoomTrigger roomTrigger;
+
+        [Header("Bloqueo de Sala (Puertas/Paredes)")]
+        [SerializeField] private List<GameObject> doorsToLock = new List<GameObject>();
+
+        [Header("Cámara de Sala")]
+        [SerializeField] private CinemachineCamera roomCamera;
+
+        private List<GameObject> spawnedEnemies = new List<GameObject>();
+        private bool isRoomActive = false;
+        private bool isRoomCleared = false;
+
+        [Header("Recompensa de Sala (Opcional)")]
+        [SerializeField] private GameObject rewardPrefab;
+        [SerializeField] private Transform rewardSpawnPoint;
+
+        private void Awake()
+        {
+            if (roomTrigger != null)
+            {
+                roomTrigger.Initialize(this);
+            }
+        }
+
+        public void OnPlayerEnter()
+        {
+            if (isRoomActive || isRoomCleared) return;
+
+            isRoomActive = true;
+
+            // Subimos prioridad para que la cámara enfoque la sala
+            if (roomCamera != null)
+            {
+                roomCamera.Priority.Value = 20;
+            }
+
+            SetDoorsState(true);
+            SpawnEnemies();
+            StartCoroutine(CheckEnemiesRoutine());
+        }
+
+        private void SpawnEnemies()
+        {
+            foreach (SpawnData data in spawnDataList)
+            {
+                if (data.point != null && data.enemyPrefab != null)
+                {
+                    // Instancia el enemigo específico asignado a este punto exacto
+                    GameObject enemy = Instantiate(data.enemyPrefab, data.point.position, Quaternion.identity);
+                    spawnedEnemies.Add(enemy);
+                }
+            }
+        }
+
+        private IEnumerator CheckEnemiesRoutine()
+        {
+            while (isRoomActive && !isRoomCleared)
+            {
+                spawnedEnemies.RemoveAll(enemy => enemy == null);
+
+                if (spawnedEnemies.Count == 0)
+                {
+                    OnRoomCleared();
+                }
+
+                yield return new WaitForSeconds(0.5f);
+            }
+        }
+
+        private void OnRoomCleared()
+        {
+            isRoomCleared = true;
+            isRoomActive = false;
+
+            SetDoorsState(false);
+
+            // Desactivamos la cámara fija de la sala
+            if (roomCamera != null)
+            {
+                roomCamera.Priority.Value = 0;
+            }
+
+            if (roomTrigger != null)
+            {
+                roomTrigger.gameObject.SetActive(false);
+            }
+
+            // Si le asignaste un cofre en el Inspector, lo instancia. Si no, lo ignora de forma segura.
+            if (rewardPrefab != null && rewardSpawnPoint != null)
+            {
+                Instantiate(rewardPrefab, rewardSpawnPoint.position, Quaternion.identity);
+            }
+
+            Debug.Log("¡Sala Limpia!");
+        }
+
+        private void SetDoorsState(bool locked)
+        {
+            foreach (GameObject door in doorsToLock)
+            {
+                if (door != null)
+                {
+                    door.SetActive(locked);
+                }
+            }
+        }
+    }
+}

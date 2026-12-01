@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 1b9a68953d8d12942bc22f0db006ae88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9160743744054672623
+    second: ice_projectile_spritesheet_0
+  - first:
+      213: 6160024781840666583
+    second: ice_projectile_spritesheet_1
+  - first:
+      213: -2183952852840699425
+    second: ice_projectile_spritesheet_2
+  - first:
+      213: -5021801136492664892
+    second: ice_projectile_spritesheet_3
+  - first:
+      213: 7124027755432250585
+    second: ice_projectile_spritesheet_4
+  - first:
+      213: -1076269227699054788
+    second: ice_projectile_spritesheet_5
+  - first:
+      213: 5847989731445266376
+    second: ice_projectile_spritesheet_6
+  - first:
+      213: 4274255737240696667
+    second: ice_projectile_spritesheet_7
+  - first:
+      213: -6184836361637264823
+    second: ice_projectile_spritesheet_8
+  - first:
+      213: -1593208465179394548
+    second: ice_projectile_spritesheet_9
+  - first:
+      213: -6227145380642648956
+    second: ice_projectile_spritesheet_10
+  - first:
+      213: 2904055726407770224
+    second: ice_projectile_spritesheet_11
+  - first:
+      213: -8255531916487665000
+    second: ice_projectile_spritesheet_12
+  - first:
+      213: 7314150249357922607
+    second: ice_projectile_spritesheet_13
+  - first:
+      213: -1201452271168377952
+    second: ice_projectile_spritesheet_14
+  - first:
+      213: 5876479483450241889
+    second: ice_projectile_spritesheet_15
+  - first:
+      213: -9000396240640827557
+    second: ice_projectile_spritesheet_16
+  - first:
+      213: -7425438685162062179
+    second: ice_projectile_spritesheet_17
+  - first:
+      213: -3967337676087265523
+    second: ice_projectile_spritesheet_18
+  - first:
+      213: -711420489259732910
+    second: ice_projectile_spritesheet_19
+  - first:
+      213: -3127176735011497464
+    second: ice_projectile_spritesheet_20
+  - first:
+      213: -8994348544156500562
+    second: ice_projectile_spritesheet_21
+  - first:
+      213: -3234611257385669477
+    second: ice_projectile_spritesheet_22
+  - first:
+      213: -1230884141462191226
+    second: ice_projectile_spritesheet_23
+  - first:
+      213: -6492706301223532870
+    second: ice_projectile_spritesheet_24
+  - first:
+      213: 1754684042459138320
+    second: ice_projectile_spritesheet_25
+  - first:
+      213: 1978199905715539100
+    second: ice_projectile_spritesheet_26
+  - first:
+      213: -7163549067874687962
+    second: ice_projectile_spritesheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 67
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecb2c646ef712f70800000000000000
+      internalID: 9160743744054672623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 81
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df4731e6edcc7550800000000000000
+      internalID: 6160024781840666583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 79
+        width: 64
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9aa30937a01b1e0800000000000000
+      internalID: -2183952852840699425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 79
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a3b6197afe4ab0800000000000000
+      internalID: -5021801136492664892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 79
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc0094bf71add260800000000000000
+      internalID: 7124027755432250585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 79
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c375058f6d25011f0800000000000000
+      internalID: -1076269227699054788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 79
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c75de04dab382150800000000000000
+      internalID: 5847989731445266376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 81
+        width: 61
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57386172f4315b30800000000000000
+      internalID: 4274255737240696667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 7
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94201b6091c0b2aa0800000000000000
+      internalID: -6184836361637264823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e36d39759c3e9e0800000000000000
+      internalID: -1593208465179394548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c8416e44cb499a0800000000000000
+      internalID: -6227145380642648956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 60
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a5add26757e6d80800000000000000
+      internalID: -8255531916487665000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 13
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab2c626685935fe0800000000000000
+      internalID: -1201452271168377952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_projectile_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 11
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1633cec84f27d8150800000000000000
+      internalID: 5876479483450241889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d8d0ef5edb4b460448a4603848e03ba0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_projectile_spritesheet_0: 9160743744054672623
+      ice_projectile_spritesheet_1: 6160024781840666583
+      ice_projectile_spritesheet_10: 5876479483450241889
+      ice_projectile_spritesheet_11: -6184836361637264823
+      ice_projectile_spritesheet_12: -1593208465179394548
+      ice_projectile_spritesheet_13: -6227145380642648956
+      ice_projectile_spritesheet_14: -8255531916487665000
+      ice_projectile_spritesheet_16: -9000396240640827557
+      ice_projectile_spritesheet_17: -7425438685162062179
+      ice_projectile_spritesheet_18: -3967337676087265523
+      ice_projectile_spritesheet_19: -711420489259732910
+      ice_projectile_spritesheet_2: -2183952852840699425
+      ice_projectile_spritesheet_20: -3127176735011497464
+      ice_projectile_spritesheet_21: -8994348544156500562
+      ice_projectile_spritesheet_22: -3234611257385669477
+      ice_projectile_spritesheet_23: -1230884141462191226
+      ice_projectile_spritesheet_24: -6492706301223532870
+      ice_projectile_spritesheet_25: 1754684042459138320
+      ice_projectile_spritesheet_26: 1978199905715539100
+      ice_projectile_spritesheet_27: -7163549067874687962
+      ice_projectile_spritesheet_28: -953137390
+      ice_projectile_spritesheet_3: -5021801136492664892
+      ice_projectile_spritesheet_4: 7124027755432250585
+      ice_projectile_spritesheet_5: -1076269227699054788
+      ice_projectile_spritesheet_6: 5847989731445266376
+      ice_projectile_spritesheet_7: 4274255737240696667
+      ice_projectile_spritesheet_9: -1201452271168377952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

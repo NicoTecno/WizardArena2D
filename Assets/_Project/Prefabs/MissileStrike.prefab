@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7734410340732813752
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4404963731452420566}
+  - component: {fileID: 546880266911320319}
+  m_Layer: 0
+  m_Name: MissileStrike
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4404963731452420566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7734410340732813752}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.42971, y: 69.09109, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &546880266911320319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7734410340732813752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89254f7f5c71c204f9907c258fd68a81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MissileStrike
+  targetSheet: missile_target
+  missileUpSheet: missile_up
+  missileDownSheet: missile_down
+  explosionSheet: missile_explosion
+  visualScale: 1
+  sortingLayerName: Default
+  targetOrder: 3
+  explosionOrder: 8
+  missileOrder: 12
+  missileFps: 14
+  launchLag: 0.3
+  riseTime: 0.7
+  fallTime: 0.45
+  explosionDuration: 0.6
+  riseDistance: 16
+  fallHeight: 16
+  launchSpread: 0.8
+  damage: 20
+  damageRadiusFactor: 0.9
