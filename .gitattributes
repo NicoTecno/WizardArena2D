@@ -1,0 +1,6 @@
+# Guardar cada archivo byte por byte, sin convertir finales de linea (CRLF/LF).
+# Asi un checkpoint restaura exactamente lo que habia y no aparecen cambios falsos.
+* -text
+
+# Mostrar mejor las diferencias en codigo C#.
+*.cs diff=csharp

@@ -1,0 +1,2017 @@
+fileFormatVersion: 2
+guid: 71c28194ceb376d4d973de339fb668de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4197970711452625423
+    second: blue_wizard_with_hat_and-Idle_0
+  - first:
+      213: 6279417770119195337
+    second: blue_wizard_with_hat_and-Idle_1
+  - first:
+      213: 6366188910768596609
+    second: blue_wizard_with_hat_and-Idle_2
+  - first:
+      213: -3760876510601747566
+    second: blue_wizard_with_hat_and-Idle_3
+  - first:
+      213: 6622303790830025996
+    second: blue_wizard_with_hat_and-Idle_4
+  - first:
+      213: 1403662523366527301
+    second: blue_wizard_with_hat_and-Idle_5
+  - first:
+      213: 5659867701300946496
+    second: blue_wizard_with_hat_and-Idle_6
+  - first:
+      213: 6289759555775432827
+    second: blue_wizard_with_hat_and-Idle_7
+  - first:
+      213: -2377557184815616461
+    second: blue_wizard_with_hat_and-Idle_8
+  - first:
+      213: -7558925490330198510
+    second: blue_wizard_with_hat_and-Idle_9
+  - first:
+      213: 510918057862221872
+    second: blue_wizard_with_hat_and-Idle_10
+  - first:
+      213: 3878688478767130230
+    second: blue_wizard_with_hat_and-Idle_11
+  - first:
+      213: 4472343284666286109
+    second: blue_wizard_with_hat_and-Idle_12
+  - first:
+      213: 4253757027361200881
+    second: blue_wizard_with_hat_and-Idle_13
+  - first:
+      213: 567633654832052560
+    second: blue_wizard_with_hat_and-Idle_14
+  - first:
+      213: -7188588937676266279
+    second: blue_wizard_with_hat_and-Idle_15
+  - first:
+      213: -2561749223495855074
+    second: blue_wizard_with_hat_and-Idle_16
+  - first:
+      213: 3250958243318256658
+    second: blue_wizard_with_hat_and-Idle_17
+  - first:
+      213: -5027104173328299554
+    second: blue_wizard_with_hat_and-Idle_18
+  - first:
+      213: -8285547693622867808
+    second: blue_wizard_with_hat_and-Idle_19
+  - first:
+      213: 4327008714876849420
+    second: blue_wizard_with_hat_and-Idle_20
+  - first:
+      213: -6622155604505959090
+    second: blue_wizard_with_hat_and-Idle_21
+  - first:
+      213: 37844323039168823
+    second: blue_wizard_with_hat_and-Idle_22
+  - first:
+      213: -243845537332777785
+    second: blue_wizard_with_hat_and-Idle_23
+  - first:
+      213: 4251521984021267101
+    second: blue_wizard_with_hat_and-Idle_24
+  - first:
+      213: -4376993574144384139
+    second: blue_wizard_with_hat_and-Idle_25
+  - first:
+      213: -3219858311643936508
+    second: blue_wizard_with_hat_and-Idle_26
+  - first:
+      213: 3445478475966398891
+    second: blue_wizard_with_hat_and-Idle_27
+  - first:
+      213: -5309051938878022128
+    second: blue_wizard_with_hat_and-Idle_28
+  - first:
+      213: 6037866652519379601
+    second: blue_wizard_with_hat_and-Idle_29
+  - first:
+      213: -8691694648730980877
+    second: blue_wizard_with_hat_and-Idle_30
+  - first:
+      213: -8613564068777659561
+    second: blue_wizard_with_hat_and-Idle_31
+  - first:
+      213: 9213638977472102999
+    second: blue_wizard_with_hat_and-Idle_32
+  - first:
+      213: -8545244016096323727
+    second: blue_wizard_with_hat_and-Idle_33
+  - first:
+      213: -4195667608000979101
+    second: blue_wizard_with_hat_and-Idle_34
+  - first:
+      213: -3285710295944636
+    second: blue_wizard_with_hat_and-Idle_35
+  - first:
+      213: 6761900882984422476
+    second: blue_wizard_with_hat_and-Idle_36
+  - first:
+      213: -7479654828258849807
+    second: blue_wizard_with_hat_and-Idle_37
+  - first:
+      213: 3769968538971147837
+    second: blue_wizard_with_hat_and-Idle_38
+  - first:
+      213: 1434710090204688561
+    second: blue_wizard_with_hat_and-Idle_39
+  - first:
+      213: 2975660265919324840
+    second: blue_wizard_with_hat_and-Idle_40
+  - first:
+      213: -1197203435153706185
+    second: blue_wizard_with_hat_and-Idle_41
+  - first:
+      213: -7990636670652704236
+    second: blue_wizard_with_hat_and-Idle_42
+  - first:
+      213: 6221162735808222856
+    second: blue_wizard_with_hat_and-Idle_43
+  - first:
+      213: 8590035884059817078
+    second: blue_wizard_with_hat_and-Idle_44
+  - first:
+      213: 1381647712543261068
+    second: blue_wizard_with_hat_and-Idle_45
+  - first:
+      213: -1165723256933751138
+    second: blue_wizard_with_hat_and-Idle_46
+  - first:
+      213: -438526192273112356
+    second: blue_wizard_with_hat_and-Idle_47
+  - first:
+      213: -7723807349592218956
+    second: blue_wizard_with_hat_and-Idle_48
+  - first:
+      213: 4471915073553715845
+    second: blue_wizard_with_hat_and-Idle_49
+  - first:
+      213: -4800995100841552076
+    second: blue_wizard_with_hat_and-Idle_50
+  - first:
+      213: -2146284753748438127
+    second: blue_wizard_with_hat_and-Idle_51
+  - first:
+      213: 7141781199063908605
+    second: blue_wizard_with_hat_and-Idle_52
+  - first:
+      213: -7154311312205445920
+    second: blue_wizard_with_hat_and-Idle_53
+  - first:
+      213: 6664805850598011514
+    second: blue_wizard_with_hat_and-Idle_54
+  - first:
+      213: -6351835957669022790
+    second: blue_wizard_with_hat_and-Idle_55
+  - first:
+      213: -1495983868274171532
+    second: blue_wizard_with_hat_and-Idle_56
+  - first:
+      213: -8929507381671051104
+    second: blue_wizard_with_hat_and-Idle_57
+  - first:
+      213: 120447802712122340
+    second: blue_wizard_with_hat_and-Idle_58
+  - first:
+      213: -6875937719555726647
+    second: blue_wizard_with_hat_and-Idle_59
+  - first:
+      213: -8900780681597856380
+    second: blue_wizard_with_hat_and-Idle_60
+  - first:
+      213: 8243393756060681488
+    second: blue_wizard_with_hat_and-Idle_61
+  - first:
+      213: 3872171626845020785
+    second: blue_wizard_with_hat_and-Idle_62
+  - first:
+      213: 4241501281579612605
+    second: blue_wizard_with_hat_and-Idle_63
+  - first:
+      213: -5412497247129769295
+    second: blue_wizard_with_hat_and-Idle_64
+  - first:
+      213: -5332685004640074624
+    second: blue_wizard_with_hat_and-Idle_65
+  - first:
+      213: 8533809429361161511
+    second: blue_wizard_with_hat_and-Idle_66
+  - first:
+      213: 7369116064432461462
+    second: blue_wizard_with_hat_and-Idle_67
+  - first:
+      213: 3248767260438972286
+    second: blue_wizard_with_hat_and-Idle_68
+  - first:
+      213: -7384130059407206777
+    second: blue_wizard_with_hat_and-Idle_69
+  - first:
+      213: -8231620110248369875
+    second: blue_wizard_with_hat_and-Idle_70
+  - first:
+      213: 1090615833841834093
+    second: blue_wizard_with_hat_and-Idle_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 524
+        width: 35
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f55f5631efcdb5c0800000000000000
+      internalID: -4197970711452625423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 523
+        width: 27
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caea303139f42750800000000000000
+      internalID: 6279417770119195337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 523
+        width: 28
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186a467b51f395850800000000000000
+      internalID: 6366188910768596609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 523
+        width: 33
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293e8755dbeaecbc0800000000000000
+      internalID: -3760876510601747566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 524
+        width: 35
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d7527163627eb50800000000000000
+      internalID: 6622303790830025996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 523
+        width: 27
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5415ac9c0afca7310800000000000000
+      internalID: 1403662523366527301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 523
+        width: 28
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046efb3efa3eb8e40800000000000000
+      internalID: 5659867701300946496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 523
+        width: 35
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b780d9ccdf6b94750800000000000000
+      internalID: 6289759555775432827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 458
+        width: 33
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e23e55658310fd0800000000000000
+      internalID: -2377557184815616461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 458
+        width: 33
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e1931c05d491790800000000000000
+      internalID: -7558925490330198510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_10
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 459
+        width: 33
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030d5344445271700800000000000000
+      internalID: 510918057862221872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_11
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 458
+        width: 32
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676a05b0f9ed3d530800000000000000
+      internalID: 3878688478767130230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 458
+        width: 31
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10432c9584f01e30800000000000000
+      internalID: 4472343284666286109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 458
+        width: 31
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa9fa0aa71680b30800000000000000
+      internalID: 4253757027361200881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_14
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 459
+        width: 33
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05932d63dc3a0e700800000000000000
+      internalID: 567633654832052560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_15
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 458
+        width: 33
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4e08da2700d3c90800000000000000
+      internalID: -7188588937676266279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 395
+        width: 29
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1495e967a6d27cd0800000000000000
+      internalID: -2561749223495855074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_17
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 395
+        width: 30
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214dc984c49bd1d20800000000000000
+      internalID: 3250958243318256658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_18
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 395
+        width: 31
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed902eb93632c3ab0800000000000000
+      internalID: -5027104173328299554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_19
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 395
+        width: 30
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a84d087542d30d80800000000000000
+      internalID: -8285547693622867808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_20
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 395
+        width: 29
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d014e208f9c0c30800000000000000
+      internalID: 4327008714876849420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_21
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 395
+        width: 30
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e456f0a30906914a0800000000000000
+      internalID: -6622155604505959090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_22
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 395
+        width: 31
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739c3871633768000800000000000000
+      internalID: 37844323039168823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_23
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 395
+        width: 30
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc273796cfad9cf0800000000000000
+      internalID: -243845537332777785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 332
+        width: 33
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d920a5c08b0700b30800000000000000
+      internalID: 4251521984021267101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_25
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 332
+        width: 33
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573e4fcd88bc143c0800000000000000
+      internalID: -4376993574144384139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_26
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 332
+        width: 37
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409cf53dce3c053d0800000000000000
+      internalID: -3219858311643936508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 332
+        width: 39
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba14b314b6cc0df20800000000000000
+      internalID: 3445478475966398891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 330
+        width: 39
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e9311e3657256b0800000000000000
+      internalID: -5309051938878022128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 330
+        width: 39
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19238900bbfcac350800000000000000
+      internalID: 6037866652519379601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_30
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 330
+        width: 36
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fde93e74c5e06780800000000000000
+      internalID: -8691694648730980877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_31
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 330
+        width: 34
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7537076bd19767880800000000000000
+      internalID: -8613564068777659561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 267
+        width: 29
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7520be485db6ddf70800000000000000
+      internalID: 9213638977472102999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_33
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 267
+        width: 27
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177db8d87d1396980800000000000000
+      internalID: -8545244016096323727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_34
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 267
+        width: 26
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f1d754a8ef5c5c0800000000000000
+      internalID: -4195667608000979101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_35
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 267
+        width: 25
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442b9f4f9a354fff0800000000000000
+      internalID: -3285710295944636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_36
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 267
+        width: 28
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ccfa8e60917dd50800000000000000
+      internalID: 6761900882984422476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_37
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 268
+        width: 27
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb8817009de23890800000000000000
+      internalID: -7479654828258849807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_38
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 268
+        width: 26
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e06cb796e915430800000000000000
+      internalID: 3769968538971147837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_39
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 268
+        width: 25
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0b152c93d19e310800000000000000
+      internalID: 1434710090204688561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 204
+        width: 30
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2ad520f3bab4920800000000000000
+      internalID: 2975660265919324840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_41
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 204
+        width: 29
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73339cb91dda26fe0800000000000000
+      internalID: -1197203435153706185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_42
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 204
+        width: 28
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a1984c84e8b1190800000000000000
+      internalID: -7990636670652704236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_43
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 204
+        width: 27
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8861fbd0c82065650800000000000000
+      internalID: 6221162735808222856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_44
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 204
+        width: 26
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6747e35ef10f53770800000000000000
+      internalID: 8590035884059817078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_45
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 204
+        width: 27
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c814fd636499c2310800000000000000
+      internalID: 1381647712543261068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_46
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 204
+        width: 28
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e966d04cfd482dfe0800000000000000
+      internalID: -1165723256933751138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_47
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 204
+        width: 29
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd24bd460ca0ae9f0800000000000000
+      internalID: -438526192273112356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_48
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 139
+        width: 29
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2210653268fc490800000000000000
+      internalID: -7723807349592218956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_49
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 139
+        width: 27
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58252e0f01f6f0e30800000000000000
+      internalID: 4471915073553715845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_50
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 139
+        width: 26
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437d2fd74607f5db0800000000000000
+      internalID: -4800995100841552076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_51
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 139
+        width: 25
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193dcf1536dd632e0800000000000000
+      internalID: -2146284753748438127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_52
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 139
+        width: 28
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df084c96924bc1360800000000000000
+      internalID: 7141781199063908605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_53
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 140
+        width: 27
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e48f6744c7c6bc90800000000000000
+      internalID: -7154311312205445920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_54
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 140
+        width: 26
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72f6d50c952e7c50800000000000000
+      internalID: 6664805850598011514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_55
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 140
+        width: 25
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3b59799deb9d7a0800000000000000
+      internalID: -6351835957669022790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_56
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 76
+        width: 33
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471adcd09923d3be0800000000000000
+      internalID: -1495983868274171532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_57
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 76
+        width: 33
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0c440d854041480800000000000000
+      internalID: -8929507381671051104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_58
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 76
+        width: 37
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3e1ae63aaeba100800000000000000
+      internalID: 120447802712122340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_59
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 76
+        width: 39
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2eb280313c390a0800000000000000
+      internalID: -6875937719555726647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_60
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 74
+        width: 39
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48553b1e0231a7480800000000000000
+      internalID: -8900780681597856380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_61
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 74
+        width: 39
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0158bad12fa666270800000000000000
+      internalID: 8243393756060681488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_62
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 74
+        width: 36
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172a1773497bcb530800000000000000
+      internalID: 3872171626845020785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_63
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 74
+        width: 34
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9bae271f6dcda30800000000000000
+      internalID: 4241501281579612605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_64
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 11
+        width: 29
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baec0d2e62f2e4b0800000000000000
+      internalID: -5412497247129769295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_65
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 11
+        width: 30
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0844067fd3f7ef5b0800000000000000
+      internalID: -5332685004640074624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_66
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 11
+        width: 31
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72573f1467e2e6670800000000000000
+      internalID: 8533809429361161511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_67
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 11
+        width: 30
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6961f11740c544660800000000000000
+      internalID: 7369116064432461462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_68
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 11
+        width: 29
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7742645c90f51d20800000000000000
+      internalID: 3248767260438972286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_69
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 11
+        width: 30
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786dfb175dc468990800000000000000
+      internalID: -7384130059407206777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_70
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 11
+        width: 31
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d212faa6f1963cd80800000000000000
+      internalID: -8231620110248369875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blue_wizard_with_hat_and-Idle_71
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 11
+        width: 30
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d681f829255a22f00800000000000000
+      internalID: 1090615833841834093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5f5bc48a8fc67584b8516fa431a15ed4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      blue_wizard_with_hat_and-Idle_0: -4197970711452625423
+      blue_wizard_with_hat_and-Idle_1: 6279417770119195337
+      blue_wizard_with_hat_and-Idle_10: 510918057862221872
+      blue_wizard_with_hat_and-Idle_11: 3878688478767130230
+      blue_wizard_with_hat_and-Idle_12: 4472343284666286109
+      blue_wizard_with_hat_and-Idle_13: 4253757027361200881
+      blue_wizard_with_hat_and-Idle_14: 567633654832052560
+      blue_wizard_with_hat_and-Idle_15: -7188588937676266279
+      blue_wizard_with_hat_and-Idle_16: -2561749223495855074
+      blue_wizard_with_hat_and-Idle_17: 3250958243318256658
+      blue_wizard_with_hat_and-Idle_18: -5027104173328299554
+      blue_wizard_with_hat_and-Idle_19: -8285547693622867808
+      blue_wizard_with_hat_and-Idle_2: 6366188910768596609
+      blue_wizard_with_hat_and-Idle_20: 4327008714876849420
+      blue_wizard_with_hat_and-Idle_21: -6622155604505959090
+      blue_wizard_with_hat_and-Idle_22: 37844323039168823
+      blue_wizard_with_hat_and-Idle_23: -243845537332777785
+      blue_wizard_with_hat_and-Idle_24: 4251521984021267101
+      blue_wizard_with_hat_and-Idle_25: -4376993574144384139
+      blue_wizard_with_hat_and-Idle_26: -3219858311643936508
+      blue_wizard_with_hat_and-Idle_27: 3445478475966398891
+      blue_wizard_with_hat_and-Idle_28: -5309051938878022128
+      blue_wizard_with_hat_and-Idle_29: 6037866652519379601
+      blue_wizard_with_hat_and-Idle_3: -3760876510601747566
+      blue_wizard_with_hat_and-Idle_30: -8691694648730980877
+      blue_wizard_with_hat_and-Idle_31: -8613564068777659561
+      blue_wizard_with_hat_and-Idle_32: 9213638977472102999
+      blue_wizard_with_hat_and-Idle_33: -8545244016096323727
+      blue_wizard_with_hat_and-Idle_34: -4195667608000979101
+      blue_wizard_with_hat_and-Idle_35: -3285710295944636
+      blue_wizard_with_hat_and-Idle_36: 6761900882984422476
+      blue_wizard_with_hat_and-Idle_37: -7479654828258849807
+      blue_wizard_with_hat_and-Idle_38: 3769968538971147837
+      blue_wizard_with_hat_and-Idle_39: 1434710090204688561
+      blue_wizard_with_hat_and-Idle_4: 6622303790830025996
+      blue_wizard_with_hat_and-Idle_40: 2975660265919324840
+      blue_wizard_with_hat_and-Idle_41: -1197203435153706185
+      blue_wizard_with_hat_and-Idle_42: -7990636670652704236
+      blue_wizard_with_hat_and-Idle_43: 6221162735808222856
+      blue_wizard_with_hat_and-Idle_44: 8590035884059817078
+      blue_wizard_with_hat_and-Idle_45: 1381647712543261068
+      blue_wizard_with_hat_and-Idle_46: -1165723256933751138
+      blue_wizard_with_hat_and-Idle_47: -438526192273112356
+      blue_wizard_with_hat_and-Idle_48: -7723807349592218956
+      blue_wizard_with_hat_and-Idle_49: 4471915073553715845
+      blue_wizard_with_hat_and-Idle_5: 1403662523366527301
+      blue_wizard_with_hat_and-Idle_50: -4800995100841552076
+      blue_wizard_with_hat_and-Idle_51: -2146284753748438127
+      blue_wizard_with_hat_and-Idle_52: 7141781199063908605
+      blue_wizard_with_hat_and-Idle_53: -7154311312205445920
+      blue_wizard_with_hat_and-Idle_54: 6664805850598011514
+      blue_wizard_with_hat_and-Idle_55: -6351835957669022790
+      blue_wizard_with_hat_and-Idle_56: -1495983868274171532
+      blue_wizard_with_hat_and-Idle_57: -8929507381671051104
+      blue_wizard_with_hat_and-Idle_58: 120447802712122340
+      blue_wizard_with_hat_and-Idle_59: -6875937719555726647
+      blue_wizard_with_hat_and-Idle_6: 5659867701300946496
+      blue_wizard_with_hat_and-Idle_60: -8900780681597856380
+      blue_wizard_with_hat_and-Idle_61: 8243393756060681488
+      blue_wizard_with_hat_and-Idle_62: 3872171626845020785
+      blue_wizard_with_hat_and-Idle_63: 4241501281579612605
+      blue_wizard_with_hat_and-Idle_64: -5412497247129769295
+      blue_wizard_with_hat_and-Idle_65: -5332685004640074624
+      blue_wizard_with_hat_and-Idle_66: 8533809429361161511
+      blue_wizard_with_hat_and-Idle_67: 7369116064432461462
+      blue_wizard_with_hat_and-Idle_68: 3248767260438972286
+      blue_wizard_with_hat_and-Idle_69: -7384130059407206777
+      blue_wizard_with_hat_and-Idle_7: 6289759555775432827
+      blue_wizard_with_hat_and-Idle_70: -8231620110248369875
+      blue_wizard_with_hat_and-Idle_71: 1090615833841834093
+      blue_wizard_with_hat_and-Idle_8: -2377557184815616461
+      blue_wizard_with_hat_and-Idle_9: -7558925490330198510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

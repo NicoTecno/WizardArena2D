@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f0ff3ed535a5a1479a8dd67ce46d83a, type: 3}
+  m_Name: SO_Ice
+  m_EditorClassIdentifier: Assembly-CSharp::ElementData
+  elementType: 1
+  elementName: Ice
+  elementColor: {r: 0.0141509175, g: 0.895301, b: 1, a: 1}
+  animatorController: {fileID: 9100000, guid: 1cbfc0a86a11b0249a286c37b3fd488f, type: 2}
+  spellSFX: {fileID: 0}
+  damage: 15
+  projectileSpeed: 14
+  lifetime: 5
+  projectileScale: 1
+  visualScale: 1
+  realColliderRadius: 0.2
+  colliderOffset: {x: 0, y: 0}
+  effects:
+  - {fileID: 11400000, guid: 880e6af9ec396af409aac8c21d0a383e, type: 2}

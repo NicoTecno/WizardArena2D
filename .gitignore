@@ -1,0 +1,63 @@
+# ===== Unity: carpetas generadas (Unity las vuelve a crear solo) =====
+# La barra inicial limita la regla a la raiz del proyecto.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ===== Builds =====
+/[Bb]uild/
+/[Bb]uilds/
+*.exe
+*.apk
+*.aab
+*.unitypackage
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# ===== Respaldos y comprimidos =====
+*.zip
+*.7z
+*.rar
+*.bak
+*.bak.meta
+*.tmp
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+
+# ===== IDEs (se regeneran desde Unity) =====
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ===== Reportes de errores de Unity =====
+sysinfo.txt
+mono_crash.*
+crashlytics-build.properties
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Secretos: nunca subir claves ni tokens =====
+.env
+.env.*
+*.key
+*.pem
