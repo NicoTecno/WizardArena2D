@@ -30,6 +30,7 @@ public class EnemyAttack : MonoBehaviour
         {
             nextAttackTime = Time.time + attackInterval;
             if (hasAttackAnimation) animator.SetTrigger(AttackTrigger);
+            Game.Core.GameAudio.Play("enemy_attack", 0.7f);
         }
     }
 }

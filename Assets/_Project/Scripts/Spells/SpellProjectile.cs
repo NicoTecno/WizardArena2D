@@ -65,6 +65,15 @@ public class SpellProjectile : MonoBehaviour
             }
         }
 
+        // Proyectiles con cuadros propios (sin Animator): se animan solos y conservan sus colores
+        if (data.projectileFrames != null && data.projectileFrames.Length > 0 && data.animatorController == null)
+        {
+            if (anim != null) anim.enabled = false;
+            spriteRenderer.sprite = data.projectileFrames[0];
+            spriteRenderer.color = Color.white;
+            gameObject.AddComponent<SpriteAnimator>().Setup(data.projectileFrames, data.projectileFrameRate);
+        }
+
         // 4. Sonido
         if (audioSource != null && data.spellSFX != null)
         {
@@ -119,6 +128,8 @@ public class SpellProjectile : MonoBehaviour
     {
         // Frenar el proyectil y desactivar colisiones para que no vuelva a dañar
         impacted = true;
+        Game.Core.GameAudio.Play("impact", 0.6f);
+        Game.Core.Fx.Burst(transform.position, currentData.elementColor, 7, 4f, 0.13f, 0.3f);
         rb.linearVelocity = Vector2.zero;
         if (TryGetComponent<Collider2D>(out var col)) col.enabled = false;
 

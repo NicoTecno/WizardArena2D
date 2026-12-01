@@ -39,6 +39,8 @@ public class SpellScroll : MonoBehaviour
     {
         taken = true;
         if (interactionPrompt != null) interactionPrompt.SetActive(false);
+        GameAudio.Play("scroll_read", 1f, 0f);
+        Fx.Burst(transform.position, new Color(1f, 0.6f, 0.15f), 20, 4f, 0.16f, 0.8f);
 
         if (spell != null && GameState.UnlockSpell(spell.elementType))
         {

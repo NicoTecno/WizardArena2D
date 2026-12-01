@@ -78,6 +78,8 @@ public class LootItem : MonoBehaviour
 
         if (type == LootType.Gold) GameState.AddGold(amount);
         else GameState.AddExperience(amount);
+        GameAudio.Play(type == LootType.Gold ? "loot_gold" : "loot_exp", 0.7f, 0.12f);
+        Fx.Burst(transform.position, type == LootType.Gold ? new Color(1f, 0.85f, 0.25f) : new Color(0.5f, 1f, 0.75f), 4, 2.5f, 0.1f, 0.25f);
         GameState.Save(); // lo recogido no se pierde aunque se cierre el juego
 
         Destroy(gameObject);

@@ -52,6 +52,11 @@ public class ElementData : ScriptableObject
 
     [Header("Visuales y Animaciones")]
     public RuntimeAnimatorController animatorController;
+    [Tooltip("Icono para la barra de hechizos")]
+    public Sprite icon;
+    [Tooltip("Cuadros del proyectil, si no usa un Animator")]
+    public Sprite[] projectileFrames;
+    public float projectileFrameRate = 10f;
 
     [Header("Efectos Sonoros")]
     public AudioClip spellSFX;
