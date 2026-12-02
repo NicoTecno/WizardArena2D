@@ -193,7 +193,8 @@ namespace Game.UI
         {
             if (!s.exists) return $"<b>Ranura {slot}</b>\n<color=#AAAAAA>Vacía</color>";
 
-            string levels = s.highestLevelCompleted > 0 ? $"Nivel {s.highestLevelCompleted} completado" : "Sin niveles completados";
+            string levels = s.highestLevelCompleted >= 2 ? "<color=#FFD23F>Juego completado</color>"
+                          : s.highestLevelCompleted > 0 ? $"Nivel {s.highestLevelCompleted} completado" : "Sin niveles completados";
             return $"<b>Ranura {slot}</b>   <color=#AAAAAA>{s.lastWrite:dd/MM/yyyy HH:mm}</color>\n" +
                    $"<color=#FFD23F>Oro {s.gold}</color>   <color=#7CF7B5>EXP {s.experience}</color>   Hechizos: {s.spellsOwned}\n" +
                    $"{levels}   ·   Derrotas: {s.deaths}";
