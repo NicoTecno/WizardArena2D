@@ -61,3 +61,6 @@ desktop.ini
 .env.*
 *.key
 *.pem
+
+# ===== Entrega (informe con datos personales y paquete .rar) =====
+/[Ee]ntrega/
