@@ -48,6 +48,7 @@ GameObject:
   - component: {fileID: 7249623014219595771}
   - component: {fileID: 118312490403814267}
   - component: {fileID: 647059903603991061}
+  - component: {fileID: 5045665060387907465}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -228,6 +229,7 @@ MonoBehaviour:
   maxPassThroughExtension: 0.4
   audioSource: {fileID: 647059903603991061}
   dashSFX: {fileID: 8300000, guid: dd7786c062dacb04482c33fc81595795, type: 3}
+  aimFacingTime: 0.35
   firePoint: {fileID: 2580954091894564468}
   mainCamera: {fileID: 0}
 --- !u!114 &3847728027570849013
@@ -266,6 +268,7 @@ MonoBehaviour:
   healthSlider: {fileID: 0}
   invulnerabilityAfterHit: 0.6
   maxDamagePerHit: 0
+  feedbackAnchor: {fileID: 0}
   blinkInterval: 0.08
 --- !u!95 &118312490403814267
 Animator:
@@ -386,3 +389,17 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &5045665060387907465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5527172086518225981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 578db80aa38dc9f4bbaf89ecc69cecf1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StaffTip
+  map: {fileID: 11400000, guid: c36111af5e368ce4cb77c4a4663492a4, type: 2}
+  firePoint: {fileID: 2580954091894564468}
