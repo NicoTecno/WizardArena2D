@@ -36315,7 +36315,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].pieces
-      value: 8
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].prefab
@@ -36323,7 +36323,7 @@ PrefabInstance:
       objectReference: {fileID: 5928308191277645898, guid: 6ee8a665fa9583448973d105741c0822, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].pieces
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].prefab
@@ -36331,11 +36331,11 @@ PrefabInstance:
       objectReference: {fileID: 850651935094016026, guid: a5347efb7d65a474c9aa54be5af880f9, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].totalAmount
-      value: 120
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].totalAmount
-      value: 60
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -36409,7 +36409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].pieces
-      value: 8
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].prefab
@@ -36417,7 +36417,7 @@ PrefabInstance:
       objectReference: {fileID: 5928308191277645898, guid: 6ee8a665fa9583448973d105741c0822, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].pieces
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].prefab
@@ -36425,11 +36425,11 @@ PrefabInstance:
       objectReference: {fileID: 850651935094016026, guid: a5347efb7d65a474c9aa54be5af880f9, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].totalAmount
-      value: 120
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].totalAmount
-      value: 60
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -37088,7 +37088,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].pieces
-      value: 8
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].prefab
@@ -37096,7 +37096,7 @@ PrefabInstance:
       objectReference: {fileID: 5928308191277645898, guid: 6ee8a665fa9583448973d105741c0822, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].pieces
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].prefab
@@ -37104,11 +37104,11 @@ PrefabInstance:
       objectReference: {fileID: 850651935094016026, guid: a5347efb7d65a474c9aa54be5af880f9, type: 3}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[0].totalAmount
-      value: 120
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 6646727990778665003, guid: f544ec70c90e71840baa6cae48d220df, type: 3}
       propertyPath: lootTable.Array.data[1].totalAmount
-      value: 60
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
