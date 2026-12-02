@@ -10,9 +10,30 @@ public static class BuildMenu
 {
     private const string Folder = "Builds/Windows";
 
+    private const string IconPath = "Assets/_Project/Sprites/Art/GameIcon.png";
+
+    /// <summary>Pone el ícono del juego (Player Settings > Icon) para todas las plataformas.</summary>
+    [MenuItem("Tools/WizardArena/Aplicar ícono del juego")]
+    public static void ApplyIcon()
+    {
+        TextureImporter importer = (TextureImporter)AssetImporter.GetAtPath(IconPath);
+        importer.textureType = TextureImporterType.Default;
+        importer.filterMode = FilterMode.Point;
+        importer.textureCompression = TextureImporterCompression.Uncompressed;
+        importer.mipmapEnabled = false;
+        importer.alphaIsTransparency = true;
+        importer.SaveAndReimport();
+
+        Texture2D icon = AssetDatabase.LoadAssetAtPath<Texture2D>(IconPath);
+        PlayerSettings.SetIcons(UnityEditor.Build.NamedBuildTarget.Unknown, new[] { icon }, IconKind.Any);
+        AssetDatabase.SaveAssets();
+        Debug.Log("Ícono del juego aplicado: " + IconPath);
+    }
+
     [MenuItem("Tools/WizardArena/Generar build de Windows")]
     public static void BuildWindows()
     {
+        ApplyIcon();
         string[] scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         BuildPlayerOptions options = new BuildPlayerOptions
         {

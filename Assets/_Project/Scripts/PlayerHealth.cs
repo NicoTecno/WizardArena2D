@@ -36,7 +36,6 @@ public class PlayerHealth : Health
     protected override void OnDeath()
     {
         blinkUntil = 0f;
-        Debug.Log("¡El Player ha muerto!");
 
         // El oro y la EXP se conservan: la partida solo anota la muerte y se guarda
         GameState.RegisterDeath();

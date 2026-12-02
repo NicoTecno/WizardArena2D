@@ -119,7 +119,15 @@ namespace Game.Rooms
                 Instantiate(rewardPrefab, rewardSpawnPoint.position, Quaternion.identity);
             }
 
-            Debug.Log("¡Sala Limpia!");
+            // Jefe del último nivel (sin "siguiente nivel"): se ganó el juego
+            LevelData level = LevelContext.Data;
+            if (rewardPrefab != null && level != null && level.nextLevel == null) StartCoroutine(ShowVictory());
+        }
+
+        private IEnumerator ShowVictory()
+        {
+            yield return new WaitForSeconds(2.5f); // primero se ve aparecer el cofre y el portal
+            Game.UI.VictoryScreen.Show();
         }
 
         private void SetDoorsState(bool locked)
