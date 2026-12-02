@@ -32,11 +32,14 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private AudioClip dashSFX;
 
     [Header("Apuntado")]
+    [Tooltip("Segundos que el mago sigue mirando hacia donde apunta después de soltar el clic")]
+    [SerializeField] private float aimFacingTime = 0.35f;
     [SerializeField] private Transform firePoint;
     [SerializeField] private Camera mainCamera;
 
     private Vector2 moveInput;
     private Vector2 mousePosition;
+    private float aimFacingUntil;
 
     private void Awake()
     {
@@ -77,26 +80,27 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 3. Control de Animaciones
-        if (anim != null)
-        {
-            if (moveInput != Vector2.zero)
-            {
-                anim.SetFloat("MoveX", moveInput.x);
-                anim.SetFloat("MoveY", moveInput.y);
-                anim.SetBool("IsMoving", true);
-            }
-            else
-            {
-                anim.SetBool("IsMoving", false);
-            }
-        }
-
-        // 4. Lectura moderna de la posición del Mouse
+        // 3. Lectura moderna de la posición del Mouse
         if (Mouse.current != null)
         {
             Vector2 screenMousePos = Mouse.current.position.ReadValue();
             mousePosition = mainCamera.ScreenToWorldPoint(screenMousePos);
+
+            // Mientras lanza hechizos mira hacia el cursor (así el báculo apunta hacia donde sale el disparo)
+            if (Mouse.current.leftButton.isPressed && !PlayerControlLock.IsLocked) aimFacingUntil = Time.time + aimFacingTime;
+        }
+
+        // 4. Control de Animaciones: dirección del apuntado si está atacando; si no, la del movimiento
+        if (anim != null)
+        {
+            Vector2 aim = mousePosition - rb.position;
+            Vector2 facing = Time.time < aimFacingUntil && aim.sqrMagnitude > 0.01f ? aim.normalized : moveInput;
+            if (facing != Vector2.zero)
+            {
+                anim.SetFloat("MoveX", facing.x);
+                anim.SetFloat("MoveY", facing.y);
+            }
+            anim.SetBool("IsMoving", moveInput != Vector2.zero);
         }
     }
 

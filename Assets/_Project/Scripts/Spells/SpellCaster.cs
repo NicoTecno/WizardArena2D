@@ -146,6 +146,23 @@ public class SpellCaster : MonoBehaviour
         MagmaZone.Spawn(currentElement, CurrentLevel, AreaTarget(worldPoint));
     }
 
+    private Vector2 BodyCenter()
+    {
+        return TryGetComponent(out Collider2D body) ? (Vector2)body.bounds.center : (Vector2)transform.position;
+    }
+
+    // La punta del báculo; si quedó del otro lado de una pared, el disparo sale justo antes de la pared
+    private Vector2 ProjectileOrigin()
+    {
+        Vector2 body = BodyCenter();
+        Vector2 tip = firePoint.position;
+        RaycastHit2D wall = Physics2D.Linecast(body, tip, 1 << LayerMask.NameToLayer("Obstacle"));
+        if (wall.collider == null) return tip;
+
+        Vector2 back = (body - tip).sqrMagnitude > 0.0001f ? (body - tip).normalized : Vector2.zero;
+        return wall.point + back * 0.3f;
+    }
+
     private void Shoot()
     {
         if (currentElement.areaSpell)
@@ -157,9 +174,15 @@ public class SpellCaster : MonoBehaviour
         if (projectilePrefab == null || firePoint == null) return;
 
         Vector2 mouseWorldPos = mainCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-        Vector2 shootDirection = (mouseWorldPos - (Vector2)firePoint.position).normalized;
+        Vector2 origin = ProjectileOrigin();
+        Vector2 shootDirection = mouseWorldPos - origin;
 
-        GameObject projGO = Instantiate(projectilePrefab, firePoint.position, Quaternion.identity);
+        // Si el cursor queda entre el cuerpo y el báculo, se apunta desde el cuerpo para no disparar "hacia atrás"
+        Vector2 fromBody = mouseWorldPos - BodyCenter();
+        if (shootDirection.sqrMagnitude < 0.04f || Vector2.Dot(shootDirection, fromBody) < 0f) shootDirection = fromBody;
+        shootDirection = shootDirection.sqrMagnitude > 0.0001f ? shootDirection.normalized : Vector2.right;
+
+        GameObject projGO = Instantiate(projectilePrefab, origin, Quaternion.identity);
         // El Fuego trae su propio sonido; los demás hechizos usan el de su elemento
         if (currentElement.spellSFX == null) GameAudio.Play("spell_" + currentElement.elementType.ToString().ToLower(), 0.7f);
 
